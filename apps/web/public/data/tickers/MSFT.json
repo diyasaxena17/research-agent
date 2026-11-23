@@ -1,23 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-11-20T14:59:30Z",
+  "asOf": "2026-11-23T17:33:04Z",
   "metrics": {
-    "cumulativeReturn": 0.049589295125135324,
+    "cumulativeReturn": 0.052510321894778444,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.33942342287338917,
-    "downsideDeviation": 0.21667059837862387,
-    "betaVsBenchmark": 1.007,
-    "lastClose": 502.1549987792969
+    "annualizedVolatility": 0.34216847339665385,
+    "downsideDeviation": 0.2184707193898377,
+    "betaVsBenchmark": 0.966,
+    "lastClose": 498.889892578125
   },
   "priceSeries": [
-    {
-      "date": "2025-11-20",
-      "close": 478.42999267578125
-    },
-    {
-      "date": "2025-11-21",
-      "close": 472.1199951171875
-    },
     {
       "date": "2025-11-24",
       "close": 474.0
@@ -1016,91 +1008,95 @@
     },
     {
       "date": "2026-11-20",
-      "close": 502.1549987792969
+      "close": 484.5199890136719
+    },
+    {
+      "date": "2026-11-23",
+      "close": 498.889892578125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Can Microsoft catch up in the frontier AI race?",
-        "url": "https://finance.yahoo.com/video/microsoft-catch-frontier-ai-race-130000484.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.641534149646759
-      },
-      {
-        "title": "Anthropic Stock Slides as Tech Rout Intensifies",
-        "url": "https://www.wsj.com/finance/stocks/nasdaq-set-for-fresh-decline-as-ai-selloff-intensifies-e974bbb5",
-        "publisher": "The Wall Street Journal",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9417882561683655
-      },
-      {
-        "title": "Anthropic IPO: Here's What Its Spending Commitments Mean to Microsoft, SpaceX, Amazon, and Alphabet",
-        "url": "https://www.fool.com/investing/2026/11/20/anthropic-ipo-here-s-what-its-spending-commitments-mean-to-microsoft-spacex-amazon-and-alphabet/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9339290857315063
-      },
-      {
-        "title": "Nebius Drops 7% as Michael Burry Takes a Victory Lap on Neocloud Rout; IREN Falls 5%, Oracle Slides 4%",
-        "url": "https://247wallst.com/investing/2026/11/20/nebius-drops-7-as-michael-burry-takes-a-victory-lap-on-neocloud-rout-iren-falls-5-oracle-slides-4/",
+        "title": "AI Boom at Risk as Trump Threatens \u201cTremendous Tax\u201d on Overseas Data Centers While Restrictions Mount at Home",
+        "url": "https://247wallst.com/investing/2026/11/23/ai-boom-at-risk-as-trump-threatens-tremendous-tax-on-overseas-data-centers-while-restrictions-mount-at-home/",
         "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.8899767994880676
+        "sentimentScore": 0.8702632188796997
       },
       {
-        "title": "Anthropic: $41 Million To $33 Billion. Why?",
-        "url": "https://www.trefis.com/stock/ant/articles/627078/anthropic-41-million-to-33-billion-why/2026-11-20",
+        "title": "Is Meta Stock Worth More Than Its Tech Rivals?",
+        "url": "https://www.trefis.com/stock/meta/articles/627551/is-meta-stock-worth-more-than-its-tech-rivals/2026-11-22",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.9278714060783386
+        "sentimentScore": 0.8752638101577759
       },
       {
-        "title": "If AMD Grows at 15% a Year, Here\u2019s What $5,000 Could Become by 2030",
-        "url": "https://247wallst.com/investing/2026/11/20/if-amd-grows-at-15-a-year-heres-what-5000-could-become-by-2030/",
+        "title": "The S&P 500 Just Fell Into a Correction. Your $3 Million Retirement Portfolio May Be Less Diversified Than You Think",
+        "url": "https://247wallst.com/investing/2026/11/23/the-sp-500-just-fell-into-a-correction-your-3-million-retirement-portfolio-may-be-less-diversified-than-you-think/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9191727042198181
+      },
+      {
+        "title": "A $2.5 Billion Fund Just Bought These 3 Stocks",
+        "url": "https://www.tikr.com/blog/a-2-5-billion-fund-just-bought-these-3-stocks?ref=yahoofinance&tlnk=yf-261123-2qpc8943",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9370574951171875
+      },
+      {
+        "title": "Prediction: This AI Hardware Stock Could Surprise Investors Over the Next 3 Years",
+        "url": "https://247wallst.com/investing/2026/11/23/prediction-this-ai-hardware-stock-could-surprise-investors-over-the-next-3-years/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9360906481742859
+        "sentimentScore": 0.6676227450370789
       },
       {
-        "title": "Danaher Teams Up With Microsoft To Develop AI-Powered Scientific Instruments, First Applications Expected This Year",
-        "url": "https://stocktwits.com/news-articles/markets/equity/danaher-teams-up-with-microsoft-to-develop-ai-powered-scientific-instruments-first-applications-expected-this-year/cNbSKjHR9Kx",
-        "publisher": "Stocktwits",
+        "title": "Is Your AI Stock Healthy? Five Questions That Tell You",
+        "url": "https://www.trefis.com/stock/nvda/articles/627431/is-your-ai-stock-healthy-five-questions-that-tell-you/2026-11-23",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9127973914146423
+      },
+      {
+        "title": "Cargo Thieves Are Chasing AI Hardware Down the Dirt Road to the Data Center",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cargo-thieves-chasing-ai-hardware-162544460.html",
+        "publisher": "FreightWaves",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8216332793235779
+      },
+      {
+        "title": "Nvidia and Anthropic Shares Rebound as AI Investors Return",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-anthropic-shares-rebound-ai-161916502.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "negative",
-        "sentimentScore": 0.5948644876480103
+        "sentimentScore": 0.5171049237251282
       },
       {
-        "title": "3 Tech Dividend Stocks Retirees Shouldn\u2019t Overlook",
-        "url": "https://247wallst.com/investing/2026/11/20/3-tech-dividend-stocks-retirees-shouldnt-overlook/",
+        "title": "Microsoft CEO Satya Nadella Just Revealed 50 Million AI Agents. His Next Move Could Be Even Bigger.",
+        "url": "https://247wallst.com/investing/2026/11/23/microsoft-ceo-satya-nadella-just-revealed-50-million-ai-agents-his-next-move-could-be-even-bigger/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8602026104927063
+        "sentimentScore": 0.9179461598396301
       },
       {
-        "title": "The Zacks Analyst Blog Highlights Nebius, CoreWeave, Microsoft and Amazon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nebius-134500953.html",
-        "publisher": "Zacks",
+        "title": "Pinterest Expands Search Advertising Through Microsoft",
+        "url": "https://www.mediapost.com/publications/article/419623/pinterest-expands-search-advertising-through-micro.html",
+        "publisher": "MediaPost",
         "sentiment": "positive",
-        "sentimentScore": 0.9448300004005432
-      },
-      {
-        "title": "Did Microsoft Azure Deal Just Shift Intel's (INTC) Investment Narrative?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/did-microsoft-azure-deal-just-131148027.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.7269074320793152
+        "sentimentScore": 0.543511688709259
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 2,
+        "positive": 6,
+        "neutral": 3,
         "negative": 1
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.2,
+        "positive": 0.6,
+        "neutral": 0.3,
         "negative": 0.1
       },
       "total": 10

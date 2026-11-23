@@ -1,23 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-11-20T14:59:31Z",
+  "asOf": "2026-11-23T17:33:05Z",
   "metrics": {
-    "cumulativeReturn": -0.05641879477537348,
+    "cumulativeReturn": -0.06644647864123798,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4548712842734531,
-    "downsideDeviation": 0.3282707170034959,
-    "betaVsBenchmark": 2.067,
-    "lastClose": 372.9316101074219
+    "annualizedVolatility": 0.47469273460154277,
+    "downsideDeviation": 0.3375557851753345,
+    "betaVsBenchmark": 2.115,
+    "lastClose": 390.0199890136719
   },
   "priceSeries": [
-    {
-      "date": "2025-11-20",
-      "close": 395.2300109863281
-    },
-    {
-      "date": "2025-11-21",
-      "close": 391.0899963378906
-    },
     {
       "date": "2025-11-24",
       "close": 417.7799987792969
@@ -1016,92 +1008,96 @@
     },
     {
       "date": "2026-11-20",
-      "close": 372.9316101074219
+      "close": 345.82000732421875
+    },
+    {
+      "date": "2026-11-23",
+      "close": 390.0199890136719
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Tesla upgraded, Berkshire Hathaway downgraded: Wall Street's top analyst calls",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-upgraded-applovin-initiated-wall-135331262.html",
-        "publisher": "The Fly",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5192762613296509
-      },
-      {
-        "title": "Fake Elon Musk Stream Drew 500,000 Viewers as Coinbase AI Blocked $4.7M in Crypto Transfers",
-        "url": "https://www.ccn.com/news/crypto/fake-elon-musk-drew-500000-viewers-coinbase-ai-blocked-crypto/",
-        "publisher": "CCN",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6439518928527832
-      },
-      {
-        "title": "Cathie Wood Loaded Up On Anthropic\u2019s Stock During IPO",
-        "url": "https://www.cryptoprowl.com/releases/cathie-wood-loaded-up-on-anthropics-stock-during-ipo-7997",
-        "publisher": "CryptoProwl",
+        "title": "Tesla's autonomy ambitions just got a Wall Street vote of confidence",
+        "url": "https://finance.yahoo.com/markets/stocks/article/teslas-autonomy-ambitions-just-got-a-wall-street-vote-of-confidence-130035595.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9174094200134277
+        "sentimentScore": 0.6904768943786621
       },
       {
-        "title": "The Question for Retirees Owning ARKK or KOMP Is How Much One Bad Stock Should Hurt",
-        "url": "https://247wallst.com/investing/etf/2026/11/20/the-question-for-retirees-owning-arkk-or-komp-is-how-much-one-bad-stock-should-hurt/",
+        "title": "Jensen Huang Returns to NVIDIA. Which Magnificent 7 Stocks Win and Lose?",
+        "url": "https://247wallst.com/videos/jensen-huang-returns-to-nvidia-which-magnificent-7-stocks-win-and-lose/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9128073453903198
+        "sentimentScore": 0.8793231248855591
       },
       {
-        "title": "Can Tesla Revive China Sales While Ramping Up Shanghai Output?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-revive-china-sales-while-131500253.html",
-        "publisher": "Zacks",
+        "title": "Tesla Jumps 13% as Jensen Huang\u2019s Return to NVIDIA Sparks Broad Market Rally; Rivian Rallies 9%, Lucid Surges 8%",
+        "url": "https://247wallst.com/investing/2026/11/23/tesla-jumps-13-as-jensen-huangs-return-to-nvidia-sparks-broad-market-rally-rivian-rallies-9-lucid-surges-8/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.8044775724411011
+        "sentimentScore": 0.9301300048828125
       },
       {
-        "title": "Don\u2019t Sell Tesla Stock. A Merger Is Coming.",
-        "url": "https://www.barrons.com/articles/tesla-stock-price-upgrade-78f46efb?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.8713462352752686
+        "title": "Tesla jumps 50 places on the Roundtable 100 amid FSD v15 rollout",
+        "url": "https://www.thestreet.com/crypto/markets/tesla-jumps-50-places-on-the-roundtable-100-amid-fsd-v15-rollout",
+        "publisher": "TheStreet",
+        "sentiment": "negative",
+        "sentimentScore": 0.9123842120170593
       },
       {
-        "title": "HSBC upgrades Tesla, more than doubles target on SpaceX merger potential",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-upgrades-tesla-more-doubles-121007073.html",
+        "title": "Tesla FSD senior marketing strategy carries liability risk for autonomy-driven valuation",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-fsd-senior-marketing-strategy-163239377.html",
         "publisher": "Investing.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.9375225901603699
+        "sentiment": "positive",
+        "sentimentScore": 0.7549036145210266
       },
       {
-        "title": "Rivian's R2 Test Drives Offer a First Look at Its Lower-Cost Bet",
-        "url": "https://finance.yahoo.com/technology/articles/rivians-r2-test-drives-offer-120805372.html",
+        "title": "Nvidia\u2019s Jensen Huang Returns. Tesla, Dell, and Many More Stocks Are Soaring.",
+        "url": "https://www.barrons.com/articles/nvidia-jensen-huang-ai-tesla-dell-stocks-d225998a?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "negative",
+        "sentimentScore": 0.803641676902771
+      },
+      {
+        "title": "Tesla Leaps 13%, Retakes Key Levels. New FSD Update Announced.",
+        "url": "https://www.investors.com/news/tesla-elon-musk-sp-500-nasdaq-dow-jones-stock-market-nvidia-jensen-huang-fsd/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "negative",
+        "sentimentScore": 0.8079615831375122
+      },
+      {
+        "title": "HSBC Values Tesla at Just $212 Without SpaceX Merger",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-values-tesla-just-212-162221658.html",
         "publisher": "GuruFocus.com",
         "sentiment": "positive",
-        "sentimentScore": 0.5927545428276062
+        "sentimentScore": 0.9055272340774536
       },
       {
-        "title": "Three Ways SpaceX Stock Can Buck the AI Slump",
-        "url": "https://www.barrons.com/articles/spacex-stock-price-ai-slump-c3557145?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.5691129565238953
-      },
-      {
-        "title": "Robinhood Faces Shareholder Proposal Over Proxy Voting Options as SEC Eases Oversight",
-        "url": "https://investorshub.advfn.com/market-news/article/40458/robinhood-faces-shareholder-proposal-over-proxy-voting-options-as-sec-eases-oversight",
-        "publisher": "InvestorsHub",
+        "title": "Jensen Huang's Nvidia Return: Elon Musk Says \u2018Mistake\u2019 Corrected, But Michael Burry Calls Company \u2018Weak, Craven\u2019",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-nvidia-return-elon-musk-says-mistake-corrected-michael-burry-calls-company-weak-craven/cNbpECPR9jX",
+        "publisher": "Stocktwits",
         "sentiment": "neutral",
-        "sentimentScore": 0.8677033185958862
+        "sentimentScore": 0.8551059365272522
+      },
+      {
+        "title": "Ford Beats Out Tesla, Barely",
+        "url": "https://247wallst.com/investing/2026/11/23/ford-beats-out-tesla-barely/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8434104323387146
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 3,
-        "negative": 3
+        "positive": 5,
+        "neutral": 1,
+        "negative": 4
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.3,
-        "negative": 0.3
+        "positive": 0.5,
+        "neutral": 0.1,
+        "negative": 0.4
       },
       "total": 10
     }

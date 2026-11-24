@@ -1,13 +1,13 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-11-23T17:33:05Z",
+  "asOf": "2026-11-24T17:03:59Z",
   "metrics": {
-    "cumulativeReturn": -0.06644647864123798,
+    "cumulativeReturn": -0.09695295371047741,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.47469273460154277,
-    "downsideDeviation": 0.3375557851753345,
-    "betaVsBenchmark": 2.115,
-    "lastClose": 390.0199890136719
+    "annualizedVolatility": 0.4708197702324926,
+    "downsideDeviation": 0.33755391111770583,
+    "betaVsBenchmark": 2.094,
+    "lastClose": 377.2749938964844
   },
   "priceSeries": [
     {
@@ -1012,92 +1012,96 @@
     },
     {
       "date": "2026-11-23",
-      "close": 390.0199890136719
+      "close": 385.4599914550781
+    },
+    {
+      "date": "2026-11-24",
+      "close": 377.2749938964844
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Tesla's autonomy ambitions just got a Wall Street vote of confidence",
-        "url": "https://finance.yahoo.com/markets/stocks/article/teslas-autonomy-ambitions-just-got-a-wall-street-vote-of-confidence-130035595.html",
+        "title": "Have robotaxis hit a tipping point? Wall Street and experts are split.",
+        "url": "https://finance.yahoo.com/markets/stocks/article/have-robotaxis-hit-a-tipping-point-wall-street-and-experts-are-split-150000412.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7018023133277893
+      },
+      {
+        "title": "Tesla and SpaceX assemble deal teams for a merger that could give Musk majority control",
+        "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-assemble-deal-teams-for-a-merger-that-could-give-musk-majority-control-144555932.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.6904768943786621
+        "sentimentScore": 0.6771766543388367
       },
       {
-        "title": "Jensen Huang Returns to NVIDIA. Which Magnificent 7 Stocks Win and Lose?",
-        "url": "https://247wallst.com/videos/jensen-huang-returns-to-nvidia-which-magnificent-7-stocks-win-and-lose/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8793231248855591
-      },
-      {
-        "title": "Tesla Jumps 13% as Jensen Huang\u2019s Return to NVIDIA Sparks Broad Market Rally; Rivian Rallies 9%, Lucid Surges 8%",
-        "url": "https://247wallst.com/investing/2026/11/23/tesla-jumps-13-as-jensen-huangs-return-to-nvidia-sparks-broad-market-rally-rivian-rallies-9-lucid-surges-8/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9301300048828125
-      },
-      {
-        "title": "Tesla jumps 50 places on the Roundtable 100 amid FSD v15 rollout",
-        "url": "https://www.thestreet.com/crypto/markets/tesla-jumps-50-places-on-the-roundtable-100-amid-fsd-v15-rollout",
-        "publisher": "TheStreet",
-        "sentiment": "negative",
-        "sentimentScore": 0.9123842120170593
-      },
-      {
-        "title": "Tesla FSD senior marketing strategy carries liability risk for autonomy-driven valuation",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-fsd-senior-marketing-strategy-163239377.html",
-        "publisher": "Investing.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.7549036145210266
-      },
-      {
-        "title": "Nvidia\u2019s Jensen Huang Returns. Tesla, Dell, and Many More Stocks Are Soaring.",
-        "url": "https://www.barrons.com/articles/nvidia-jensen-huang-ai-tesla-dell-stocks-d225998a?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.803641676902771
-      },
-      {
-        "title": "Tesla Leaps 13%, Retakes Key Levels. New FSD Update Announced.",
-        "url": "https://www.investors.com/news/tesla-elon-musk-sp-500-nasdaq-dow-jones-stock-market-nvidia-jensen-huang-fsd/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "negative",
-        "sentimentScore": 0.8079615831375122
-      },
-      {
-        "title": "HSBC Values Tesla at Just $212 Without SpaceX Merger",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-values-tesla-just-212-162221658.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.9055272340774536
-      },
-      {
-        "title": "Jensen Huang's Nvidia Return: Elon Musk Says \u2018Mistake\u2019 Corrected, But Michael Burry Calls Company \u2018Weak, Craven\u2019",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-nvidia-return-elon-musk-says-mistake-corrected-michael-burry-calls-company-weak-craven/cNbpECPR9jX",
-        "publisher": "Stocktwits",
+        "title": "Top Midday Stories: Anthropic Falls Below $83 IPO Price; Sanofi to Buy Insmed",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-anthropic-falls-165630459.html",
+        "publisher": "MT Newswires",
         "sentiment": "neutral",
-        "sentimentScore": 0.8551059365272522
+        "sentimentScore": 0.7385500073432922
       },
       {
-        "title": "Ford Beats Out Tesla, Barely",
-        "url": "https://247wallst.com/investing/2026/11/23/ford-beats-out-tesla-barely/",
-        "publisher": "24/7 Wall St.",
+        "title": "Tesla Stocks Slip 1.74% Even as EU Registrations Jump 83.5% in October",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-74-165500772.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9629712104797363
+      },
+      {
+        "title": "At Today\u2019s Prices, a Tesla Share Is Worth 3 SpaceX Shares. One Tesla Bull Wants 4.2",
+        "url": "https://www.tikr.com/blog/at-todays-prices-a-tesla-share-is-worth-3-spacex-shares-one-tesla-bull-wants-4-2?ref=yahoofinance&tlnk=yf-261124-fpm9fr23",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.8434104323387146
+        "sentimentScore": 0.9513491988182068
+      },
+      {
+        "title": "Tesla Robotaxi Rival Starts Road Tests Without A Safety Monitor",
+        "url": "https://www.investors.com/news/tesla-robotaxi-uber-lucid-nuro-cybercab/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "positive",
+        "sentimentScore": 0.8630392551422119
+      },
+      {
+        "title": "Lucid Rises 4% as Driverless Robotaxi Testing With Nuro and Uber Begins; Tesla Falls 2% Amid SpaceX Merger Talks, Rivian Edges Higher",
+        "url": "https://247wallst.com/investing/2026/11/24/lucid-rises-4-as-driverless-robotaxi-testing-with-nuro-and-uber-begins-tesla-falls-2-amid-spacex-merger-talks-rivian-edges-higher/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9297086596488953
+      },
+      {
+        "title": "Musk: Starlink \u201cIs Illegal\u201d in China. A Merger Would Put It Under One Roof With Tesla\u2019s Shanghai Plant",
+        "url": "https://www.tikr.com/blog/musk-starlink-is-illegal-in-china-a-merger-would-put-it-under-one-roof-with-teslas-shanghai-plant?ref=yahoofinance&tlnk=yf-261124-vfhjmjq2",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.8053545355796814
+      },
+      {
+        "title": "Tesla, SpaceX Reportedly Pick Board Members To Negotiate Elon Musk's Mega Merger",
+        "url": "https://www.investors.com/news/tesla-spacex-board-members-elon-musk-merger/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "positive",
+        "sentimentScore": 0.9143205881118774
+      },
+      {
+        "title": "Lucid, Uber Edge Closer To Taking On Tesla\u2019s Robotaxis \u2013 Public Launch Targeted For Q1 2027",
+        "url": "https://stocktwits.com/news-articles/markets/equity/lucid-uber-edge-closer-to-taking-on-tesla-s-robotaxis-public-launch-targeted-for-q1-2027/cNbsfJiR9kp",
+        "publisher": "Stocktwits",
+        "sentiment": "negative",
+        "sentimentScore": 0.875546932220459
       }
     ],
     "sentimentSummary": {
       "counts": {
         "positive": 5,
-        "neutral": 1,
-        "negative": 4
+        "neutral": 3,
+        "negative": 2
       },
       "ratios": {
         "positive": 0.5,
-        "neutral": 0.1,
-        "negative": 0.4
+        "neutral": 0.3,
+        "negative": 0.2
       },
       "total": 10
     }

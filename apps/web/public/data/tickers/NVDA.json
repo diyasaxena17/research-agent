@@ -1,13 +1,13 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-11-23T17:33:04Z",
+  "asOf": "2026-11-24T17:03:59Z",
   "metrics": {
-    "cumulativeReturn": -0.08950970180623774,
+    "cumulativeReturn": -0.1734867030375563,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5254612862093166,
-    "downsideDeviation": 0.3138662612388436,
-    "betaVsBenchmark": 2.414,
-    "lastClose": 166.2100067138672
+    "annualizedVolatility": 0.5258078274638062,
+    "downsideDeviation": 0.3248378261904485,
+    "betaVsBenchmark": 2.415,
+    "lastClose": 150.8800048828125
   },
   "priceSeries": [
     {
@@ -1012,92 +1012,96 @@
     },
     {
       "date": "2026-11-23",
-      "close": 166.2100067138672
+      "close": 165.0500030517578
+    },
+    {
+      "date": "2026-11-24",
+      "close": 150.8800048828125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Jensen Huang is back atop Nvidia. He has a long road ahead in Washington.",
-        "url": "https://finance.yahoo.com/markets/article/jensen-huang-is-back-atop-nvidia-he-has-a-long-road-ahead-in-washington-164747640.html",
+        "title": "Huang faces 3 camps of GOP skeptics ahead of congressional grilling",
+        "url": "https://finance.yahoo.com/markets/article/huang-faces-3-camps-of-gop-skeptics-ahead-of-congressional-grilling-164400869.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.8782171607017517
+        "sentimentScore": 0.8813954591751099
       },
       {
-        "title": "Bitcoin bottoms on 4-year anniversary of FTX low: Nvidia rips 30%",
-        "url": "https://finance.yahoo.com/video/bitcoin-bottoms-4-anniversary-ftx-170000657.html",
+        "title": "Who is holding Jensen Huang accountable? It sure looks like nobody",
+        "url": "https://finance.yahoo.com/video/who-is-holding-jensen-huang-accountable-it-sure-looks-like-nobody-154255467.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9527953267097473
+        "sentiment": "positive",
+        "sentimentScore": 0.8464102149009705
       },
       {
-        "title": "Wall Street analysts cheer Jensen Huang's return to Nvidia \u2014 but they still have concerns",
-        "url": "https://finance.yahoo.com/markets/article/wall-street-analyst-races-to-upgrade-nvidia-as-jensen-huang-returns-cites-clown-like-board-response-164614996.html",
+        "title": "What social media is saying about Jensen Huang's Nvidia comeback",
+        "url": "https://finance.yahoo.com/video/what-social-media-is-saying-about-jensen-huangs-nvidia-comeback-154237606.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.941849410533905
+      },
+      {
+        "title": "Despite Jensen's return, Nvidia still needs to address several management issues",
+        "url": "https://finance.yahoo.com/video/despite-jensens-return-nvidia-still-153000278.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.610785722732544
+      },
+      {
+        "title": "Who is holding Jensen Huang accountable at Nvidia now?",
+        "url": "https://finance.yahoo.com/video/who-is-holding-jensen-huang-accountable-at-nvidia-now-152401001.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.5962584614753723
+      },
+      {
+        "title": "Nvidia stock in focus: Why CEO comebacks are usually good for shares",
+        "url": "https://finance.yahoo.com/video/nvidia-stock-in-focus-why-ceo-comebacks-are-usually-good-for-shares-151307354.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8356074690818787
+      },
+      {
+        "title": "More shoes to drop: Nvidia's turmoil isn't over with Huang back",
+        "url": "https://finance.yahoo.com/video/more-shoes-to-drop-nvidias-turmoil-isnt-over-with-huang-back-145606522.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.5727735161781311
+      },
+      {
+        "title": "Why bringing Jensen Huang back was Nvidia's 'least bad' option",
+        "url": "https://finance.yahoo.com/video/why-bringing-jensen-huang-back-was-nvidias-least-bad-option-145052627.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.5737285017967224
+      },
+      {
+        "title": "Nvidia jumped 31% on Jensen Huang's return. A day later, the AI trade sold off: AlphaCheck",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-leads-semiconductors-lower-alphacheck-144509267.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.643568754196167
+        "sentiment": "positive",
+        "sentimentScore": 0.7630483508110046
       },
       {
-        "title": "Will Jensen Huang return to Nvidia humbled, or just look the part?",
-        "url": "https://finance.yahoo.com/video/jensen-huang-return-nvidia-humbled-163000928.html",
+        "title": "This week shows Jensen Huang is now the market's biggest force",
+        "url": "https://finance.yahoo.com/video/this-week-shows-jensen-huang-is-now-the-markets-biggest-force-144049732.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8797804713249207
-      },
-      {
-        "title": "Nvidia's 30% rally: What does it mean for bitcoin?",
-        "url": "https://finance.yahoo.com/video/nvidias-30-rally-what-does-it-mean-for-bitcoin-162616619.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8973450660705566
-      },
-      {
-        "title": "Nasdaq futures tripped a circuit breaker built for market crashes as Jensen Huang returned to Nvidia",
-        "url": "https://finance.yahoo.com/markets/stocks/article/nasdaq-futures-tripped-a-circuit-breaker-built-for-market-crashes-as-jensen-huang-returned-to-nvidia-162506665.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.728773832321167
-      },
-      {
-        "title": "Jensen Huang back at Nvidia, stock soars; Anthropic slides",
-        "url": "https://finance.yahoo.com/video/jensen-huang-back-at-nvidia-stock-soars-anthropic-slides-161339662.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "negative",
-        "sentimentScore": 0.5493631958961487
-      },
-      {
-        "title": "Jensen Huang back as Nvidia CEO after 12 days: Shares surge 30%",
-        "url": "https://finance.yahoo.com/video/jensen-huang-back-as-nvidia-ceo-after-12-days-shares-surge-30-161302539.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "negative",
-        "sentimentScore": 0.7298710346221924
-      },
-      {
-        "title": "Nvidia stock: How to trade Jensen Huang's return as CEO",
-        "url": "https://finance.yahoo.com/video/nvidia-stock-how-to-trade-jensen-huangs-return-as-ceo-161038541.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9093977808952332
-      },
-      {
-        "title": "Nvidia's $115B neocloud exposure and what its backstops really cover",
-        "url": "https://finance.yahoo.com/video/nvidias-115b-neocloud-exposure-and-what-its-backstops-really-cover-154907019.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9362608790397644
+        "sentimentScore": 0.6969673037528992
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 3,
-        "negative": 2
+        "positive": 10,
+        "neutral": 0,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.3,
-        "negative": 0.2
+        "positive": 1.0,
+        "neutral": 0.0,
+        "negative": 0.0
       },
       "total": 10
     }

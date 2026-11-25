@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-11-24T17:03:59Z",
+  "asOf": "2026-11-25T16:53:35Z",
   "metrics": {
-    "cumulativeReturn": -0.1734867030375563,
+    "cumulativeReturn": -0.20256440664061925,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5258078274638062,
-    "downsideDeviation": 0.3248378261904485,
-    "betaVsBenchmark": 2.415,
-    "lastClose": 150.8800048828125
+    "annualizedVolatility": 0.5286831305615143,
+    "downsideDeviation": 0.3294855576412809,
+    "betaVsBenchmark": 2.441,
+    "lastClose": 141.8000030517578
   },
   "priceSeries": [
-    {
-      "date": "2025-11-24",
-      "close": 182.5500030517578
-    },
     {
       "date": "2025-11-25",
       "close": 177.82000732421875
@@ -1016,91 +1012,95 @@
     },
     {
       "date": "2026-11-24",
-      "close": 150.8800048828125
+      "close": 155.3800048828125
+    },
+    {
+      "date": "2026-11-25",
+      "close": 141.8000030517578
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Huang faces 3 camps of GOP skeptics ahead of congressional grilling",
-        "url": "https://finance.yahoo.com/markets/article/huang-faces-3-camps-of-gop-skeptics-ahead-of-congressional-grilling-164400869.html",
+        "title": "The $2 trillion chip rally is getting wiped out \u2014 here's what history says comes next",
+        "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.8813954591751099
+        "sentimentScore": 0.8613325953483582
       },
       {
-        "title": "Who is holding Jensen Huang accountable? It sure looks like nobody",
-        "url": "https://finance.yahoo.com/video/who-is-holding-jensen-huang-accountable-it-sure-looks-like-nobody-154255467.html",
+        "title": "Ten reasons the market is selling off again before Thanksgiving",
+        "url": "https://finance.yahoo.com/video/ten-reasons-the-market-is-selling-off-again-before-thanksgiving-160424234.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8464102149009705
+        "sentimentScore": 0.4722459018230438
       },
       {
-        "title": "What social media is saying about Jensen Huang's Nvidia comeback",
-        "url": "https://finance.yahoo.com/video/what-social-media-is-saying-about-jensen-huangs-nvidia-comeback-154237606.html",
+        "title": "Investing rules for those checking stocks during the Thanksgiving holiday",
+        "url": "https://finance.yahoo.com/video/investing-rules-for-those-checking-stocks-during-the-thanksgiving-holiday-153334098.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.941849410533905
+        "sentimentScore": 0.9250512719154358
       },
       {
-        "title": "Despite Jensen's return, Nvidia still needs to address several management issues",
-        "url": "https://finance.yahoo.com/video/despite-jensens-return-nvidia-still-153000278.html",
+        "title": "Dan Ives: Nvidia sell-off a 'growth scare,' not a demand problem",
+        "url": "https://finance.yahoo.com/video/dan-ives-nvidia-sell-off-a-growth-scare-not-a-demand-problem-151140023.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.610785722732544
+        "sentimentScore": 0.5854173302650452
       },
       {
-        "title": "Who is holding Jensen Huang accountable at Nvidia now?",
-        "url": "https://finance.yahoo.com/video/who-is-holding-jensen-huang-accountable-at-nvidia-now-152401001.html",
+        "title": "5 reasons Nvidia stock is stumbling",
+        "url": "https://finance.yahoo.com/video/5-reasons-nvidia-stock-is-stumbling-145638309.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.5962584614753723
+        "sentimentScore": 0.9125181436538696
       },
       {
-        "title": "Nvidia stock in focus: Why CEO comebacks are usually good for shares",
-        "url": "https://finance.yahoo.com/video/nvidia-stock-in-focus-why-ceo-comebacks-are-usually-good-for-shares-151307354.html",
+        "title": "10 things fueling this nasty market pullback",
+        "url": "https://finance.yahoo.com/video/10-things-fueling-this-nasty-market-pullback-144906243.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8356074690818787
+        "sentimentScore": 0.5445822477340698
       },
       {
-        "title": "More shoes to drop: Nvidia's turmoil isn't over with Huang back",
-        "url": "https://finance.yahoo.com/video/more-shoes-to-drop-nvidias-turmoil-isnt-over-with-huang-back-145606522.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.5727735161781311
-      },
-      {
-        "title": "Why bringing Jensen Huang back was Nvidia's 'least bad' option",
-        "url": "https://finance.yahoo.com/video/why-bringing-jensen-huang-back-was-nvidias-least-bad-option-145052627.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.5737285017967224
-      },
-      {
-        "title": "Nvidia jumped 31% on Jensen Huang's return. A day later, the AI trade sold off: AlphaCheck",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-leads-semiconductors-lower-alphacheck-144509267.html",
+        "title": "Nvidia, AMD, and Micron stocks sink as investors flee AI trade",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-amd-micron-stocks-sink-as-investors-flee-ai-trade-134518921.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.7630483508110046
+        "sentiment": "neutral",
+        "sentimentScore": 0.9638209342956543
       },
       {
-        "title": "This week shows Jensen Huang is now the market's biggest force",
-        "url": "https://finance.yahoo.com/video/this-week-shows-jensen-huang-is-now-the-markets-biggest-force-144049732.html",
+        "title": "Trump: Pardoning Jensen Huang is 'always an option'",
+        "url": "https://finance.yahoo.com/video/trump-pardoning-jensen-huang-is-always-an-option-144101609.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.6969673037528992
+        "sentimentScore": 0.8638015389442444
+      },
+      {
+        "title": "Jensen Huang is a 'national treasure,' this strategist explains",
+        "url": "https://finance.yahoo.com/video/jensen-huang-national-treasure-strategist-130000326.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8621835708618164
+      },
+      {
+        "title": "Stock Market Today: Dow Falls 700 Points, Nasdaq Off 4%; Nutanix Dives On CEO Exit (Live Coverage)",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-inflation-data-nvidia-anthropic/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9549031257629395
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 10,
-        "neutral": 0,
+        "positive": 8,
+        "neutral": 2,
         "negative": 0
       },
       "ratios": {
-        "positive": 1.0,
-        "neutral": 0.0,
+        "positive": 0.8,
+        "neutral": 0.2,
         "negative": 0.0
       },
       "total": 10

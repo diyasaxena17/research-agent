@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-11-24T17:03:58Z",
+  "asOf": "2026-11-25T16:53:34Z",
   "metrics": {
-    "cumulativeReturn": 0.049198327688225296,
+    "cumulativeReturn": 0.008668965492532044,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.3407306625733237,
-    "downsideDeviation": 0.2180350844211981,
-    "betaVsBenchmark": 0.935,
-    "lastClose": 497.32000732421875
+    "annualizedVolatility": 0.3420002814254103,
+    "downsideDeviation": 0.22013097872754028,
+    "betaVsBenchmark": 0.947,
+    "lastClose": 481.125
   },
   "priceSeries": [
-    {
-      "date": "2025-11-24",
-      "close": 474.0
-    },
     {
       "date": "2025-11-25",
       "close": 476.989990234375
@@ -1016,92 +1012,96 @@
     },
     {
       "date": "2026-11-24",
-      "close": 497.32000732421875
+      "close": 496.1300048828125
+    },
+    {
+      "date": "2026-11-25",
+      "close": 481.125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Who is holding Jensen Huang accountable? It sure looks like nobody",
-        "url": "https://finance.yahoo.com/video/who-is-holding-jensen-huang-accountable-it-sure-looks-like-nobody-154255467.html",
+        "title": "Microsoft declares a code red in the middle of a 'Patchpocalypse'",
+        "url": "https://finance.yahoo.com/markets/article/microsoft-declares-a-code-red-in-the-middle-of-a-patchpocalypse-193740712.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7735620737075806
+      },
+      {
+        "title": "Prediction: IREN\u2019s Microsoft Deal Could Be Just the Beginning of Its Next Growth Phase",
+        "url": "https://247wallst.com/investing/2026/11/25/prediction-irens-microsoft-deal-could-be-just-the-beginning-of-its-next-growth-phase-massive-upside-ahead/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.5968887805938721
+      },
+      {
+        "title": "Tariffs are back as Anthropic sinks further below its IPO price",
+        "url": "https://finance.yahoo.com/video/tariffs-are-back-as-anthropic-sinks-further-below-its-ipo-price-160524926.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9218276739120483
+      },
+      {
+        "title": "Microsoft-Backed OpenAI Faces Another ChatGPT Setback",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-backed-openai-faces-another-155758431.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9468194246292114
+      },
+      {
+        "title": "Microsoft Stocks Fall 2.53% as Hyperscalers Join AI Selloff",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-53-154006144.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9641602635383606
+      },
+      {
+        "title": "The CIA, FBI, and US Treasury were all hit by cyberattacks: What to know",
+        "url": "https://finance.yahoo.com/video/the-cia-fbi-and-us-treasury-were-all-hit-by-cyberattacks-what-to-know-153304373.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8464102149009705
+        "sentimentScore": 0.5690316557884216
       },
       {
-        "title": "The Gates Foundation Trust Sold 2.2 Million Berkshire Shares and Opened a $155 Million Dollar Tree Stake",
-        "url": "https://247wallst.com/investing/2026/11/24/the-gates-foundation-trust-sold-2-2-million-berkshire-shares-and-opened-a-155-million-dollar-tree-stake/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8714303374290466
-      },
-      {
-        "title": "Nvidia Shatters Microsoft's Historic Stock Market Record",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shatters-microsofts-historic-stock-164825111.html",
-        "publisher": "GuruFocus.com",
+        "title": "Nasdaq slides 4% as AI selloff, tariff proposals rattle Wall St",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slide-over-2-100822079.html",
+        "publisher": "Reuters",
         "sentiment": "neutral",
-        "sentimentScore": 0.7966940999031067
+        "sentimentScore": 0.9460279941558838
       },
       {
-        "title": "The Fed Just Said AI May Be a Major Threat to the U.S. Economy",
-        "url": "https://247wallst.com/investing/2026/11/24/the-fed-just-said-ai-may-be-a-major-threat-to-the-u-s-economy/",
-        "publisher": "24/7 Wall St.",
+        "title": "Nasdaq 100 on pace to enter bear market as AI trade melts down: AlphaCheck",
+        "url": "https://finance.yahoo.com/markets/article/ai-trade-melts-down-as-tarrif-worries-fed-hike-odds-spook-market-alphacheck-150907700.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.7575101852416992
+      },
+      {
+        "title": "Allstate suffers multi-day tech outage ahead of Thanksgiving",
+        "url": "https://finance.yahoo.com/technology/articles/allstate-suffers-multi-day-tech-150837653.html",
+        "publisher": "TechCrunch",
         "sentiment": "neutral",
-        "sentimentScore": 0.6817865967750549
+        "sentimentScore": 0.9667044878005981
       },
       {
-        "title": "Jensen Huang Is Back at Nvidia, but Wall Street Is Already Getting Nervous Again",
-        "url": "https://247wallst.com/investing/2026/11/24/jensen-huang-is-back-at-nvidia-but-wall-street-is-already-getting-nervous-again/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.6157786846160889
-      },
-      {
-        "title": "What Is Driving Palantir Stock?",
-        "url": "https://www.trefis.com/stock/pltr/articles/628622/what-is-driving-palantir-stock-2/2026-11-24",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.7670475244522095
-      },
-      {
-        "title": "Spotify Restores Service After Outage Hits Thousands",
-        "url": "https://finance.yahoo.com/media-advertising/articles/spotify-restores-outage-hits-thousands-160922885.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.4145255982875824
-      },
-      {
-        "title": "Bessent Warns the Fed Could Be Making a \u201cPolicy Mistake\u201d if It Over-Tightens",
-        "url": "https://247wallst.com/investing/2026/11/24/bessent-warns-the-fed-could-be-making-a-policy-mistake-if-it-over-tightens/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9424793124198914
-      },
-      {
-        "title": "Think Nvidia\u2019s Surge Didn\u2019t Affect You? It Probably Had a Bigger Impact Than You Realize",
-        "url": "https://www.investopedia.com/think-nvidia-s-surge-didn-t-affect-you-it-probably-had-a-bigger-impact-than-you-realize-nvda-stock-12275417",
-        "publisher": "Investopedia",
-        "sentiment": "positive",
-        "sentimentScore": 0.8292423486709595
-      },
-      {
-        "title": "Oracle Is a Higher-Leverage, Cash-Hungry Twin to Microsoft",
-        "url": "https://247wallst.com/investing/2026/11/24/oracle-is-a-higher-leverage-cash-hungry-twin-to-microsoft/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8150429725646973
+        "title": "Bright Horizon utility lands Microsoft data center deals amid Wyoming buildout",
+        "url": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+        "publisher": "Utility Dive",
+        "sentiment": "negative",
+        "sentimentScore": 0.8100914359092712
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 3,
-        "negative": 0
+        "positive": 2,
+        "neutral": 6,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.3,
-        "negative": 0.0
+        "positive": 0.2,
+        "neutral": 0.6,
+        "negative": 0.2
       },
       "total": 10
     }

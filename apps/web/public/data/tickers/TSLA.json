@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-11-24T17:03:59Z",
+  "asOf": "2026-11-25T16:53:35Z",
   "metrics": {
-    "cumulativeReturn": -0.09695295371047741,
+    "cumulativeReturn": -0.13288026056220015,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4708197702324926,
-    "downsideDeviation": 0.33755391111770583,
+    "annualizedVolatility": 0.4735073469540562,
+    "downsideDeviation": 0.34130475465183935,
     "betaVsBenchmark": 2.094,
-    "lastClose": 377.2749938964844
+    "lastClose": 363.6700134277344
   },
   "priceSeries": [
-    {
-      "date": "2025-11-24",
-      "close": 417.7799987792969
-    },
     {
       "date": "2025-11-25",
       "close": 419.3999938964844
@@ -1016,92 +1012,96 @@
     },
     {
       "date": "2026-11-24",
-      "close": 377.2749938964844
+      "close": 384.67999267578125
+    },
+    {
+      "date": "2026-11-25",
+      "close": 363.6700134277344
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Have robotaxis hit a tipping point? Wall Street and experts are split.",
-        "url": "https://finance.yahoo.com/markets/stocks/article/have-robotaxis-hit-a-tipping-point-wall-street-and-experts-are-split-150000412.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7018023133277893
-      },
-      {
-        "title": "Tesla and SpaceX assemble deal teams for a merger that could give Musk majority control",
-        "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-assemble-deal-teams-for-a-merger-that-could-give-musk-majority-control-144555932.html",
-        "publisher": "Yahoo Finance",
+        "title": "Ten reasons the market is selling off again before Thanksgiving",
+        "url": "https://finance.yahoo.com/video/ten-reasons-the-market-is-selling-off-again-before-thanksgiving-160424234.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.6771766543388367
+        "sentimentScore": 0.4722459018230438
       },
       {
-        "title": "Top Midday Stories: Anthropic Falls Below $83 IPO Price; Sanofi to Buy Insmed",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-anthropic-falls-165630459.html",
-        "publisher": "MT Newswires",
+        "title": "Tesla and SpaceX stocks sink as merger concerns mount",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-stocks-sink-as-merger-concerns-mount-154159372.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.7385500073432922
+        "sentimentScore": 0.9638879895210266
       },
       {
-        "title": "Tesla Stocks Slip 1.74% Even as EU Registrations Jump 83.5% in October",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-74-165500772.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9629712104797363
-      },
-      {
-        "title": "At Today\u2019s Prices, a Tesla Share Is Worth 3 SpaceX Shares. One Tesla Bull Wants 4.2",
-        "url": "https://www.tikr.com/blog/at-todays-prices-a-tesla-share-is-worth-3-spacex-shares-one-tesla-bull-wants-4-2?ref=yahoofinance&tlnk=yf-261124-fpm9fr23",
+        "title": "Tesla Sinks 5%, Sandisk Down 13% as AI Selloff Deepens and EU Stalls FSD Approval",
+        "url": "https://www.tikr.com/blog/tesla-sinks-5-sandisk-down-13-as-ai-selloff-deepens-and-eu-stalls-fsd-approval?ref=yahoofinance&tlnk=yf-261125-3jjqvxp5",
         "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.9513491988182068
+        "sentiment": "neutral",
+        "sentimentScore": 0.9565805792808533
       },
       {
-        "title": "Tesla Robotaxi Rival Starts Road Tests Without A Safety Monitor",
-        "url": "https://www.investors.com/news/tesla-robotaxi-uber-lucid-nuro-cybercab/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "positive",
-        "sentimentScore": 0.8630392551422119
-      },
-      {
-        "title": "Lucid Rises 4% as Driverless Robotaxi Testing With Nuro and Uber Begins; Tesla Falls 2% Amid SpaceX Merger Talks, Rivian Edges Higher",
-        "url": "https://247wallst.com/investing/2026/11/24/lucid-rises-4-as-driverless-robotaxi-testing-with-nuro-and-uber-begins-tesla-falls-2-amid-spacex-merger-talks-rivian-edges-higher/",
+        "title": "Tesla Slides 6% as EU Delays Vote on Its Self-Driving Software; Rivian and Lucid Drop 4%",
+        "url": "https://247wallst.com/investing/2026/11/25/tesla-slides-6-as-eu-delays-vote-on-its-self-driving-software-rivian-and-lucid-drop-4/",
         "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9297086596488953
+        "sentiment": "neutral",
+        "sentimentScore": 0.9643579125404358
       },
       {
-        "title": "Musk: Starlink \u201cIs Illegal\u201d in China. A Merger Would Put It Under One Roof With Tesla\u2019s Shanghai Plant",
-        "url": "https://www.tikr.com/blog/musk-starlink-is-illegal-in-china-a-merger-would-put-it-under-one-roof-with-teslas-shanghai-plant?ref=yahoofinance&tlnk=yf-261124-vfhjmjq2",
-        "publisher": "TIKR",
+        "title": "The Manager of the World\u2019s Largest Sovereign Wealth Fund on AI, Government Bonds, Real Estate",
+        "url": "https://www.barrons.com/articles/ai-bonds-real-estate-741188d3?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
         "sentiment": "positive",
-        "sentimentScore": 0.8053545355796814
+        "sentimentScore": 0.9416487216949463
       },
       {
-        "title": "Tesla, SpaceX Reportedly Pick Board Members To Negotiate Elon Musk's Mega Merger",
-        "url": "https://www.investors.com/news/tesla-spacex-board-members-elon-musk-merger/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
+        "title": "Li Auto\u2019s Losses Narrow and a Weak Sales Outlook Isn\u2019t Spoiling the Stock\u2019s Rally",
+        "url": "https://www.barrons.com/articles/li-auto-earnings-stock-price-tesla-nio-1fac7658?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.920051097869873
+      },
+      {
+        "title": "Alphabet Is Most Beat Down AI Company",
+        "url": "https://247wallst.com/investing/2026/11/25/alphabet-is-most-beat-down-ai-company/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7678513526916504
+      },
+      {
+        "title": "\u2018Big Short\u2019 investor snubs Tesla stock, echoes Buffett on $1,000 play",
+        "url": "https://www.thestreet.com/investing/steve-eisman-snubs-tesla-stock-buffett-1000-sp500",
+        "publisher": "TheStreet",
         "sentiment": "positive",
-        "sentimentScore": 0.9143205881118774
+        "sentimentScore": 0.6435538530349731
       },
       {
-        "title": "Lucid, Uber Edge Closer To Taking On Tesla\u2019s Robotaxis \u2013 Public Launch Targeted For Q1 2027",
-        "url": "https://stocktwits.com/news-articles/markets/equity/lucid-uber-edge-closer-to-taking-on-tesla-s-robotaxis-public-launch-targeted-for-q1-2027/cNbsfJiR9kp",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.875546932220459
+        "title": "Anthropic, Nvidia, Micron, Dell, HP, Deere, and More Stocks That Explain Today\u2019s Market",
+        "url": "https://www.barrons.com/articles/stock-movers-07929503?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.9494638442993164
+      },
+      {
+        "title": "SpaceX Slides 5% as Gary Black Warns a Tesla Bid Could Push It Below $100; Rocket Lab and AST SpaceMobile Drop 4%",
+        "url": "https://247wallst.com/investing/2026/11/25/spacex-slides-5-as-gary-black-warns-a-tesla-bid-could-push-it-below-100-rocket-lab-and-ast-spacemobile-drop-4/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9675425291061401
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 3,
-        "negative": 2
+        "positive": 4,
+        "neutral": 6,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.3,
-        "negative": 0.2
+        "positive": 0.4,
+        "neutral": 0.6,
+        "negative": 0.0
       },
       "total": 10
     }

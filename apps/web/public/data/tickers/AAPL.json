@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-11-24T17:03:58Z",
+  "asOf": "2026-11-25T16:53:34Z",
   "metrics": {
-    "cumulativeReturn": 0.27379305318112435,
+    "cumulativeReturn": 0.25654400246458886,
     "maxDrawdown": -0.1382298375943204,
-    "annualizedVolatility": 0.24932872345547377,
-    "downsideDeviation": 0.16999713405634623,
-    "betaVsBenchmark": 0.569,
-    "lastClose": 351.4649963378906
+    "annualizedVolatility": 0.2502631693930391,
+    "downsideDeviation": 0.1708557049541675,
+    "betaVsBenchmark": 0.575,
+    "lastClose": 348.0249938964844
   },
   "priceSeries": [
-    {
-      "date": "2025-11-24",
-      "close": 275.9200134277344
-    },
     {
       "date": "2025-11-25",
       "close": 276.9700012207031
@@ -1016,80 +1012,84 @@
     },
     {
       "date": "2026-11-24",
-      "close": 351.4649963378906
+      "close": 354.07000732421875
+    },
+    {
+      "date": "2026-11-25",
+      "close": 348.0249938964844
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Who is holding Jensen Huang accountable? It sure looks like nobody",
-        "url": "https://finance.yahoo.com/video/who-is-holding-jensen-huang-accountable-it-sure-looks-like-nobody-154255467.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8464102149009705
-      },
-      {
-        "title": "Jensen Huang's return revives an old Wall Street trade: Bet on the comeback CEO",
-        "url": "https://finance.yahoo.com/markets/article/jensen-huangs-return-revives-an-old-wall-street-trade-bet-on-the-comeback-ceo-124308005.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.6971948742866516
-      },
-      {
-        "title": "Apple Set to Revive Popular Product Line After Years",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-set-revive-popular-product-164314724.html",
+        "title": "Nvidia Chipmaker TSMC Sends $22.6 Billion AI Signal",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chipmaker-tsmc-sends-22-162725540.html",
         "publisher": "GuruFocus.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.5439388751983643
-      },
-      {
-        "title": "Anduril\u2019s Palmer Luckey Thinks \u201cMost AI Is Going to Run Locally.\u201d That\u2019s a Bet on Apple",
-        "url": "https://www.tikr.com/blog/andurils-palmer-luckey-thinks-most-ai-is-going-to-run-locally-thats-a-bet-on-apple?ref=yahoofinance&tlnk=yf-261124-9x2g364x",
-        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.8755502104759216
+        "sentimentScore": 0.7322152853012085
       },
       {
-        "title": "Bessent Warns the Fed Could Be Making a \u201cPolicy Mistake\u201d if It Over-Tightens",
-        "url": "https://247wallst.com/investing/2026/11/24/bessent-warns-the-fed-could-be-making-a-policy-mistake-if-it-over-tightens/",
+        "title": "How Warren Buffett Makes Billions from Dividends: Top 10 Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-makes-billions-dividends-161220808.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "positive",
+        "sentimentScore": 0.928464412689209
+      },
+      {
+        "title": "Top AI Spenders Pay Nearly $10K Monthly Per Worker. Typical Firm Pays $16. Cathie Wood Says, \u2018That\u2019s How Early We Are In This Cycle\u2019",
+        "url": "https://finance.yahoo.com/technology/ai/articles/top-ai-spenders-pay-nearly-152740066.html",
+        "publisher": "Benzinga",
+        "sentiment": "positive",
+        "sentimentScore": 0.7990208268165588
+      },
+      {
+        "title": "Alphabet Is Most Beat Down AI Company",
+        "url": "https://247wallst.com/investing/2026/11/25/alphabet-is-most-beat-down-ai-company/",
         "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.9424793124198914
+        "sentimentScore": 0.7678513526916504
       },
       {
-        "title": "Think Nvidia\u2019s Surge Didn\u2019t Affect You? It Probably Had a Bigger Impact Than You Realize",
-        "url": "https://www.investopedia.com/think-nvidia-s-surge-didn-t-affect-you-it-probably-had-a-bigger-impact-than-you-realize-nvda-stock-12275417",
-        "publisher": "Investopedia",
-        "sentiment": "positive",
-        "sentimentScore": 0.8292423486709595
-      },
-      {
-        "title": "Stocks give back gains as Anthropic dips below IPO price",
-        "url": "https://finance.yahoo.com/video/stocks-give-back-gains-as-anthropic-dips-below-ipo-price-154408548.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6629613637924194
-      },
-      {
-        "title": "Despite Jensen's return, Nvidia still needs to address several management issues",
-        "url": "https://finance.yahoo.com/video/despite-jensens-return-nvidia-still-153000278.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.610785722732544
-      },
-      {
-        "title": "Nvidia stock in focus: Why CEO comebacks are usually good for shares",
-        "url": "https://finance.yahoo.com/video/nvidia-stock-in-focus-why-ceo-comebacks-are-usually-good-for-shares-151307354.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8356074690818787
-      },
-      {
-        "title": "Target vs. Walmart: Which Consumer Goods Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/11/24/target-vs-walmart-which-consumer-goods-stock-is-a-better-buy-for-2027/",
+        "title": "The Next Big Healthcare Revolution Is Already Here. This Stock Could Cash In.",
+        "url": "https://www.fool.com/investing/2026/11/25/the-next-big-healthcare-revolution-is-already-here-this-stock-could-cash-in/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8643022179603577
+        "sentimentScore": 0.7340456247329712
+      },
+      {
+        "title": "The Zacks Analyst Blog Highlights Apple, Philip Morris, Intel and Crimson Wine",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-152500421.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.9378315806388855
+      },
+      {
+        "title": "Warren Buffett and Greg Abel Collect Billions From These Untouchable Berkshire Hathaway Dividend Stocks",
+        "url": "https://247wallst.com/investing/2026/11/25/warren-buffett-and-greg-abel-collect-billions-from-these-untouchable-berkshire-hathaway-dividend-stocks/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9336816072463989
+      },
+      {
+        "title": "USA Rare Earth Drops 6% as China Extends Mineral Export Pause and New U.S. Tariffs Loom; Critical Metals Declines 5%, MP Materials Falls 3%",
+        "url": "https://247wallst.com/investing/2026/11/25/usa-rare-earth-drops-6-as-china-extends-mineral-export-pause-and-new-u-s-tariffs-loom-critical-metals-declines-5-mp-materials-falls-3/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9563554525375366
+      },
+      {
+        "title": "Prediction: Qualcomm Becomes the Top Auto Chipmaker in 2027, \u201ca Story the Market Has Quietly Ignored,\u201d per SemiAnalysis",
+        "url": "https://www.tikr.com/blog/qualcomm-top-auto-chipmaker-2027-semianalysis-prediction?ref=yahoofinance&tlnk=yf-261125-96xwhg7w",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.6894980072975159
+      },
+      {
+        "title": "Market Chatter: Trump to Preside Over Taiwan Semiconductor Plant Expansion Ceremony in Arizona",
+        "url": "https://finance.yahoo.com/technology/articles/market-chatter-trump-preside-over-130436480.html",
+        "publisher": "MT Newswires",
+        "sentiment": "positive",
+        "sentimentScore": 0.6067941784858704
       }
     ],
     "sentimentSummary": {

@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-11-25T16:53:35Z",
+  "asOf": "2026-11-26T16:31:17Z",
   "metrics": {
-    "cumulativeReturn": -0.13288026056220015,
+    "cumulativeReturn": -0.10886580098844101,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4735073469540562,
-    "downsideDeviation": 0.34130475465183935,
-    "betaVsBenchmark": 2.094,
-    "lastClose": 363.6700134277344
+    "annualizedVolatility": 0.47110368852572915,
+    "downsideDeviation": 0.337769797627704,
+    "betaVsBenchmark": 2.098,
+    "lastClose": 380.1400146484375
   },
   "priceSeries": [
-    {
-      "date": "2025-11-25",
-      "close": 419.3999938964844
-    },
     {
       "date": "2025-11-26",
       "close": 426.5799865722656
@@ -1016,92 +1012,92 @@
     },
     {
       "date": "2026-11-25",
-      "close": 363.6700134277344
+      "close": 380.1400146484375
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Ten reasons the market is selling off again before Thanksgiving",
-        "url": "https://finance.yahoo.com/video/ten-reasons-the-market-is-selling-off-again-before-thanksgiving-160424234.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.4722459018230438
-      },
-      {
-        "title": "Tesla and SpaceX stocks sink as merger concerns mount",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-stocks-sink-as-merger-concerns-mount-154159372.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9638879895210266
-      },
-      {
-        "title": "Tesla Sinks 5%, Sandisk Down 13% as AI Selloff Deepens and EU Stalls FSD Approval",
-        "url": "https://www.tikr.com/blog/tesla-sinks-5-sandisk-down-13-as-ai-selloff-deepens-and-eu-stalls-fsd-approval?ref=yahoofinance&tlnk=yf-261125-3jjqvxp5",
+        "title": "Lucid Sinks 13% in a Week as the Tech Selloff Hits EV Stocks. Seaport Sets a $1 Target",
+        "url": "https://www.tikr.com/blog/lucid-sinks-13-in-a-week-as-the-tech-selloff-hits-ev-stocks-seaport-sets-a-1-target?ref=yahoofinance&tlnk=yf-261126-44rpr8gm",
         "publisher": "TIKR",
         "sentiment": "neutral",
-        "sentimentScore": 0.9565805792808533
+        "sentimentScore": 0.8567808866500854
       },
       {
-        "title": "Tesla Slides 6% as EU Delays Vote on Its Self-Driving Software; Rivian and Lucid Drop 4%",
-        "url": "https://247wallst.com/investing/2026/11/25/tesla-slides-6-as-eu-delays-vote-on-its-self-driving-software-rivian-and-lucid-drop-4/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9643579125404358
+        "title": "General Motors Is Up 11% in a Month as the Nasdaq-100 Fell 10%. Is Its Nasdaq Switch Really That Good?",
+        "url": "https://www.tikr.com/blog/general-motors-is-up-11-in-a-month-as-the-nasdaq-100-fell-10-is-its-nasdaq-switch-really-that-good?ref=yahoofinance&tlnk=yf-261126-7326q54f",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.6909217238426208
       },
       {
-        "title": "The Manager of the World\u2019s Largest Sovereign Wealth Fund on AI, Government Bonds, Real Estate",
-        "url": "https://www.barrons.com/articles/ai-bonds-real-estate-741188d3?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
+        "title": "Tesla's Self-Driving Expansion in Europe Faces a Crucial Test",
+        "url": "https://finance.yahoo.com/technology/ai/articles/teslas-self-driving-expansion-europe-134400727.html",
+        "publisher": "Zacks",
         "sentiment": "positive",
-        "sentimentScore": 0.9416487216949463
+        "sentimentScore": 0.6754885315895081
       },
       {
-        "title": "Li Auto\u2019s Losses Narrow and a Weak Sales Outlook Isn\u2019t Spoiling the Stock\u2019s Rally",
-        "url": "https://www.barrons.com/articles/li-auto-earnings-stock-price-tesla-nio-1fac7658?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.920051097869873
+        "title": "Jensen Huang Says Grok Bot Consumption Is \u201cReally Skyrocketing.\u201d That\u2019s Good News for SpaceX",
+        "url": "https://www.tikr.com/blog/jensen-huang-says-grok-bot-consumption-is-really-skyrocketing-thats-good-news-for-spacex?ref=yahoofinance&tlnk=yf-261126-q7mrmmjx",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.9250669479370117
       },
       {
-        "title": "Alphabet Is Most Beat Down AI Company",
-        "url": "https://247wallst.com/investing/2026/11/25/alphabet-is-most-beat-down-ai-company/",
+        "title": "SpaceX and Elon Musk Will Each Give a Share to Every Active Trump Account",
+        "url": "https://247wallst.com/investing/2026/11/26/spacex-and-elon-musk-will-each-give-a-share-to-every-active-trump-account/",
         "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7678513526916504
-      },
-      {
-        "title": "\u2018Big Short\u2019 investor snubs Tesla stock, echoes Buffett on $1,000 play",
-        "url": "https://www.thestreet.com/investing/steve-eisman-snubs-tesla-stock-buffett-1000-sp500",
-        "publisher": "TheStreet",
         "sentiment": "positive",
-        "sentimentScore": 0.6435538530349731
+        "sentimentScore": 0.9166873693466187
       },
       {
-        "title": "Anthropic, Nvidia, Micron, Dell, HP, Deere, and More Stocks That Explain Today\u2019s Market",
-        "url": "https://www.barrons.com/articles/stock-movers-07929503?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.9494638442993164
-      },
-      {
-        "title": "SpaceX Slides 5% as Gary Black Warns a Tesla Bid Could Push It Below $100; Rocket Lab and AST SpaceMobile Drop 4%",
-        "url": "https://247wallst.com/investing/2026/11/25/spacex-slides-5-as-gary-black-warns-a-tesla-bid-could-push-it-below-100-rocket-lab-and-ast-spacemobile-drop-4/",
-        "publisher": "24/7 Wall St.",
+        "title": "Elon Musk warns AI\u2019s 2027 cash shortage will be \u2018nuts\u2019 as industry could need billions more. Protect your retirement",
+        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-2027-121500797.html",
+        "publisher": "Moneywise",
         "sentiment": "neutral",
-        "sentimentScore": 0.9675425291061401
+        "sentimentScore": 0.6963223814964294
+      },
+      {
+        "title": "JPMorgan Says S&P Could Waive Its Rules for a Tesla-SpaceX Merger. That\u2019s Good News for SpaceX Holders",
+        "url": "https://www.tikr.com/blog/jpmorgan-says-sp-could-waive-its-rules-for-a-tesla-spacex-merger-thats-good-news-for-spacex-holders?ref=yahoofinance&tlnk=yf-261126-gpc9wr29",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.7704052329063416
+      },
+      {
+        "title": "Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next?",
+        "url": "https://www.trefis.com/stock/ant/articles/629153/anthropic-broke-its-83-ipo-price-what-did-facebook-do-next/2026-11-26",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.8839327096939087
+      },
+      {
+        "title": "Energy Transition Update - Green Rain Energy Expands With Innovative EV Charging Deal",
+        "url": "https://finance.yahoo.com/energy/articles/energy-transition-green-rain-energy-113711470.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.8424743413925171
+      },
+      {
+        "title": "Michael Burry Turns Bullish, Exits Nasdaq Shorts but Eyes Nvidia at $200",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-turns-bullish-exits-113036657.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.5390249490737915
       }
     ],
     "sentimentSummary": {
       "counts": {
         "positive": 4,
-        "neutral": 6,
-        "negative": 0
+        "neutral": 2,
+        "negative": 4
       },
       "ratios": {
         "positive": 0.4,
-        "neutral": 0.6,
-        "negative": 0.0
+        "neutral": 0.2,
+        "negative": 0.4
       },
       "total": 10
     }

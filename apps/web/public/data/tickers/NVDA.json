@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-11-25T16:53:35Z",
+  "asOf": "2026-11-26T16:31:17Z",
   "metrics": {
-    "cumulativeReturn": -0.20256440664061925,
+    "cumulativeReturn": -0.17175187173271567,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5286831305615143,
-    "downsideDeviation": 0.3294855576412809,
-    "betaVsBenchmark": 2.441,
-    "lastClose": 141.8000030517578
+    "annualizedVolatility": 0.523715898774545,
+    "downsideDeviation": 0.32068480084611317,
+    "betaVsBenchmark": 2.422,
+    "lastClose": 149.3000030517578
   },
   "priceSeries": [
-    {
-      "date": "2025-11-25",
-      "close": 177.82000732421875
-    },
     {
       "date": "2025-11-26",
       "close": 180.25999450683594
@@ -1016,91 +1012,91 @@
     },
     {
       "date": "2026-11-25",
-      "close": 141.8000030517578
+      "close": 149.3000030517578
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "The $2 trillion chip rally is getting wiped out \u2014 here's what history says comes next",
-        "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8613325953483582
-      },
-      {
-        "title": "Ten reasons the market is selling off again before Thanksgiving",
-        "url": "https://finance.yahoo.com/video/ten-reasons-the-market-is-selling-off-again-before-thanksgiving-160424234.html",
+        "title": "Will Jensen Huang's second act as Nvidia CEO be different?",
+        "url": "https://finance.yahoo.com/video/jensen-huangs-second-act-nvidia-140000599.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.4722459018230438
+        "sentimentScore": 0.9306561350822449
       },
       {
-        "title": "Investing rules for those checking stocks during the Thanksgiving holiday",
-        "url": "https://finance.yahoo.com/video/investing-rules-for-those-checking-stocks-during-the-thanksgiving-holiday-153334098.html",
+        "title": "Jensen Huang 'absolutely could be fired again,' legal expert says",
+        "url": "https://finance.yahoo.com/video/jensen-huang-absolutely-could-fired-130000374.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9250512719154358
-      },
-      {
-        "title": "Dan Ives: Nvidia sell-off a 'growth scare,' not a demand problem",
-        "url": "https://finance.yahoo.com/video/dan-ives-nvidia-sell-off-a-growth-scare-not-a-demand-problem-151140023.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.5854173302650452
-      },
-      {
-        "title": "5 reasons Nvidia stock is stumbling",
-        "url": "https://finance.yahoo.com/video/5-reasons-nvidia-stock-is-stumbling-145638309.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9125181436538696
-      },
-      {
-        "title": "10 things fueling this nasty market pullback",
-        "url": "https://finance.yahoo.com/video/10-things-fueling-this-nasty-market-pullback-144906243.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.5445822477340698
-      },
-      {
-        "title": "Nvidia, AMD, and Micron stocks sink as investors flee AI trade",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-amd-micron-stocks-sink-as-investors-flee-ai-trade-134518921.html",
-        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9638209342956543
+        "sentimentScore": 0.9283334016799927
       },
       {
-        "title": "Trump: Pardoning Jensen Huang is 'always an option'",
-        "url": "https://finance.yahoo.com/video/trump-pardoning-jensen-huang-is-always-an-option-144101609.html",
+        "title": "5 things I'm thankful for in AI",
+        "url": "https://finance.yahoo.com/video/5-things-im-thankful-ai-120000522.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8638015389442444
+        "sentimentScore": 0.8052693605422974
       },
       {
-        "title": "Jensen Huang is a 'national treasure,' this strategist explains",
-        "url": "https://finance.yahoo.com/video/jensen-huang-national-treasure-strategist-130000326.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Meta Platforms Just Partnered With Walmart. Here's Why Investors Should Pay Attention",
+        "url": "https://www.fool.com/investing/2026/11/26/meta-platforms-just-partnered-with-walmart-here-s-why-investors-should-pay-attention/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8621835708618164
+        "sentimentScore": 0.8941618204116821
       },
       {
-        "title": "Stock Market Today: Dow Falls 700 Points, Nasdaq Off 4%; Nutanix Dives On CEO Exit (Live Coverage)",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-inflation-data-nvidia-anthropic/?src=A00220&yptr=yahoo",
+        "title": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-wild-ride-nasdaq-nvidia-slash-losses-anthropic-higher/?src=A00220&yptr=yahoo",
         "publisher": "Investor's Business Daily",
+        "sentiment": "positive",
+        "sentimentScore": 0.7383251190185547
+      },
+      {
+        "title": "Scott Bessent sends the Fed a stern warning it cannot ignore",
+        "url": "https://www.thestreet.com/fed/scott-bessent-sends-the-fed-a-stern-warning-it-cannot-ignore",
+        "publisher": "TheStreet",
         "sentiment": "neutral",
-        "sentimentScore": 0.9549031257629395
+        "sentimentScore": 0.7980943322181702
+      },
+      {
+        "title": "NVIDIA Just Dropped 31% in a Month. Will NVDA Stock Hit $125 or $200 First?",
+        "url": "https://247wallst.com/investing/2026/11/26/nvidia-just-dropped-31-in-a-month-will-nvda-stock-hit-125-or-200-first/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6053253412246704
+      },
+      {
+        "title": "S&P 500 Sell-Off: Here's Why I'm Not Panicking -- and What I'm Doing Instead",
+        "url": "https://www.fool.com/investing/2026/11/26/sp-500-sell-off-heres-why-im-not-panicking-and-what-im-doing-instead/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8865388631820679
+      },
+      {
+        "title": "Semiconductor Sales Will Soar to $2.6 Trillion in 2027. Buy This Top Stock Before It Skyrockets Next Year",
+        "url": "https://www.fool.com/investing/2026/11/26/semiconductor-sales-will-soar-to-usd2-6-trillion-in-2027-buy-this-top-stock-before-it-skyrockets-next-year/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8069918155670166
+      },
+      {
+        "title": "Worried About a Market Crash? 2 Gold Mining Stocks to Buy Before 2026 Ends.",
+        "url": "https://www.fool.com/investing/2026/11/26/worried-about-a-market-crash-2-gold-mining-stocks-to-buy-before-2026-ends/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.7891592979431152
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
-        "neutral": 2,
+        "positive": 7,
+        "neutral": 3,
         "negative": 0
       },
       "ratios": {
-        "positive": 0.8,
-        "neutral": 0.2,
+        "positive": 0.7,
+        "neutral": 0.3,
         "negative": 0.0
       },
       "total": 10

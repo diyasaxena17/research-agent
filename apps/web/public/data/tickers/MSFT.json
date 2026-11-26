@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-11-25T16:53:34Z",
+  "asOf": "2026-11-26T16:31:16Z",
   "metrics": {
-    "cumulativeReturn": 0.008668965492532044,
+    "cumulativeReturn": 0.00912459871427651,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.3420002814254103,
-    "downsideDeviation": 0.22013097872754028,
-    "betaVsBenchmark": 0.947,
-    "lastClose": 481.125
+    "annualizedVolatility": 0.3410925005569175,
+    "downsideDeviation": 0.21883069556040186,
+    "betaVsBenchmark": 0.94,
+    "lastClose": 489.92999267578125
   },
   "priceSeries": [
-    {
-      "date": "2025-11-25",
-      "close": 476.989990234375
-    },
     {
       "date": "2025-11-26",
       "close": 485.5
@@ -1016,91 +1012,91 @@
     },
     {
       "date": "2026-11-25",
-      "close": 481.125
+      "close": 489.92999267578125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Microsoft declares a code red in the middle of a 'Patchpocalypse'",
-        "url": "https://finance.yahoo.com/markets/article/microsoft-declares-a-code-red-in-the-middle-of-a-patchpocalypse-193740712.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7735620737075806
+        "title": "Which Funds With Software Exposure Fit Rising US AI Spending?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/funds-software-exposure-fit-rising-160905233.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.828859806060791
       },
       {
-        "title": "Prediction: IREN\u2019s Microsoft Deal Could Be Just the Beginning of Its Next Growth Phase",
-        "url": "https://247wallst.com/investing/2026/11/25/prediction-irens-microsoft-deal-could-be-just-the-beginning-of-its-next-growth-phase-massive-upside-ahead/",
+        "title": "The Economy Grew Way Faster Than First Reported: Q3 GDP Revised Up to 4.3%",
+        "url": "https://247wallst.com/investing/2026/11/26/the-economy-grew-way-faster-than-first-reported-q3-gdp-revised-up-to-4-3/",
         "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.5968887805938721
+        "sentimentScore": 0.9526758193969727
       },
       {
-        "title": "Tariffs are back as Anthropic sinks further below its IPO price",
-        "url": "https://finance.yahoo.com/video/tariffs-are-back-as-anthropic-sinks-further-below-its-ipo-price-160524926.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9218276739120483
-      },
-      {
-        "title": "Microsoft-Backed OpenAI Faces Another ChatGPT Setback",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-backed-openai-faces-another-155758431.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9468194246292114
-      },
-      {
-        "title": "Microsoft Stocks Fall 2.53% as Hyperscalers Join AI Selloff",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-53-154006144.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9641602635383606
-      },
-      {
-        "title": "The CIA, FBI, and US Treasury were all hit by cyberattacks: What to know",
-        "url": "https://finance.yahoo.com/video/the-cia-fbi-and-us-treasury-were-all-hit-by-cyberattacks-what-to-know-153304373.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Netflix vs. Apple: Which Streaming Stock Has an Edge Right Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-apple-streaming-stock-142100099.html",
+        "publisher": "Zacks",
         "sentiment": "positive",
-        "sentimentScore": 0.5690316557884216
+        "sentimentScore": 0.8561995029449463
       },
       {
-        "title": "Nasdaq slides 4% as AI selloff, tariff proposals rattle Wall St",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slide-over-2-100822079.html",
-        "publisher": "Reuters",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9460279941558838
-      },
-      {
-        "title": "Nasdaq 100 on pace to enter bear market as AI trade melts down: AlphaCheck",
-        "url": "https://finance.yahoo.com/markets/article/ai-trade-melts-down-as-tarrif-worries-fed-hike-odds-spook-market-alphacheck-150907700.html",
-        "publisher": "Yahoo Finance",
+        "title": "Michael Burry Makes Surprising Pivot on Stock Market",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-makes-surprising-pivot-141451027.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "positive",
-        "sentimentScore": 0.7575101852416992
+        "sentimentScore": 0.745812177658081
       },
       {
-        "title": "Allstate suffers multi-day tech outage ahead of Thanksgiving",
-        "url": "https://finance.yahoo.com/technology/articles/allstate-suffers-multi-day-tech-150837653.html",
-        "publisher": "TechCrunch",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9667044878005981
+        "title": "Alphabet Drops 15% in a Year: Buy, Sell or Hold the Stock?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-drops-15-buy-sell-134800192.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.5639415979385376
       },
       {
-        "title": "Bright Horizon utility lands Microsoft data center deals amid Wyoming buildout",
-        "url": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
-        "publisher": "Utility Dive",
+        "title": "How Will Oracle's Heavy AI Spending Shape the Stock's Cash Flow Trend?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-heavy-ai-spending-shape-134100910.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.9244825839996338
+      },
+      {
+        "title": "A Magnificent Seven Stock Has a Surprising Path to New Highs",
+        "url": "https://247wallst.com/investing/2026/11/26/a-magnificent-seven-stock-has-a-surprising-path-to-new-highs/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.8100914359092712
+        "sentimentScore": 0.7713228464126587
+      },
+      {
+        "title": "Elon Musk warns AI\u2019s 2027 cash shortage will be \u2018nuts\u2019 as industry could need billions more. Protect your retirement",
+        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-2027-121500797.html",
+        "publisher": "Moneywise",
+        "sentiment": "neutral",
+        "sentimentScore": 0.696322500705719
+      },
+      {
+        "title": "Does S&P's Credit Warning Matter For Nvidia Stock?",
+        "url": "https://www.trefis.com/stock/nvda/articles/629186/does-s-p-s-credit-warning-matter-for-nvidia-stock/2026-11-26",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.8446670174598694
+      },
+      {
+        "title": "What Direxion Daily S&P 500 Bull 3X ETF (SPXL) Bought: Apple Leads on Tuesday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/direxion-daily-p-500-bull-110524653.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.8062752485275269
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 2,
-        "neutral": 6,
+        "positive": 7,
+        "neutral": 1,
         "negative": 2
       },
       "ratios": {
-        "positive": 0.2,
-        "neutral": 0.6,
+        "positive": 0.7,
+        "neutral": 0.1,
         "negative": 0.2
       },
       "total": 10

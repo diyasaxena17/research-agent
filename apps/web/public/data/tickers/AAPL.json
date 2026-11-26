@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-11-25T16:53:34Z",
+  "asOf": "2026-11-26T16:31:16Z",
   "metrics": {
-    "cumulativeReturn": 0.25654400246458886,
+    "cumulativeReturn": 0.2811385415642724,
     "maxDrawdown": -0.1382298375943204,
-    "annualizedVolatility": 0.2502631693930391,
-    "downsideDeviation": 0.1708557049541675,
-    "betaVsBenchmark": 0.575,
-    "lastClose": 348.0249938964844
+    "annualizedVolatility": 0.2501182117283041,
+    "downsideDeviation": 0.17033678900848412,
+    "betaVsBenchmark": 0.572,
+    "lastClose": 355.5799865722656
   },
   "priceSeries": [
-    {
-      "date": "2025-11-25",
-      "close": 276.9700012207031
-    },
     {
       "date": "2025-11-26",
       "close": 277.54998779296875
@@ -1016,80 +1012,80 @@
     },
     {
       "date": "2026-11-25",
-      "close": 348.0249938964844
+      "close": 355.5799865722656
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Nvidia Chipmaker TSMC Sends $22.6 Billion AI Signal",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chipmaker-tsmc-sends-22-162725540.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.7322152853012085
-      },
-      {
-        "title": "How Warren Buffett Makes Billions from Dividends: Top 10 Stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-makes-billions-dividends-161220808.html",
-        "publisher": "Insider Monkey",
-        "sentiment": "positive",
-        "sentimentScore": 0.928464412689209
-      },
-      {
-        "title": "Top AI Spenders Pay Nearly $10K Monthly Per Worker. Typical Firm Pays $16. Cathie Wood Says, \u2018That\u2019s How Early We Are In This Cycle\u2019",
-        "url": "https://finance.yahoo.com/technology/ai/articles/top-ai-spenders-pay-nearly-152740066.html",
-        "publisher": "Benzinga",
-        "sentiment": "positive",
-        "sentimentScore": 0.7990208268165588
-      },
-      {
-        "title": "Alphabet Is Most Beat Down AI Company",
-        "url": "https://247wallst.com/investing/2026/11/25/alphabet-is-most-beat-down-ai-company/",
+        "title": "The Economy Grew Way Faster Than First Reported: Q3 GDP Revised Up to 4.3%",
+        "url": "https://247wallst.com/investing/2026/11/26/the-economy-grew-way-faster-than-first-reported-q3-gdp-revised-up-to-4-3/",
         "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7678513526916504
+        "sentiment": "negative",
+        "sentimentScore": 0.9526758193969727
       },
       {
-        "title": "The Next Big Healthcare Revolution Is Already Here. This Stock Could Cash In.",
-        "url": "https://www.fool.com/investing/2026/11/25/the-next-big-healthcare-revolution-is-already-here-this-stock-could-cash-in/",
-        "publisher": "Motley Fool",
+        "title": "If You Invest $1,000 in Apple Today, Here\u2019s What It Could Be Worth by 2029",
+        "url": "https://247wallst.com/investing/2026/11/26/if-you-invest-1000-in-apple-today-heres-what-it-could-be-worth-by-2029/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.7340456247329712
+        "sentimentScore": 0.936967670917511
       },
       {
-        "title": "The Zacks Analyst Blog Highlights Apple, Philip Morris, Intel and Crimson Wine",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-152500421.html",
+        "title": "Netflix vs. Apple: Which Streaming Stock Has an Edge Right Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-apple-streaming-stock-142100099.html",
         "publisher": "Zacks",
         "sentiment": "positive",
-        "sentimentScore": 0.9378315806388855
+        "sentimentScore": 0.8561995029449463
       },
       {
-        "title": "Warren Buffett and Greg Abel Collect Billions From These Untouchable Berkshire Hathaway Dividend Stocks",
-        "url": "https://247wallst.com/investing/2026/11/25/warren-buffett-and-greg-abel-collect-billions-from-these-untouchable-berkshire-hathaway-dividend-stocks/",
+        "title": "Michael Burry Makes Surprising Pivot on Stock Market",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-makes-surprising-pivot-141451027.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.7458121180534363
+      },
+      {
+        "title": "Apple Pulls Popular AI App Over Alarming Safety Concerns",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apple-pulls-popular-ai-app-141351113.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9445502161979675
+      },
+      {
+        "title": "Alphabet Drops 15% in a Year: Buy, Sell or Hold the Stock?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-drops-15-buy-sell-134800192.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.563941240310669
+      },
+      {
+        "title": "Hold $500,000 of Apple in an IRA and Your Kids Inherit a Tax Bill on Every Dollar. Hold the Same Shares in a Brokerage Account and They Can Sell the Day After You Die and Owe Nothing",
+        "url": "https://247wallst.com/personal-finance/2026/11/26/hold-500000-of-apple-in-an-ira-and-your-kids-inherit-a-tax-bill-on-every-dollar-hold-the-same-shares-in-a-brokerage-account-and-they-can-sell-the-day-after-you-die-and-owe-nothing/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9336816072463989
+        "sentimentScore": 0.9370505809783936
       },
       {
-        "title": "USA Rare Earth Drops 6% as China Extends Mineral Export Pause and New U.S. Tariffs Loom; Critical Metals Declines 5%, MP Materials Falls 3%",
-        "url": "https://247wallst.com/investing/2026/11/25/usa-rare-earth-drops-6-as-china-extends-mineral-export-pause-and-new-u-s-tariffs-loom-critical-metals-declines-5-mp-materials-falls-3/",
+        "title": "Trump Is Hiking Tariffs Again. Here Are the New Tariff Rates on 14 Countries",
+        "url": "https://247wallst.com/investing/2026/11/26/trump-is-hiking-tariffs-again-here-are-the-new-tariff-rates-on-14-countries/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9079837799072266
+      },
+      {
+        "title": "An Apple Executive Just Filed to Sell $19 Million of Apple Stock With Shares a Hair Below Their Record",
+        "url": "https://247wallst.com/investing/2026/11/26/an-apple-executive-just-filed-to-sell-19-million-of-apple-stock-with-shares-a-hair-below-their-record/",
         "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.9563554525375366
+        "sentimentScore": 0.8470475077629089
       },
       {
-        "title": "Prediction: Qualcomm Becomes the Top Auto Chipmaker in 2027, \u201ca Story the Market Has Quietly Ignored,\u201d per SemiAnalysis",
-        "url": "https://www.tikr.com/blog/qualcomm-top-auto-chipmaker-2027-semianalysis-prediction?ref=yahoofinance&tlnk=yf-261125-96xwhg7w",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.6894980072975159
-      },
-      {
-        "title": "Market Chatter: Trump to Preside Over Taiwan Semiconductor Plant Expansion Ceremony in Arizona",
-        "url": "https://finance.yahoo.com/technology/articles/market-chatter-trump-preside-over-130436480.html",
-        "publisher": "MT Newswires",
+        "title": "Retiring Healthy: A Sensor Or A Weight-Loss Drug? Investors Price Them The Same",
+        "url": "https://www.trefis.com/stock/dxcm/articles/629170/retiring-healthy-a-sensor-or-a-weight-loss-drug-investors-price-them-the-same/2026-11-26",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.6067941784858704
+        "sentimentScore": 0.9333400130271912
       }
     ],
     "sentimentSummary": {

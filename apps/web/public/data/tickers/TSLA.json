@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-11-26T16:31:17Z",
+  "asOf": "2026-11-27T16:16:48Z",
   "metrics": {
-    "cumulativeReturn": -0.10886580098844101,
+    "cumulativeReturn": -0.0750356967754463,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.47110368852572915,
+    "annualizedVolatility": 0.473359812547346,
     "downsideDeviation": 0.337769797627704,
-    "betaVsBenchmark": 2.098,
-    "lastClose": 380.1400146484375
+    "betaVsBenchmark": 2.111,
+    "lastClose": 397.89190673828125
   },
   "priceSeries": [
-    {
-      "date": "2025-11-26",
-      "close": 426.5799865722656
-    },
     {
       "date": "2025-11-28",
       "close": 430.1700134277344
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-11-25",
       "close": 380.1400146484375
+    },
+    {
+      "date": "2026-11-27",
+      "close": 397.89190673828125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Lucid Sinks 13% in a Week as the Tech Selloff Hits EV Stocks. Seaport Sets a $1 Target",
-        "url": "https://www.tikr.com/blog/lucid-sinks-13-in-a-week-as-the-tech-selloff-hits-ev-stocks-seaport-sets-a-1-target?ref=yahoofinance&tlnk=yf-261126-44rpr8gm",
-        "publisher": "TIKR",
+        "title": "SpaceX, Tesla have had a bumpy 2026 thus far: What to know",
+        "url": "https://finance.yahoo.com/video/spacex-tesla-have-had-a-bumpy-2026-thus-far-what-to-know-145849441.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "neutral",
-        "sentimentScore": 0.8567808866500854
+        "sentimentScore": 0.6138901710510254
       },
       {
-        "title": "General Motors Is Up 11% in a Month as the Nasdaq-100 Fell 10%. Is Its Nasdaq Switch Really That Good?",
-        "url": "https://www.tikr.com/blog/general-motors-is-up-11-in-a-month-as-the-nasdaq-100-fell-10-is-its-nasdaq-switch-really-that-good?ref=yahoofinance&tlnk=yf-261126-7326q54f",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.6909217238426208
+        "title": "Stock Market Today: Dow Rises, Nasdaq Up As Anthropic, SpaceX Gain; Biotech Name Plummets (Live Coverage)",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-anthropic-spacex-tesla/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6363086104393005
       },
       {
-        "title": "Tesla's Self-Driving Expansion in Europe Faces a Crucial Test",
-        "url": "https://finance.yahoo.com/technology/ai/articles/teslas-self-driving-expansion-europe-134400727.html",
-        "publisher": "Zacks",
+        "title": "XPENG Maps Out 2027 Robotaxi Launch and Mass Production of IRON Humanoid Robot",
+        "url": "https://www.marketbeat.com/instant-alerts/event-xpeng-maps-out-2027-robotaxi-launch-and-mass-production-of-iron-humanoid-robot-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "publisher": "MarketBeat",
         "sentiment": "positive",
-        "sentimentScore": 0.6754885315895081
+        "sentimentScore": 0.9091721773147583
       },
       {
-        "title": "Jensen Huang Says Grok Bot Consumption Is \u201cReally Skyrocketing.\u201d That\u2019s Good News for SpaceX",
-        "url": "https://www.tikr.com/blog/jensen-huang-says-grok-bot-consumption-is-really-skyrocketing-thats-good-news-for-spacex?ref=yahoofinance&tlnk=yf-261126-q7mrmmjx",
-        "publisher": "TIKR",
+        "title": "Nvidia halts sales to SE Asia, SpaceX surges on Musk's share promise",
+        "url": "https://finance.yahoo.com/video/nvidia-halts-sales-to-se-asia-spacex-surges-on-musks-share-promise-151001061.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8983671069145203
+      },
+      {
+        "title": "SpaceX stock rises after Musk pledges annual share giveaway for kids",
+        "url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-musk-pledges-annual-share-giveaway-for-kids-140708762.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.49461084604263306
+      },
+      {
+        "title": "AST SpaceMobile Gains 2% Despite Berenberg\u2019s Price Target Cut to $30, Rocket Lab Climbs 5% After Electron Launch; Cathie Wood-Backed SpaceX Rises 3%",
+        "url": "https://247wallst.com/investing/2026/11/27/ast-spacemobile-gains-2-despite-berenbergs-price-target-cut-to-30-rocket-lab-climbs-5-after-electron-launch-cathie-wood-backed-spacex-rises-3/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.9250669479370117
+        "sentimentScore": 0.941032350063324
       },
       {
-        "title": "SpaceX and Elon Musk Will Each Give a Share to Every Active Trump Account",
-        "url": "https://247wallst.com/investing/2026/11/26/spacex-and-elon-musk-will-each-give-a-share-to-every-active-trump-account/",
+        "title": "SpaceX Cratered 13.5% This Month: Near 300% Returns to Materialize at Today\u2019s Price According to this Pro Analyst",
+        "url": "https://247wallst.com/investing/2026/11/27/spacex-cratered-13-5-this-month-near-300-returns-to-materialize-at-todays-price-according-to-this-pro-analyst/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9166873693466187
+        "sentimentScore": 0.8884981870651245
       },
       {
-        "title": "Elon Musk warns AI\u2019s 2027 cash shortage will be \u2018nuts\u2019 as industry could need billions more. Protect your retirement",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-2027-121500797.html",
-        "publisher": "Moneywise",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6963223814964294
-      },
-      {
-        "title": "JPMorgan Says S&P Could Waive Its Rules for a Tesla-SpaceX Merger. That\u2019s Good News for SpaceX Holders",
-        "url": "https://www.tikr.com/blog/jpmorgan-says-sp-could-waive-its-rules-for-a-tesla-spacex-merger-thats-good-news-for-spacex-holders?ref=yahoofinance&tlnk=yf-261126-gpc9wr29",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.7704052329063416
-      },
-      {
-        "title": "Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next?",
-        "url": "https://www.trefis.com/stock/ant/articles/629153/anthropic-broke-its-83-ipo-price-what-did-facebook-do-next/2026-11-26",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.8839327096939087
-      },
-      {
-        "title": "Energy Transition Update - Green Rain Energy Expands With Innovative EV Charging Deal",
-        "url": "https://finance.yahoo.com/energy/articles/energy-transition-green-rain-energy-113711470.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.8424743413925171
-      },
-      {
-        "title": "Michael Burry Turns Bullish, Exits Nasdaq Shorts but Eyes Nvidia at $200",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-turns-bullish-exits-113036657.html",
+        "title": "iShares Paris-Aligned Climate (PABU) Buys $9.4 Million More Apple on Wednesday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-paris-aligned-climate-pabu-110455750.html",
         "publisher": "GuruFocus.com",
         "sentiment": "positive",
-        "sentimentScore": 0.5390249490737915
+        "sentimentScore": 0.853401243686676
+      },
+      {
+        "title": "What ARK Autonomous Technology & Robotics ETF (ARKQ) Sold: Tesla Leads on Nov. 25",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ark-autonomous-technology-robotics-etf-110448164.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.9285175204277039
+      },
+      {
+        "title": "What Invesco NASDAQ 100 ETF (QQQM) Bought: Apple Leads on Wednesday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/invesco-nasdaq-100-etf-qqqm-110420784.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.8137598037719727
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 2,
-        "negative": 4
+        "positive": 6,
+        "neutral": 3,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.2,
-        "negative": 0.4
+        "positive": 0.6,
+        "neutral": 0.3,
+        "negative": 0.1
       },
       "total": 10
     }

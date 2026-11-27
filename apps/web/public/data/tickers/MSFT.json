@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-11-26T16:31:16Z",
+  "asOf": "2026-11-27T16:16:46Z",
   "metrics": {
-    "cumulativeReturn": 0.00912459871427651,
+    "cumulativeReturn": -0.005741777912967594,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.3410925005569175,
-    "downsideDeviation": 0.21883069556040186,
-    "betaVsBenchmark": 0.94,
-    "lastClose": 489.92999267578125
+    "annualizedVolatility": 0.34083941325663303,
+    "downsideDeviation": 0.2188360210042499,
+    "betaVsBenchmark": 0.933,
+    "lastClose": 489.18499755859375
   },
   "priceSeries": [
-    {
-      "date": "2025-11-26",
-      "close": 485.5
-    },
     {
       "date": "2025-11-28",
       "close": 492.010009765625
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-11-25",
       "close": 489.92999267578125
+    },
+    {
+      "date": "2026-11-27",
+      "close": 489.18499755859375
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Which Funds With Software Exposure Fit Rising US AI Spending?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/funds-software-exposure-fit-rising-160905233.html",
+        "title": "ServiceNow vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/11/27/servicenow-vs-synopsys-which-technology-stock-is-a-better-buy-for-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9084072113037109
+      },
+      {
+        "title": "Anthropic Just Hit an $81 Billion Run Rate\u2014Why Wall Street\u2019s Post-IPO Jitters Are a Gift",
+        "url": "https://247wallst.com/investing/2026/11/27/anthropic-just-hit-an-81-billion-run-rate-why-wall-streets-post-ipo-jitters-are-a-gift/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.6766088604927063
+      },
+      {
+        "title": "SoFi\u2019s 500-Stock ETF Doesn\u2019t Weight Strictly by Size. SFY Tilts America\u2019s Biggest Companies Toward Growth",
+        "url": "https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8356385827064514
+      },
+      {
+        "title": "What you should expect from the November jobs report",
+        "url": "https://finance.yahoo.com/video/what-you-should-expect-from-the-november-jobs-report-143947303.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8104738593101501
+      },
+      {
+        "title": "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-meta-microsoft-join-ai-143801446.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.9290785193443298
+      },
+      {
+        "title": "JPMorgan Flags Major Turning Point for AI Stocks",
+        "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-flags-major-turning-point-143359163.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "negative",
+        "sentimentScore": 0.633362352848053
+      },
+      {
+        "title": "5 Strong Buy Stocks to Buy and Hold For the Next 5 Years",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-strong-buy-stocks-buy-142357618.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "positive",
+        "sentimentScore": 0.8949934244155884
+      },
+      {
+        "title": "Near-Equal ~$664B\u2013$678B Backlogs: Why Oracle\u2019s AI Concentration Risk Differs From Microsoft\u2019s",
+        "url": "https://247wallst.com/investing/2026/11/27/near-equal-664b-678b-backlogs-why-oracles-ai-concentration-risk-differs-from-microsofts/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8483934998512268
+      },
+      {
+        "title": "Exploits Arrive in \u201c10 to 15 Minutes,\u201d Patches in 45 Days, per Cisco\u2019s Jeetu Patel. Cue CrowdStrike",
+        "url": "https://www.tikr.com/blog/exploits-arrive-in-10-to-15-minutes-patches-in-45-days-per-ciscos-jeetu-patel-cue-crowdstrike?ref=yahoofinance&tlnk=yf-261127-27866rp2",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9262725114822388
+      },
+      {
+        "title": "Advanced Micro Devices (AMD) After AI Data Center Wins Looks Cheap Or Already Priced In",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-ai-130859777.html",
         "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.828859806060791
-      },
-      {
-        "title": "The Economy Grew Way Faster Than First Reported: Q3 GDP Revised Up to 4.3%",
-        "url": "https://247wallst.com/investing/2026/11/26/the-economy-grew-way-faster-than-first-reported-q3-gdp-revised-up-to-4-3/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9526758193969727
-      },
-      {
-        "title": "Netflix vs. Apple: Which Streaming Stock Has an Edge Right Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-apple-streaming-stock-142100099.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.8561995029449463
-      },
-      {
-        "title": "Michael Burry Makes Surprising Pivot on Stock Market",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-makes-surprising-pivot-141451027.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.745812177658081
-      },
-      {
-        "title": "Alphabet Drops 15% in a Year: Buy, Sell or Hold the Stock?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-drops-15-buy-sell-134800192.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.5639415979385376
-      },
-      {
-        "title": "How Will Oracle's Heavy AI Spending Shape the Stock's Cash Flow Trend?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-heavy-ai-spending-shape-134100910.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.9244825839996338
-      },
-      {
-        "title": "A Magnificent Seven Stock Has a Surprising Path to New Highs",
-        "url": "https://247wallst.com/investing/2026/11/26/a-magnificent-seven-stock-has-a-surprising-path-to-new-highs/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.7713228464126587
-      },
-      {
-        "title": "Elon Musk warns AI\u2019s 2027 cash shortage will be \u2018nuts\u2019 as industry could need billions more. Protect your retirement",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-2027-121500797.html",
-        "publisher": "Moneywise",
-        "sentiment": "neutral",
-        "sentimentScore": 0.696322500705719
-      },
-      {
-        "title": "Does S&P's Credit Warning Matter For Nvidia Stock?",
-        "url": "https://www.trefis.com/stock/nvda/articles/629186/does-s-p-s-credit-warning-matter-for-nvidia-stock/2026-11-26",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.8446670174598694
-      },
-      {
-        "title": "What Direxion Daily S&P 500 Bull 3X ETF (SPXL) Bought: Apple Leads on Tuesday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/direxion-daily-p-500-bull-110524653.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.8062752485275269
+        "sentimentScore": 0.7290645241737366
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 1,
-        "negative": 2
+        "positive": 9,
+        "neutral": 0,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.1,
-        "negative": 0.2
+        "positive": 0.9,
+        "neutral": 0.0,
+        "negative": 0.1
       },
       "total": 10
     }

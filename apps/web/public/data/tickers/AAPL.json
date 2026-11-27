@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-11-26T16:31:16Z",
+  "asOf": "2026-11-27T16:16:46Z",
   "metrics": {
-    "cumulativeReturn": 0.2811385415642724,
+    "cumulativeReturn": 0.28391601641481223,
     "maxDrawdown": -0.1382298375943204,
-    "annualizedVolatility": 0.2501182117283041,
+    "annualizedVolatility": 0.25015921758883836,
     "downsideDeviation": 0.17033678900848412,
     "betaVsBenchmark": 0.572,
-    "lastClose": 355.5799865722656
+    "lastClose": 358.0199890136719
   },
   "priceSeries": [
-    {
-      "date": "2025-11-26",
-      "close": 277.54998779296875
-    },
     {
       "date": "2025-11-28",
       "close": 278.8500061035156
@@ -1013,90 +1009,94 @@
     {
       "date": "2026-11-25",
       "close": 355.5799865722656
+    },
+    {
+      "date": "2026-11-27",
+      "close": 358.0199890136719
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "The Economy Grew Way Faster Than First Reported: Q3 GDP Revised Up to 4.3%",
-        "url": "https://247wallst.com/investing/2026/11/26/the-economy-grew-way-faster-than-first-reported-q3-gdp-revised-up-to-4-3/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9526758193969727
-      },
-      {
-        "title": "If You Invest $1,000 in Apple Today, Here\u2019s What It Could Be Worth by 2029",
-        "url": "https://247wallst.com/investing/2026/11/26/if-you-invest-1000-in-apple-today-heres-what-it-could-be-worth-by-2029/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.936967670917511
-      },
-      {
-        "title": "Netflix vs. Apple: Which Streaming Stock Has an Edge Right Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-apple-streaming-stock-142100099.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.8561995029449463
-      },
-      {
-        "title": "Michael Burry Makes Surprising Pivot on Stock Market",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-makes-surprising-pivot-141451027.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.7458121180534363
-      },
-      {
-        "title": "Apple Pulls Popular AI App Over Alarming Safety Concerns",
-        "url": "https://finance.yahoo.com/technology/ai/articles/apple-pulls-popular-ai-app-141351113.html",
-        "publisher": "GuruFocus.com",
+        "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones",
+        "url": "https://finance.yahoo.com/technology/article/apple-gains-smartphone-share-as-memory-crunch-squeezes-budget-android-phones-134124966.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9445502161979675
+        "sentimentScore": 0.6091791987419128
       },
       {
-        "title": "Alphabet Drops 15% in a Year: Buy, Sell or Hold the Stock?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-drops-15-buy-sell-134800192.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.563941240310669
-      },
-      {
-        "title": "Hold $500,000 of Apple in an IRA and Your Kids Inherit a Tax Bill on Every Dollar. Hold the Same Shares in a Brokerage Account and They Can Sell the Day After You Die and Owe Nothing",
-        "url": "https://247wallst.com/personal-finance/2026/11/26/hold-500000-of-apple-in-an-ira-and-your-kids-inherit-a-tax-bill-on-every-dollar-hold-the-same-shares-in-a-brokerage-account-and-they-can-sell-the-day-after-you-die-and-owe-nothing/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9370505809783936
-      },
-      {
-        "title": "Trump Is Hiking Tariffs Again. Here Are the New Tariff Rates on 14 Countries",
-        "url": "https://247wallst.com/investing/2026/11/26/trump-is-hiking-tariffs-again-here-are-the-new-tariff-rates-on-14-countries/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9079837799072266
-      },
-      {
-        "title": "An Apple Executive Just Filed to Sell $19 Million of Apple Stock With Shares a Hair Below Their Record",
-        "url": "https://247wallst.com/investing/2026/11/26/an-apple-executive-just-filed-to-sell-19-million-of-apple-stock-with-shares-a-hair-below-their-record/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8470475077629089
-      },
-      {
-        "title": "Retiring Healthy: A Sensor Or A Weight-Loss Drug? Investors Price Them The Same",
-        "url": "https://www.trefis.com/stock/dxcm/articles/629170/retiring-healthy-a-sensor-or-a-weight-loss-drug-investors-price-them-the-same/2026-11-26",
+        "title": "Is Walmart Stock Priced Like 1999 Again?",
+        "url": "https://www.trefis.com/stock/wmt/articles/629160/walmart-is-priced-almost-like-1999-holders-then-waited-12-years/2026-11-27",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.9333400130271912
+        "sentimentScore": 0.8970494270324707
+      },
+      {
+        "title": "SoFi\u2019s 500-Stock ETF Doesn\u2019t Weight Strictly by Size. SFY Tilts America\u2019s Biggest Companies Toward Growth",
+        "url": "https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8356385827064514
+      },
+      {
+        "title": "The Nasdaq Needs Two Huge Days to Dodge Its Worst November Since 2008",
+        "url": "https://247wallst.com/investing/2026/11/27/the-nasdaq-needs-two-huge-days-to-dodge-its-worst-november-since-2008/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9464587569236755
+      },
+      {
+        "title": "Trump\u2019s New Tariffs Hit Taiwan but Spare Its Chips. That\u2019s Good News for TSMC and Apple",
+        "url": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple?ref=yahoofinance&tlnk=yf-261127-wff3mmwm",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.9194692969322205
+      },
+      {
+        "title": "Apple Now Ships 57% of U.S. Smartphones as Memory Costs Crush Cheap Android Phones",
+        "url": "https://247wallst.com/investing/2026/11/27/apple-now-ships-57-of-u-s-smartphones-as-memory-costs-crush-cheap-android-phones/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9018829464912415
+      },
+      {
+        "title": "Why Should Apple Stock Holders Watch The December Quarter?",
+        "url": "https://www.trefis.com/stock/aapl/articles/629378/why-should-apple-stock-holders-watch-the-december-quarter/2026-11-27",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.7173836827278137
+      },
+      {
+        "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
+        "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?siteid=yhoof2&yptr=yahoo",
+        "publisher": "The Wall Street Journal",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9092110991477966
+      },
+      {
+        "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
+        "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488",
+        "publisher": "The Wall Street Journal",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9092110991477966
+      },
+      {
+        "title": "Latest News In Cloud AI - Cloudera Advances Data Control With Digital Sovereignty Solution",
+        "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-cloud-ai-cloudera-123749135.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.7502846121788025
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 2,
+        "positive": 4,
+        "neutral": 5,
         "negative": 1
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.2,
+        "positive": 0.4,
+        "neutral": 0.5,
         "negative": 0.1
       },
       "total": 10

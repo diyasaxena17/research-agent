@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-11-27T16:16:46Z",
+  "asOf": "2026-11-30T18:33:30Z",
   "metrics": {
-    "cumulativeReturn": 0.28391601641481223,
+    "cumulativeReturn": 0.2525609270875677,
     "maxDrawdown": -0.1382298375943204,
-    "annualizedVolatility": 0.25015921758883836,
-    "downsideDeviation": 0.17033678900848412,
-    "betaVsBenchmark": 0.572,
-    "lastClose": 358.0199890136719
+    "annualizedVolatility": 0.2500862045226601,
+    "downsideDeviation": 0.1706937206349073,
+    "betaVsBenchmark": 0.57,
+    "lastClose": 354.6000061035156
   },
   "priceSeries": [
-    {
-      "date": "2025-11-28",
-      "close": 278.8500061035156
-    },
     {
       "date": "2025-12-01",
       "close": 283.1000061035156
@@ -1012,92 +1008,96 @@
     },
     {
       "date": "2026-11-27",
-      "close": 358.0199890136719
+      "close": 358.5400085449219
+    },
+    {
+      "date": "2026-11-30",
+      "close": 354.6000061035156
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones",
-        "url": "https://finance.yahoo.com/technology/article/apple-gains-smartphone-share-as-memory-crunch-squeezes-budget-android-phones-134124966.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6091791987419128
-      },
-      {
-        "title": "Is Walmart Stock Priced Like 1999 Again?",
-        "url": "https://www.trefis.com/stock/wmt/articles/629160/walmart-is-priced-almost-like-1999-holders-then-waited-12-years/2026-11-27",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.8970494270324707
-      },
-      {
-        "title": "SoFi\u2019s 500-Stock ETF Doesn\u2019t Weight Strictly by Size. SFY Tilts America\u2019s Biggest Companies Toward Growth",
-        "url": "https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8356385827064514
-      },
-      {
-        "title": "The Nasdaq Needs Two Huge Days to Dodge Its Worst November Since 2008",
-        "url": "https://247wallst.com/investing/2026/11/27/the-nasdaq-needs-two-huge-days-to-dodge-its-worst-november-since-2008/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9464587569236755
-      },
-      {
-        "title": "Trump\u2019s New Tariffs Hit Taiwan but Spare Its Chips. That\u2019s Good News for TSMC and Apple",
-        "url": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple?ref=yahoofinance&tlnk=yf-261127-wff3mmwm",
-        "publisher": "TIKR",
+        "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apple-partners-cnn-bbc-ap-175623965.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "negative",
-        "sentimentScore": 0.9194692969322205
+        "sentimentScore": 0.8889175057411194
       },
       {
-        "title": "Apple Now Ships 57% of U.S. Smartphones as Memory Costs Crush Cheap Android Phones",
-        "url": "https://247wallst.com/investing/2026/11/27/apple-now-ships-57-of-u-s-smartphones-as-memory-costs-crush-cheap-android-phones/",
+        "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+        "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/",
         "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9018829464912415
+        "sentiment": "negative",
+        "sentimentScore": 0.929002046585083
       },
       {
-        "title": "Why Should Apple Stock Holders Watch The December Quarter?",
-        "url": "https://www.trefis.com/stock/aapl/articles/629378/why-should-apple-stock-holders-watch-the-december-quarter/2026-11-27",
+        "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
+        "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "negative",
+        "sentimentScore": 0.5607684254646301
+      },
+      {
+        "title": "Citi\u2019s Top Global Smartphone Stocks to Watch in a Downcycle",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-global-smartphone-stocks-155351684.html",
+        "publisher": "Investing.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8801364898681641
+      },
+      {
+        "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is \u201cStill Being Underestimated\u201d",
+        "url": "https://www.tikr.com/blog/micron-soars-7-as-memory-rebound-extends-kb-securities-says-ai-demand-is-still-being-underestimated?ref=yahoofinance&tlnk=yf-261130-g7v63cvw",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6807267069816589
+      },
+      {
+        "title": "Can Qualcomm Keep Paying More Than It Brings In?",
+        "url": "https://www.trefis.com/stock/qcom/articles/629728/can-qualcomm-keep-paying-more-than-it-brings-in/2026-11-30",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.7173836827278137
+        "sentimentScore": 0.9026067852973938
       },
       {
-        "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
-        "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?siteid=yhoof2&yptr=yahoo",
-        "publisher": "The Wall Street Journal",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9092110991477966
-      },
-      {
-        "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
-        "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488",
-        "publisher": "The Wall Street Journal",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9092110991477966
-      },
-      {
-        "title": "Latest News In Cloud AI - Cloudera Advances Data Control With Digital Sovereignty Solution",
-        "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-cloud-ai-cloudera-123749135.html",
-        "publisher": "Simply Wall St.",
+        "title": "Is Apple Stock Still a Buy After Its 32% Run?",
+        "url": "https://www.fool.com/investing/2026/11/30/is-stock-still-a-buy-after-its-run/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7502846121788025
+        "sentimentScore": 0.7097577452659607
+      },
+      {
+        "title": "What Has Apple Stopped Talking About?",
+        "url": "https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.6938620805740356
+      },
+      {
+        "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "url": "https://finance.yahoo.com/technology/ai/articles/next-gen-cpu-startup-nuvacore-141143202.html",
+        "publisher": "TechCrunch",
+        "sentiment": "negative",
+        "sentimentScore": 0.6164759993553162
+      },
+      {
+        "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That\u2019s a Problem for Qualcomm",
+        "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9470983147621155
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 5,
-        "negative": 1
+        "positive": 3,
+        "neutral": 3,
+        "negative": 4
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.5,
-        "negative": 0.1
+        "positive": 0.3,
+        "neutral": 0.3,
+        "negative": 0.4
       },
       "total": 10
     }

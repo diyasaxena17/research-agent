@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-11-27T16:16:46Z",
+  "asOf": "2026-11-30T18:33:31Z",
   "metrics": {
-    "cumulativeReturn": -0.005741777912967594,
+    "cumulativeReturn": 0.0027838497216463587,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.34083941325663303,
-    "downsideDeviation": 0.2188360210042499,
-    "betaVsBenchmark": 0.933,
-    "lastClose": 489.18499755859375
+    "annualizedVolatility": 0.34085099818854775,
+    "downsideDeviation": 0.21878083484192515,
+    "betaVsBenchmark": 0.926,
+    "lastClose": 488.0950012207031
   },
   "priceSeries": [
-    {
-      "date": "2025-11-28",
-      "close": 492.010009765625
-    },
     {
       "date": "2025-12-01",
       "close": 486.739990234375
@@ -1012,92 +1008,96 @@
     },
     {
       "date": "2026-11-27",
-      "close": 489.18499755859375
+      "close": 492.8500061035156
+    },
+    {
+      "date": "2026-11-30",
+      "close": 488.0950012207031
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "ServiceNow vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/11/27/servicenow-vs-synopsys-which-technology-stock-is-a-better-buy-for-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9084072113037109
-      },
-      {
-        "title": "Anthropic Just Hit an $81 Billion Run Rate\u2014Why Wall Street\u2019s Post-IPO Jitters Are a Gift",
-        "url": "https://247wallst.com/investing/2026/11/27/anthropic-just-hit-an-81-billion-run-rate-why-wall-streets-post-ipo-jitters-are-a-gift/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.6766088604927063
-      },
-      {
-        "title": "SoFi\u2019s 500-Stock ETF Doesn\u2019t Weight Strictly by Size. SFY Tilts America\u2019s Biggest Companies Toward Growth",
-        "url": "https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8356385827064514
-      },
-      {
-        "title": "What you should expect from the November jobs report",
-        "url": "https://finance.yahoo.com/video/what-you-should-expect-from-the-november-jobs-report-143947303.html",
+        "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+        "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8104738593101501
+        "sentimentScore": 0.8854944109916687
       },
       {
-        "title": "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-meta-microsoft-join-ai-143801446.html",
+        "title": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
+        "url": "https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.612400233745575
+      },
+      {
+        "title": "Cyber Monday and the fight inside the White House over Nvidia",
+        "url": "https://finance.yahoo.com/video/cyber-monday-and-the-fight-inside-the-white-house-over-nvidia-145728103.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.855097234249115
+      },
+      {
+        "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-backed-openai-challenges-indias-180004819.html",
         "publisher": "GuruFocus.com",
         "sentiment": "positive",
-        "sentimentScore": 0.9290785193443298
+        "sentimentScore": 0.5234881639480591
       },
       {
-        "title": "JPMorgan Flags Major Turning Point for AI Stocks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-flags-major-turning-point-143359163.html",
+        "title": "Microsoft Stocks Edge Lower as Amazon Takes Aim at Office",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-edge-lower-amazon-175024256.html",
         "publisher": "GuruFocus.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.633362352848053
+        "sentiment": "neutral",
+        "sentimentScore": 0.9594322443008423
       },
       {
-        "title": "5 Strong Buy Stocks to Buy and Hold For the Next 5 Years",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-strong-buy-stocks-buy-142357618.html",
-        "publisher": "Insider Monkey",
-        "sentiment": "positive",
-        "sentimentScore": 0.8949934244155884
-      },
-      {
-        "title": "Near-Equal ~$664B\u2013$678B Backlogs: Why Oracle\u2019s AI Concentration Risk Differs From Microsoft\u2019s",
-        "url": "https://247wallst.com/investing/2026/11/27/near-equal-664b-678b-backlogs-why-oracles-ai-concentration-risk-differs-from-microsofts/",
+        "title": "Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107",
+        "url": "https://247wallst.com/investing/2026/11/30/oracles-664-billion-ai-backlog-is-now-double-its-market-cap-why-im-buying-the-57-crash-at-107/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8483934998512268
+        "sentimentScore": 0.6960525512695312
       },
       {
-        "title": "Exploits Arrive in \u201c10 to 15 Minutes,\u201d Patches in 45 Days, per Cisco\u2019s Jeetu Patel. Cue CrowdStrike",
-        "url": "https://www.tikr.com/blog/exploits-arrive-in-10-to-15-minutes-patches-in-45-days-per-ciscos-jeetu-patel-cue-crowdstrike?ref=yahoofinance&tlnk=yf-261127-27866rp2",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.9262725114822388
+        "title": "AMD Stock Is Positioned for a Major Rally in 2027",
+        "url": "https://247wallst.com/investing/2026/11/30/amd-stock-is-positioned-for-a-major-rally-in-2027/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9127085208892822
       },
       {
-        "title": "Advanced Micro Devices (AMD) After AI Data Center Wins Looks Cheap Or Already Priced In",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-ai-130859777.html",
-        "publisher": "Simply Wall St.",
+        "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+        "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.929002046585083
+      },
+      {
+        "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+        "url": "https://finance.yahoo.com/technology/articles/european-asian-banks-boost-spending-062557602.html",
+        "publisher": "Reuters",
+        "sentiment": "negative",
+        "sentimentScore": 0.9502952694892883
+      },
+      {
+        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/11/30/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-3/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.7290645241737366
+        "sentimentScore": 0.9288241863250732
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 9,
-        "neutral": 0,
-        "negative": 1
+        "positive": 5,
+        "neutral": 2,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.9,
-        "neutral": 0.0,
-        "negative": 0.1
+        "positive": 0.5,
+        "neutral": 0.2,
+        "negative": 0.3
       },
       "total": 10
     }

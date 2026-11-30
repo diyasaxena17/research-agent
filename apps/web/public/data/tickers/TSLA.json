@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-11-27T16:16:48Z",
+  "asOf": "2026-11-30T18:33:32Z",
   "metrics": {
-    "cumulativeReturn": -0.0750356967754463,
+    "cumulativeReturn": -0.03731347413391639,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.473359812547346,
-    "downsideDeviation": 0.337769797627704,
-    "betaVsBenchmark": 2.111,
-    "lastClose": 397.89190673828125
+    "annualizedVolatility": 0.47525012109759496,
+    "downsideDeviation": 0.3377697903710465,
+    "betaVsBenchmark": 2.121,
+    "lastClose": 414.0899963378906
   },
   "priceSeries": [
-    {
-      "date": "2025-11-28",
-      "close": 430.1700134277344
-    },
     {
       "date": "2025-12-01",
       "close": 430.1400146484375
@@ -1012,92 +1008,96 @@
     },
     {
       "date": "2026-11-27",
-      "close": 397.89190673828125
+      "close": 400.0
+    },
+    {
+      "date": "2026-11-30",
+      "close": 414.0899963378906
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "SpaceX, Tesla have had a bumpy 2026 thus far: What to know",
-        "url": "https://finance.yahoo.com/video/spacex-tesla-have-had-a-bumpy-2026-thus-far-what-to-know-145849441.html",
+        "title": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+        "url": "https://finance.yahoo.com/video/elon-musks-companies-are-one-big-ai-bet-but-is-grok-falling-behind-154436902.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6138901710510254
-      },
-      {
-        "title": "Stock Market Today: Dow Rises, Nasdaq Up As Anthropic, SpaceX Gain; Biotech Name Plummets (Live Coverage)",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-anthropic-spacex-tesla/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6363086104393005
-      },
-      {
-        "title": "XPENG Maps Out 2027 Robotaxi Launch and Mass Production of IRON Humanoid Robot",
-        "url": "https://www.marketbeat.com/instant-alerts/event-xpeng-maps-out-2027-robotaxi-launch-and-mass-production-of-iron-humanoid-robot-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance",
-        "publisher": "MarketBeat",
         "sentiment": "positive",
-        "sentimentScore": 0.9091721773147583
+        "sentimentScore": 0.8280057311058044
       },
       {
-        "title": "Nvidia halts sales to SE Asia, SpaceX surges on Musk's share promise",
-        "url": "https://finance.yahoo.com/video/nvidia-halts-sales-to-se-asia-spacex-surges-on-musks-share-promise-151001061.html",
+        "title": "Tesla\u2013SpaceX merger could happen before the end of the year: WSJ",
+        "url": "https://finance.yahoo.com/video/teslaspacex-merger-could-happen-before-the-end-of-the-year-wsj-150331518.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8983671069145203
+        "sentiment": "positive",
+        "sentimentScore": 0.9425315260887146
       },
       {
-        "title": "SpaceX stock rises after Musk pledges annual share giveaway for kids",
-        "url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-musk-pledges-annual-share-giveaway-for-kids-140708762.html",
+        "title": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
+        "url": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.49461084604263306
-      },
-      {
-        "title": "AST SpaceMobile Gains 2% Despite Berenberg\u2019s Price Target Cut to $30, Rocket Lab Climbs 5% After Electron Launch; Cathie Wood-Backed SpaceX Rises 3%",
-        "url": "https://247wallst.com/investing/2026/11/27/ast-spacemobile-gains-2-despite-berenbergs-price-target-cut-to-30-rocket-lab-climbs-5-after-electron-launch-cathie-wood-backed-spacex-rises-3/",
-        "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.941032350063324
+        "sentimentScore": 0.7628833651542664
       },
       {
-        "title": "SpaceX Cratered 13.5% This Month: Near 300% Returns to Materialize at Today\u2019s Price According to this Pro Analyst",
-        "url": "https://247wallst.com/investing/2026/11/27/spacex-cratered-13-5-this-month-near-300-returns-to-materialize-at-todays-price-according-to-this-pro-analyst/",
-        "publisher": "24/7 Wall St.",
+        "title": "Tesla stock rises, SpaceX shares slip as merger talks advance",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9166530966758728
+      },
+      {
+        "title": "Everyone is looking at Elon wrong",
+        "url": "https://finance.yahoo.com/video/everyone-looking-elon-wrong-120000040.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8884981870651245
+        "sentimentScore": 0.8039674162864685
       },
       {
-        "title": "iShares Paris-Aligned Climate (PABU) Buys $9.4 Million More Apple on Wednesday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-paris-aligned-climate-pabu-110455750.html",
+        "title": "SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy?",
+        "url": "https://www.fool.com/investing/2026/11/30/spacex-stock-is-falling-and-a-merger-with-tesla-is-on-the-horizon-is-now-the-time-to-buy/",
+        "publisher": "Motley Fool",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8664863705635071
+      },
+      {
+        "title": "Tesla Shares Climbs as SpaceX Merger Deal Moves Closer",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shares-climbs-spacex-merger-175353777.html",
         "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.853401243686676
+        "sentiment": "negative",
+        "sentimentScore": 0.5936670303344727
       },
       {
-        "title": "What ARK Autonomous Technology & Robotics ETF (ARKQ) Sold: Tesla Leads on Nov. 25",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ark-autonomous-technology-robotics-etf-110448164.html",
-        "publisher": "GuruFocus.com",
+        "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today\u2019s Market",
+        "url": "https://www.barrons.com/articles/stock-movers-25c333ef?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
         "sentiment": "positive",
-        "sentimentScore": 0.9285175204277039
+        "sentimentScore": 0.9488466382026672
       },
       {
-        "title": "What Invesco NASDAQ 100 ETF (QQQM) Bought: Apple Leads on Wednesday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/invesco-nasdaq-100-etf-qqqm-110420784.html",
-        "publisher": "GuruFocus.com",
+        "title": "Stocks climb as tech firms extend recovery",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html",
+        "publisher": "AFP",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6505793929100037
+      },
+      {
+        "title": "The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
+        "url": "https://www.fool.com/investing/2026/11/30/the-spacex-tesla-merger-could-happen-this-year-4-questions-investors-need-answered/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8137598037719727
+        "sentimentScore": 0.9292193055152893
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
+        "positive": 5,
         "neutral": 3,
-        "negative": 1
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.6,
+        "positive": 0.5,
         "neutral": 0.3,
-        "negative": 0.1
+        "negative": 0.2
       },
       "total": 10
     }

@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-11-30T18:33:30Z",
+  "asOf": "2026-12-02T01:25:32Z",
   "metrics": {
-    "cumulativeReturn": 0.2525609270875677,
+    "cumulativeReturn": 0.23694048352537056,
     "maxDrawdown": -0.1382298375943204,
-    "annualizedVolatility": 0.2500862045226601,
-    "downsideDeviation": 0.1706937206349073,
-    "betaVsBenchmark": 0.57,
-    "lastClose": 354.6000061035156
+    "annualizedVolatility": 0.2504776942549793,
+    "downsideDeviation": 0.17115319648428456,
+    "betaVsBenchmark": 0.569,
+    "lastClose": 354.0
   },
   "priceSeries": [
-    {
-      "date": "2025-12-01",
-      "close": 283.1000061035156
-    },
     {
       "date": "2025-12-02",
       "close": 286.19000244140625
@@ -1012,92 +1008,92 @@
     },
     {
       "date": "2026-11-30",
-      "close": 354.6000061035156
+      "close": 354.0
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
-        "url": "https://finance.yahoo.com/technology/ai/articles/apple-partners-cnn-bbc-ap-175623965.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.8889175057411194
+        "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
+        "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.9179049730300903
       },
       {
-        "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
-        "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.929002046585083
+        "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
+        "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.9010971188545227
       },
       {
-        "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
-        "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo",
+        "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+        "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.901773989200592
+      },
+      {
+        "title": "Warren Buffett, World\u2019s Greatest Investor, Dies at Age 96",
+        "url": "https://www.barrons.com/articles/warren-buffett-berkshire-hathaway-dead-827d06f7?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.7961837649345398
+      },
+      {
+        "title": "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-sees-modest-001554726.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9340141415596008
+      },
+      {
+        "title": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "positive",
+        "sentimentScore": 0.8889236450195312
+      },
+      {
+        "title": "Warren Buffett, Legendary Investor And American Icon, Dies At 96",
+        "url": "https://www.investors.com/news/warren-buffett-dies-berkshire-hathaway-legendary-investor-american-icon/?src=A00220&yptr=yahoo",
         "publisher": "Investor's Business Daily",
-        "sentiment": "negative",
-        "sentimentScore": 0.5607684254646301
-      },
-      {
-        "title": "Citi\u2019s Top Global Smartphone Stocks to Watch in a Downcycle",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-global-smartphone-stocks-155351684.html",
-        "publisher": "Investing.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8801364898681641
-      },
-      {
-        "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is \u201cStill Being Underestimated\u201d",
-        "url": "https://www.tikr.com/blog/micron-soars-7-as-memory-rebound-extends-kb-securities-says-ai-demand-is-still-being-underestimated?ref=yahoofinance&tlnk=yf-261130-g7v63cvw",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6807267069816589
-      },
-      {
-        "title": "Can Qualcomm Keep Paying More Than It Brings In?",
-        "url": "https://www.trefis.com/stock/qcom/articles/629728/can-qualcomm-keep-paying-more-than-it-brings-in/2026-11-30",
-        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.9026067852973938
+        "sentimentScore": 0.8189136981964111
       },
       {
-        "title": "Is Apple Stock Still a Buy After Its 32% Run?",
-        "url": "https://www.fool.com/investing/2026/11/30/is-stock-still-a-buy-after-its-run/",
-        "publisher": "Motley Fool",
+        "title": "Warren Buffett Dies At 96 After Building Berkshire Into A $1.2 Trillion Giant: Wall Street, Retail Pays Tribute To Oracle Of Omaha",
+        "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-dies-at-96-after-building-berkshire-into-a-1-2-trillion-giant-wall-street-retail-pays-tribute-to-oracle-of-omaha/cNP6ACtR9YB",
+        "publisher": "Stocktwits",
         "sentiment": "positive",
-        "sentimentScore": 0.7097577452659607
+        "sentimentScore": 0.9080021977424622
       },
       {
-        "title": "What Has Apple Stopped Talking About?",
-        "url": "https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30",
-        "publisher": "Trefis",
+        "title": "Warren Buffett Dies at 96",
+        "url": "https://finance.yahoo.com/video/warren-buffett-dies-96-233233497.html",
+        "publisher": "Bloomberg",
         "sentiment": "positive",
-        "sentimentScore": 0.6938620805740356
+        "sentimentScore": 0.81535404920578
       },
       {
-        "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-        "url": "https://finance.yahoo.com/technology/ai/articles/next-gen-cpu-startup-nuvacore-141143202.html",
-        "publisher": "TechCrunch",
-        "sentiment": "negative",
-        "sentimentScore": 0.6164759993553162
-      },
-      {
-        "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That\u2019s a Problem for Qualcomm",
-        "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9470983147621155
+        "title": "Warren Buffett, legendary investor, dies at 96",
+        "url": "https://www.cnn.com/2026/12/01/business/video/warren-buffett-obit-legendary-investor-digvid?cid=external-feeds_iluminar_yahoo",
+        "publisher": "CNN Business",
+        "sentiment": "positive",
+        "sentimentScore": 0.8214522004127502
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 3,
-        "neutral": 3,
-        "negative": 4
+        "positive": 9,
+        "neutral": 0,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.3,
-        "neutral": 0.3,
-        "negative": 0.4
+        "positive": 0.9,
+        "neutral": 0.0,
+        "negative": 0.1
       },
       "total": 10
     }

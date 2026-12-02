@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-11-30T18:33:32Z",
+  "asOf": "2026-12-02T01:25:33Z",
   "metrics": {
-    "cumulativeReturn": -0.03731347413391639,
+    "cumulativeReturn": -0.03613358401107514,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.47525012109759496,
-    "downsideDeviation": 0.3377697903710465,
+    "annualizedVolatility": 0.47613500399840936,
+    "downsideDeviation": 0.33844081739259396,
     "betaVsBenchmark": 2.121,
-    "lastClose": 414.0899963378906
+    "lastClose": 413.7300109863281
   },
   "priceSeries": [
-    {
-      "date": "2025-12-01",
-      "close": 430.1400146484375
-    },
     {
       "date": "2025-12-02",
       "close": 429.239990234375
@@ -1012,92 +1008,92 @@
     },
     {
       "date": "2026-11-30",
-      "close": 414.0899963378906
+      "close": 413.7300109863281
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
-        "url": "https://finance.yahoo.com/video/elon-musks-companies-are-one-big-ai-bet-but-is-grok-falling-behind-154436902.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8280057311058044
-      },
-      {
-        "title": "Tesla\u2013SpaceX merger could happen before the end of the year: WSJ",
-        "url": "https://finance.yahoo.com/video/teslaspacex-merger-could-happen-before-the-end-of-the-year-wsj-150331518.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9425315260887146
-      },
-      {
-        "title": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
-        "url": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html",
+        "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html",
         "publisher": "Yahoo Finance",
         "sentiment": "negative",
-        "sentimentScore": 0.7628833651542664
+        "sentimentScore": 0.5674554705619812
       },
       {
-        "title": "Tesla stock rises, SpaceX shares slip as merger talks advance",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9166530966758728
-      },
-      {
-        "title": "Everyone is looking at Elon wrong",
-        "url": "https://finance.yahoo.com/video/everyone-looking-elon-wrong-120000040.html",
+        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8039674162864685
+        "sentimentScore": 0.904685914516449
       },
       {
-        "title": "SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy?",
-        "url": "https://www.fool.com/investing/2026/11/30/spacex-stock-is-falling-and-a-merger-with-tesla-is-on-the-horizon-is-now-the-time-to-buy/",
+        "title": "YF's Tesla Cybercab test ride was nearly flawless \u2014 besides one hiccup",
+        "url": "https://finance.yahoo.com/video/yfs-tesla-cybercab-test-ride-was-nearly-flawless--besides-one-hiccup-145343786.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "negative",
+        "sentimentScore": 0.6143879890441895
+      },
+      {
+        "title": "Elon Musk moves closer to consolidating his AI business empire",
+        "url": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.6376994848251343
+      },
+      {
+        "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7",
+        "publisher": "Stocktwits",
+        "sentiment": "negative",
+        "sentimentScore": 0.9129228591918945
+      },
+      {
+        "title": "Musk Says FSD V15\u2019s Leap Is \u201c25 Times,\u201d Not 25%. Tesla\u2019s Robotaxi Rivals Should Pay Attention",
+        "url": "https://www.tikr.com/blog/musk-says-fsd-v15s-leap-is-25-times-not-25-teslas-robotaxi-rivals-should-pay-attention?ref=yahoofinance&tlnk=yf-261201-6pfj64r7",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.8453835844993591
+      },
+      {
+        "title": "Is Jensen Huang Nvidia's biggest risk?",
+        "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8637419939041138
+      },
+      {
+        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1 Pick.",
+        "url": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1-pick/",
         "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8664863705635071
+        "sentiment": "positive",
+        "sentimentScore": 0.8679903149604797
       },
       {
-        "title": "Tesla Shares Climbs as SpaceX Merger Deal Moves Closer",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shares-climbs-spacex-merger-175353777.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.5936670303344727
-      },
-      {
-        "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today\u2019s Market",
-        "url": "https://www.barrons.com/articles/stock-movers-25c333ef?siteid=yhoof2&yptr=yahoo",
+        "title": "Stock \u2018Perp\u2019 Trading Is Bigger Than Sports Betting. Wall Street Wants It Stopped.",
+        "url": "https://www.barrons.com/articles/stocks-perpetual-futures-cftc-69ac8c1f?siteid=yhoof2&yptr=yahoo",
         "publisher": "Barrons.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.9488466382026672
-      },
-      {
-        "title": "Stocks climb as tech firms extend recovery",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html",
-        "publisher": "AFP",
         "sentiment": "neutral",
-        "sentimentScore": 0.6505793929100037
+        "sentimentScore": 0.5638702511787415
       },
       {
-        "title": "The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
-        "url": "https://www.fool.com/investing/2026/11/30/the-spacex-tesla-merger-could-happen-this-year-4-questions-investors-need-answered/",
-        "publisher": "Motley Fool",
+        "title": "Musk Says Tesla\u2019s FSD Is \u201cGTA IRL.\u201d Take-Two Sells the Real Thing",
+        "url": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-gta-irl-take-two-just-shipped-the-real-thing?ref=yahoofinance&tlnk=yf-261201-qjhg5834",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.9292193055152893
+        "sentimentScore": 0.9046938419342041
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 3,
-        "negative": 2
+        "positive": 6,
+        "neutral": 1,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.3,
-        "negative": 0.2
+        "positive": 0.6,
+        "neutral": 0.1,
+        "negative": 0.3
       },
       "total": 10
     }

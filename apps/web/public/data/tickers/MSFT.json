@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-11-30T18:33:31Z",
+  "asOf": "2026-12-02T01:25:32Z",
   "metrics": {
-    "cumulativeReturn": 0.0027838497216463587,
+    "cumulativeReturn": -0.005714260801977011,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.34085099818854775,
-    "downsideDeviation": 0.21878083484192515,
-    "betaVsBenchmark": 0.926,
-    "lastClose": 488.0950012207031
+    "annualizedVolatility": 0.3415333207240022,
+    "downsideDeviation": 0.2193081913569356,
+    "betaVsBenchmark": 0.925,
+    "lastClose": 487.20001220703125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-01",
-      "close": 486.739990234375
-    },
     {
       "date": "2025-12-02",
       "close": 490.0
@@ -1012,92 +1008,92 @@
     },
     {
       "date": "2026-11-30",
-      "close": 488.0950012207031
+      "close": 487.20001220703125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-        "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8854944109916687
-      },
-      {
-        "title": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
-        "url": "https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html",
+        "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+        "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.612400233745575
+        "sentimentScore": 0.901773989200592
       },
       {
-        "title": "Cyber Monday and the fight inside the White House over Nvidia",
-        "url": "https://finance.yahoo.com/video/cyber-monday-and-the-fight-inside-the-white-house-over-nvidia-145728103.html",
+        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
         "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8715620636940002
+      },
+      {
+        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.904685914516449
+      },
+      {
+        "title": "J.P. Morgan\u2019s AI Playbook for 2027: 5 Stocks to Watch and Why",
+        "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "positive",
+        "sentimentScore": 0.941505491733551
+      },
+      {
+        "title": "Cerebras Shares Jump 17% as Nvidia Turns AI Chip Rival Into Partner",
+        "url": "https://www.cryptoprowl.com/releases/cerebras-shares-jump-17-as-nvidia-turns-ai-chip-rival-into-partner-8171",
+        "publisher": "CryptoProwl",
+        "sentiment": "negative",
+        "sentimentScore": 0.8665653467178345
+      },
+      {
+        "title": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "positive",
+        "sentimentScore": 0.8889236450195312
+      },
+      {
+        "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
+        "url": "https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.855097234249115
+        "sentimentScore": 0.9234963655471802
       },
       {
-        "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-backed-openai-challenges-indias-180004819.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.5234881639480591
-      },
-      {
-        "title": "Microsoft Stocks Edge Lower as Amazon Takes Aim at Office",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-edge-lower-amazon-175024256.html",
-        "publisher": "GuruFocus.com",
+        "title": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.",
+        "url": "https://www.fool.com/investing/2026/12/01/microsoft-stock-is-now-down-for-2026-here-s-where-i-stand-on-it/",
+        "publisher": "Motley Fool",
         "sentiment": "neutral",
-        "sentimentScore": 0.9594322443008423
+        "sentimentScore": 0.7004125714302063
       },
       {
-        "title": "Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107",
-        "url": "https://247wallst.com/investing/2026/11/30/oracles-664-billion-ai-backlog-is-now-double-its-market-cap-why-im-buying-the-57-crash-at-107/",
-        "publisher": "24/7 Wall St.",
+        "title": "Why Is Rubrik (RBRK) Pushing New Cloud Security Tools Now?",
+        "url": "https://finance.yahoo.com/technology/articles/why-rubrik-rbrk-pushing-cloud-231912919.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.6960525512695312
+        "sentimentScore": 0.9099586009979248
       },
       {
-        "title": "AMD Stock Is Positioned for a Major Rally in 2027",
-        "url": "https://247wallst.com/investing/2026/11/30/amd-stock-is-positioned-for-a-major-rally-in-2027/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9127085208892822
-      },
-      {
-        "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
-        "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.929002046585083
-      },
-      {
-        "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
-        "url": "https://finance.yahoo.com/technology/articles/european-asian-banks-boost-spending-062557602.html",
-        "publisher": "Reuters",
-        "sentiment": "negative",
-        "sentimentScore": 0.9502952694892883
-      },
-      {
-        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-        "url": "https://247wallst.com/investing/2026/11/30/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-3/",
-        "publisher": "24/7 Wall St.",
+        "title": "One Great Chart: The AI Warning Sign Flashing in the Bond Market",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026/card/one-great-chart-the-ai-warning-sign-flashing-in-the-bond-market-brOyUuIlSur62GZe191f?siteid=yhoof2&yptr=yahoo",
+        "publisher": "The Wall Street Journal",
         "sentiment": "positive",
-        "sentimentScore": 0.9288241863250732
+        "sentimentScore": 0.8598074316978455
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
+        "positive": 7,
         "neutral": 2,
-        "negative": 3
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.5,
+        "positive": 0.7,
         "neutral": 0.2,
-        "negative": 0.3
+        "negative": 0.1
       },
       "total": 10
     }

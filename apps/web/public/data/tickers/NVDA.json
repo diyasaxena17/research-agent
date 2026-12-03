@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-02T01:25:33Z",
+  "asOf": "2026-12-03T06:25:25Z",
   "metrics": {
-    "cumulativeReturn": -0.1593188724372513,
+    "cumulativeReturn": -0.15518679038642746,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5243683692361136,
-    "downsideDeviation": 0.32081262789277853,
-    "betaVsBenchmark": 2.413,
-    "lastClose": 152.5500030517578
+    "annualizedVolatility": 0.5248818062326923,
+    "downsideDeviation": 0.32157152020859436,
+    "betaVsBenchmark": 2.419,
+    "lastClose": 151.72000122070312
   },
   "priceSeries": [
-    {
-      "date": "2025-12-02",
-      "close": 181.4600067138672
-    },
     {
       "date": "2025-12-03",
       "close": 179.58999633789062
@@ -1009,90 +1005,98 @@
     {
       "date": "2026-11-30",
       "close": 152.5500030517578
+    },
+    {
+      "date": "2026-12-01",
+      "close": 156.6699981689453
+    },
+    {
+      "date": "2026-12-02",
+      "close": 151.72000122070312
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.5722898840904236
-      },
-      {
-        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8715620636940002
-      },
-      {
-        "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
-        "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5215174555778503
-      },
-      {
-        "title": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
-        "url": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9094188809394836
-      },
-      {
-        "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
+        "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
         "publisher": "Yahoo Finance",
         "sentiment": "negative",
-        "sentimentScore": 0.8761792182922363
+        "sentimentScore": 0.8208989500999451
       },
       {
-        "title": "The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.",
-        "url": "https://finance.yahoo.com/markets/article/the-billionaire-founder-discount-is-real-just-ask-lululemon-and-nvidia-shareholders-200000394.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9393792748451233
-      },
-      {
-        "title": "Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman",
-        "url": "https://finance.yahoo.com/technology/article/amazons-ai-chip-rival-to-nvidia-is-coming-in-2027-aws-ceo-matt-garman-191533454.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9105952978134155
-      },
-      {
-        "title": "Nvidia's governance issue is 'perfectly fixable' while overlooked by investors",
-        "url": "https://finance.yahoo.com/video/nvidias-governance-issue-is-perfectly-fixable-while-overlooked-by-investors-181933292.html",
+        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.7699742913246155
+        "sentimentScore": 0.7915689945220947
       },
       {
-        "title": "Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers",
-        "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-ai-empire-faces-a-2027-stress-test-as-investors-question-its-neocloud-customers-181053797.html",
-        "publisher": "Yahoo Finance",
+        "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+        "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "neutral",
-        "sentimentScore": 0.9465575814247131
+        "sentimentScore": 0.8768587708473206
       },
       {
-        "title": "Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst",
-        "url": "https://finance.yahoo.com/markets/stocks/article/why-the-government-taking-a-stake-in-jensen-huangs-nvidia-makes-sense-according-to-an-analyst-174411149.html",
+        "title": "Jensen Huang gets his swagger back at Nvidia's GTC",
+        "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.5226004719734192
+      },
+      {
+        "title": "Wall Street would rather own Uncrustables than Nvidia right now",
+        "url": "https://finance.yahoo.com/markets/article/wall-street-would-rather-own-uncrustables-than-nvidia-right-now-204152071.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9201264381408691
+        "sentimentScore": 0.9176861047744751
+      },
+      {
+        "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+        "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9339876174926758
+      },
+      {
+        "title": "Is Nvidia the AI stock still worth 'betting the farm' on?",
+        "url": "https://finance.yahoo.com/video/is-nvidia-the-ai-stock-still-worth-betting-the-farm-on-180653691.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9314618110656738
+      },
+      {
+        "title": "Nvidia subpoenaed by DOJ in chip investigation",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7153577208518982
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang's brief appearance was the biggest news from GTC DC",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-brief-appearance-was-the-biggest-news-from-gtc-dc-175328560.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5903030633926392
+      },
+      {
+        "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+        "url": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7447916865348816
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 2,
+        "positive": 5,
+        "neutral": 4,
         "negative": 1
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.2,
+        "positive": 0.5,
+        "neutral": 0.4,
         "negative": 0.1
       },
       "total": 10

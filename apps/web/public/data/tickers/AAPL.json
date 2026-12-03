@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-02T01:25:32Z",
+  "asOf": "2026-12-03T06:25:24Z",
   "metrics": {
-    "cumulativeReturn": 0.23694048352537056,
-    "maxDrawdown": -0.1382298375943204,
-    "annualizedVolatility": 0.2504776942549793,
-    "downsideDeviation": 0.17115319648428456,
-    "betaVsBenchmark": 0.569,
-    "lastClose": 354.0
+    "cumulativeReturn": 0.2350871713721805,
+    "maxDrawdown": -0.1320428992419418,
+    "annualizedVolatility": 0.2500076637370892,
+    "downsideDeviation": 0.17084791490489323,
+    "betaVsBenchmark": 0.566,
+    "lastClose": 350.95001220703125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-02",
-      "close": 286.19000244140625
-    },
     {
       "date": "2025-12-03",
       "close": 284.1499938964844
@@ -1009,91 +1005,99 @@
     {
       "date": "2026-11-30",
       "close": 354.0
+    },
+    {
+      "date": "2026-12-01",
+      "close": 351.19000244140625
+    },
+    {
+      "date": "2026-12-02",
+      "close": 350.95001220703125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind'",
-        "url": "https://finance.yahoo.com/technology/article/apple-chair-and-former-ceo-tim-cook-says-buffett-was-one-of-a-kind-000542396.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9179049730300903
+        "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+        "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9339877367019653
       },
       {
-        "title": "Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",
-        "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html",
-        "publisher": "Yahoo Finance",
+        "title": "Warren Buffett's greatest lesson for bitcoin holders",
+        "url": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9010971188545227
+        "sentimentScore": 0.8982945680618286
       },
       {
-        "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-        "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
-        "publisher": "Yahoo Finance",
+        "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+        "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.901773989200592
+        "sentimentScore": 0.91633141040802
       },
       {
-        "title": "Warren Buffett, World\u2019s Greatest Investor, Dies at Age 96",
-        "url": "https://www.barrons.com/articles/warren-buffett-berkshire-hathaway-dead-827d06f7?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
+        "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+        "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.7961837649345398
+        "sentimentScore": 0.9138515591621399
       },
       {
-        "title": "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-sees-modest-001554726.html",
+        "title": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
+        "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+        "publisher": "Reuters",
+        "sentiment": "positive",
+        "sentimentScore": 0.7704761028289795
+      },
+      {
+        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8841504454612732
+      },
+      {
+        "title": "What Is Apple (AAPL) Planning With AI Chatbots For Hardware Shopping?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-planning-ai-chatbots-002201200.html",
         "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9340141415596008
+        "sentiment": "positive",
+        "sentimentScore": 0.9357722997665405
       },
       {
-        "title": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html",
-        "publisher": "Insider Monkey",
+        "title": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
+        "url": "https://www.fool.com/investing/2026/12/02/rsp-has-nearly-doubled-voo-s-2026-gain-should-you-switch/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8889236450195312
+        "sentimentScore": 0.7085530757904053
       },
       {
-        "title": "Warren Buffett, Legendary Investor And American Icon, Dies At 96",
-        "url": "https://www.investors.com/news/warren-buffett-dies-berkshire-hathaway-legendary-investor-american-icon/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
+        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8189136981964111
+        "sentimentScore": 0.7915689945220947
       },
       {
-        "title": "Warren Buffett Dies At 96 After Building Berkshire Into A $1.2 Trillion Giant: Wall Street, Retail Pays Tribute To Oracle Of Omaha",
-        "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-dies-at-96-after-building-berkshire-into-a-1-2-trillion-giant-wall-street-retail-pays-tribute-to-oracle-of-omaha/cNP6ACtR9YB",
-        "publisher": "Stocktwits",
+        "title": "A look back on Warren Buffett's history of tech investing",
+        "url": "https://finance.yahoo.com/video/a-look-back-on-warren-buffetts-history-of-tech-investing-221143828.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9080021977424622
-      },
-      {
-        "title": "Warren Buffett Dies at 96",
-        "url": "https://finance.yahoo.com/video/warren-buffett-dies-96-233233497.html",
-        "publisher": "Bloomberg",
-        "sentiment": "positive",
-        "sentimentScore": 0.81535404920578
-      },
-      {
-        "title": "Warren Buffett, legendary investor, dies at 96",
-        "url": "https://www.cnn.com/2026/12/01/business/video/warren-buffett-obit-legendary-investor-digvid?cid=external-feeds_iluminar_yahoo",
-        "publisher": "CNN Business",
-        "sentiment": "positive",
-        "sentimentScore": 0.8214522004127502
+        "sentimentScore": 0.9122958779335022
       }
     ],
     "sentimentSummary": {
       "counts": {
         "positive": 9,
-        "neutral": 0,
-        "negative": 1
+        "neutral": 1,
+        "negative": 0
       },
       "ratios": {
         "positive": 0.9,
-        "neutral": 0.0,
-        "negative": 0.1
+        "neutral": 0.1,
+        "negative": 0.0
       },
       "total": 10
     }

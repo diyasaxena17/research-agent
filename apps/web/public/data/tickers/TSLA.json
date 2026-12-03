@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-02T01:25:33Z",
+  "asOf": "2026-12-03T06:25:25Z",
   "metrics": {
-    "cumulativeReturn": -0.03613358401107514,
+    "cumulativeReturn": -0.049581399428476836,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.47613500399840936,
-    "downsideDeviation": 0.33844081739259396,
-    "betaVsBenchmark": 2.121,
-    "lastClose": 413.7300109863281
+    "annualizedVolatility": 0.4741316652058283,
+    "downsideDeviation": 0.3377632575190168,
+    "betaVsBenchmark": 2.119,
+    "lastClose": 424.5899963378906
   },
   "priceSeries": [
-    {
-      "date": "2025-12-02",
-      "close": 429.239990234375
-    },
     {
       "date": "2025-12-03",
       "close": 446.739990234375
@@ -1009,91 +1005,99 @@
     {
       "date": "2026-11-30",
       "close": 413.7300109863281
+    },
+    {
+      "date": "2026-12-01",
+      "close": 424.4599914550781
+    },
+    {
+      "date": "2026-12-02",
+      "close": 424.5899963378906
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "negative",
-        "sentimentScore": 0.5674554705619812
-      },
-      {
-        "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-        "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.904685914516449
-      },
-      {
-        "title": "YF's Tesla Cybercab test ride was nearly flawless \u2014 besides one hiccup",
-        "url": "https://finance.yahoo.com/video/yfs-tesla-cybercab-test-ride-was-nearly-flawless--besides-one-hiccup-145343786.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "negative",
-        "sentimentScore": 0.6143879890441895
-      },
-      {
-        "title": "Elon Musk moves closer to consolidating his AI business empire",
-        "url": "https://finance.yahoo.com/technology/article/elon-musk-moves-closer-to-consolidating-his-ai-business-empire-110000098.html",
+        "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
+        "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.6376994848251343
+        "sentimentScore": 0.929396390914917
       },
       {
-        "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.9129228591918945
-      },
-      {
-        "title": "Musk Says FSD V15\u2019s Leap Is \u201c25 Times,\u201d Not 25%. Tesla\u2019s Robotaxi Rivals Should Pay Attention",
-        "url": "https://www.tikr.com/blog/musk-says-fsd-v15s-leap-is-25-times-not-25-teslas-robotaxi-rivals-should-pay-attention?ref=yahoofinance&tlnk=yf-261201-6pfj64r7",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.8453835844993591
-      },
-      {
-        "title": "Is Jensen Huang Nvidia's biggest risk?",
-        "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8637419939041138
-      },
-      {
-        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1 Pick.",
-        "url": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1-pick/",
+        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8679903149604797
+        "sentimentScore": 0.8841504454612732
       },
       {
-        "title": "Stock \u2018Perp\u2019 Trading Is Bigger Than Sports Betting. Wall Street Wants It Stopped.",
-        "url": "https://www.barrons.com/articles/stocks-perpetual-futures-cftc-69ac8c1f?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
+        "title": "Tesla (TSLA) Faces Chip Venture Delays As Fremont Racism Case Adds Fresh Risk",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-faces-chip-venture-031910564.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.5638702511787415
+        "sentimentScore": 0.9647416472434998
       },
       {
-        "title": "Musk Says Tesla\u2019s FSD Is \u201cGTA IRL.\u201d Take-Two Sells the Real Thing",
-        "url": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-gta-irl-take-two-just-shipped-the-real-thing?ref=yahoofinance&tlnk=yf-261201-qjhg5834",
-        "publisher": "TIKR",
+        "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup \u2014 BofA Sees 20% SpaceX Deal Premium",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ",
+        "publisher": "Stocktwits",
         "sentiment": "positive",
-        "sentimentScore": 0.9046938419342041
+        "sentimentScore": 0.7756180167198181
+      },
+      {
+        "title": "Automakers are axing these popular cars and SUVs for 2027",
+        "url": "https://www.thestreet.com/automotive/2027-cars-and-suvs-discontinued",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.8394312858581543
+      },
+      {
+        "title": "Elon Musk makes staggering prediction AI investors should hear",
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-ai-superintelligence-prediction-tesla-spacex",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.7892397046089172
+      },
+      {
+        "title": "5 Best Battery Stocks to Buy According to Billionaires",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-battery-stocks-buy-000702534.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "positive",
+        "sentimentScore": 0.8826246857643127
+      },
+      {
+        "title": "SpaceX and Tesla Could Announce a Merger Soon. Here\u2019s What I\u2019m Doing With SpaceX's Stock.",
+        "url": "https://www.fool.com/investing/2026/12/02/spacex-and-tesla-could-announce-a-merger-soon-here-s-what-i-m-doing-with-spacex-stock/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9324743151664734
+      },
+      {
+        "title": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help",
+        "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help",
+        "publisher": "Barchart",
+        "sentiment": "negative",
+        "sentimentScore": 0.9124658703804016
+      },
+      {
+        "title": "SpaceX Is Giving Up Grants Worth $738 Million. What This Means for SPCX\u2019s Telecom Ambitions.",
+        "url": "https://www.barchart.com/story/news/9109339/spacex-is-giving-up-grants-worth-738-million-what-this-means-for-spcxs-telecom-ambitions",
+        "publisher": "Barchart",
+        "sentiment": "positive",
+        "sentimentScore": 0.8980939388275146
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
+        "positive": 8,
         "neutral": 1,
-        "negative": 3
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.6,
+        "positive": 0.8,
         "neutral": 0.1,
-        "negative": 0.3
+        "negative": 0.1
       },
       "total": 10
     }

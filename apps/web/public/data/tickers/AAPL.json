@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-03T06:25:24Z",
+  "asOf": "2026-12-04T14:25:58Z",
   "metrics": {
-    "cumulativeReturn": 0.2350871713721805,
-    "maxDrawdown": -0.1320428992419418,
-    "annualizedVolatility": 0.2500076637370892,
-    "downsideDeviation": 0.17084791490489323,
+    "cumulativeReturn": 0.23566081588801358,
+    "maxDrawdown": -0.12706223591210086,
+    "annualizedVolatility": 0.2499837369919589,
+    "downsideDeviation": 0.17081566587913458,
     "betaVsBenchmark": 0.566,
-    "lastClose": 350.95001220703125
+    "lastClose": 346.8500061035156
   },
   "priceSeries": [
-    {
-      "date": "2025-12-03",
-      "close": 284.1499938964844
-    },
     {
       "date": "2025-12-04",
       "close": 280.70001220703125
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-02",
       "close": 350.95001220703125
+    },
+    {
+      "date": "2026-12-03",
+      "close": 346.8500061035156
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-        "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
+        "url": "https://247wallst.com/investing/2026/12/04/nasdaq-composite-today-tech-wobbles-after-openai-swings-and-misses-on-revenue/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.9339877367019653
+        "sentimentScore": 0.9662126302719116
       },
       {
-        "title": "Warren Buffett's greatest lesson for bitcoin holders",
-        "url": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8982945680618286
-      },
-      {
-        "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-        "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.91633141040802
-      },
-      {
-        "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-        "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9138515591621399
-      },
-      {
-        "title": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
-        "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-        "publisher": "Reuters",
-        "sentiment": "positive",
-        "sentimentScore": 0.7704761028289795
-      },
-      {
-        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
-        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/",
+        "title": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
+        "url": "https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/",
         "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8841504454612732
+        "sentiment": "negative",
+        "sentimentScore": 0.6034730076789856
       },
       {
-        "title": "What Is Apple (AAPL) Planning With AI Chatbots For Hardware Shopping?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-planning-ai-chatbots-002201200.html",
+        "title": "General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-stock-facing-131415508.html",
         "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9357722997665405
+        "sentiment": "neutral",
+        "sentimentScore": 0.9349806308746338
       },
       {
-        "title": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
-        "url": "https://www.fool.com/investing/2026/12/02/rsp-has-nearly-doubled-voo-s-2026-gain-should-you-switch/",
+        "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.6276401281356812
+      },
+      {
+        "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
+        "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7085530757904053
+        "sentimentScore": 0.7854644060134888
       },
       {
-        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Own Apple Stock? What Should You Be Watching Now?",
+        "url": "https://www.trefis.com/stock/aapl/articles/631374/own-apple-stock-what-should-you-be-watching-now/2026-12-04",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.7915689945220947
+        "sentimentScore": 0.9035956859588623
       },
       {
-        "title": "A look back on Warren Buffett's history of tech investing",
-        "url": "https://finance.yahoo.com/video/a-look-back-on-warren-buffetts-history-of-tech-investing-221143828.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Meta Wants AI Beyond Your Phone. Smart Glasses May Be Just the Beginning",
+        "url": "https://finance.yahoo.com/technology/articles/meta-wants-ai-beyond-phone-121657278.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "positive",
-        "sentimentScore": 0.9122958779335022
+        "sentimentScore": 0.942905068397522
+      },
+      {
+        "title": "Democrats Take the Gavel in January With Apple and Meta in Sight\u2014The Hidden Trap Retail Bulls Are Ignoring",
+        "url": "https://247wallst.com/investing/2026/12/04/democrats-take-the-gavel-in-january-with-apple-and-meta-in-sight-the-hidden-trap-retail-bulls-are-ignoring/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.7350248694419861
+      },
+      {
+        "title": "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-fall-1-43-121320272.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9729943871498108
+      },
+      {
+        "title": "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-1-9-121229448.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9706518054008484
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 9,
-        "neutral": 1,
-        "negative": 0
+        "positive": 4,
+        "neutral": 4,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.9,
-        "neutral": 0.1,
-        "negative": 0.0
+        "positive": 0.4,
+        "neutral": 0.4,
+        "negative": 0.2
       },
       "total": 10
     }

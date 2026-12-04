@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-03T06:25:25Z",
+  "asOf": "2026-12-04T14:25:59Z",
   "metrics": {
-    "cumulativeReturn": -0.049581399428476836,
+    "cumulativeReturn": -0.06549620287686908,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4741316652058283,
+    "annualizedVolatility": 0.47381487009203477,
     "downsideDeviation": 0.3377632575190168,
     "betaVsBenchmark": 2.119,
-    "lastClose": 424.5899963378906
+    "lastClose": 424.760009765625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-03",
-      "close": 446.739990234375
-    },
     {
       "date": "2025-12-04",
       "close": 454.5299987792969
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-02",
       "close": 424.5899963378906
+    },
+    {
+      "date": "2026-12-03",
+      "close": 424.760009765625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-        "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
+        "title": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study",
+        "url": "https://finance.yahoo.com/technology/article/teslas-elon-musk-on-grimy-robotaxis-naps-behind-the-wheel-and-what-kids-should-study-133942636.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.929396390914917
+        "sentimentScore": 0.9073476791381836
       },
       {
-        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
-        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8841504454612732
-      },
-      {
-        "title": "Tesla (TSLA) Faces Chip Venture Delays As Fremont Racism Case Adds Fresh Risk",
-        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-faces-chip-venture-031910564.html",
-        "publisher": "Simply Wall St.",
+        "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+        "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9647416472434998
+        "sentimentScore": 0.5194250345230103
       },
       {
-        "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup \u2014 BofA Sees 20% SpaceX Deal Premium",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-axes-car-chip-memory-snag-intel-backup-bofa-spacex-deal-premium/cN55anSR9qJ",
+        "title": "Elon Musk: Personal \u2018C-3PO or R2-D2\u2019 Optimus robots are coming in a year",
+        "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8785139322280884
+      },
+      {
+        "title": "Tesla Receives Boost Ahead Of EU Vote After French Transport Minister Backs FSD \u2013 \u2018These Technologies Can Help Make Our Roads Safer\u2019",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-receives-boost-ahead-of-eu-vote-after-french-transport-minister-backs-fsd/cN54zBzR9sc",
         "publisher": "Stocktwits",
-        "sentiment": "positive",
-        "sentimentScore": 0.7756180167198181
+        "sentiment": "negative",
+        "sentimentScore": 0.9395676851272583
       },
       {
-        "title": "Automakers are axing these popular cars and SUVs for 2027",
-        "url": "https://www.thestreet.com/automotive/2027-cars-and-suvs-discontinued",
-        "publisher": "TheStreet",
+        "title": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
+        "url": "https://www.investors.com/news/tesla-fsd-full-self-driving-elon-musk-china-robotaxi-autonomous-vehicle/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
         "sentiment": "positive",
-        "sentimentScore": 0.8394312858581543
+        "sentimentScore": 0.9468117356300354
       },
       {
-        "title": "Elon Musk makes staggering prediction AI investors should hear",
-        "url": "https://www.thestreet.com/investing/stocks/elon-musk-ai-superintelligence-prediction-tesla-spacex",
-        "publisher": "TheStreet",
-        "sentiment": "positive",
-        "sentimentScore": 0.7892397046089172
+        "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9530507922172546
       },
       {
-        "title": "5 Best Battery Stocks to Buy According to Billionaires",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-battery-stocks-buy-000702534.html",
-        "publisher": "Insider Monkey",
+        "title": "Should One Number Scare You About Tesla Stock?",
+        "url": "https://www.trefis.com/stock/tsla/articles/631402/should-one-number-scare-you-about-tesla-stock/2026-12-04",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8826246857643127
+        "sentimentScore": 0.884911060333252
       },
       {
-        "title": "SpaceX and Tesla Could Announce a Merger Soon. Here\u2019s What I\u2019m Doing With SpaceX's Stock.",
-        "url": "https://www.fool.com/investing/2026/12/02/spacex-and-tesla-could-announce-a-merger-soon-here-s-what-i-m-doing-with-spacex-stock/",
+        "title": "Tesla Gets Partial China Nod for Advanced Driver Assistance",
+        "url": "https://finance.yahoo.com/technology/articles/tesla-gets-partial-china-nod-105752635.html",
+        "publisher": "Bloomberg",
+        "sentiment": "negative",
+        "sentimentScore": 0.8417131900787354
+      },
+      {
+        "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
+        "url": "https://www.fool.com/investing/2026/12/04/spacex-and-tesla-could-soon-merge-and-history-says-it-s-obvious-what-comes-next/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9324743151664734
+        "sentimentScore": 0.9252768754959106
       },
       {
-        "title": "INTC Stock Could Win as Tesla Reportedly Looks to Intel for AI Chip Help",
-        "url": "https://www.barchart.com/story/news/9109362/intc-stock-could-win-as-tesla-reportedly-looks-to-intel-for-ai-chip-help",
-        "publisher": "Barchart",
+        "title": "OpenAI Hits a Raw Nerve for the Stock Market",
+        "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-b4ecfeaf?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
         "sentiment": "negative",
-        "sentimentScore": 0.9124658703804016
-      },
-      {
-        "title": "SpaceX Is Giving Up Grants Worth $738 Million. What This Means for SPCX\u2019s Telecom Ambitions.",
-        "url": "https://www.barchart.com/story/news/9109339/spacex-is-giving-up-grants-worth-738-million-what-this-means-for-spcxs-telecom-ambitions",
-        "publisher": "Barchart",
-        "sentiment": "positive",
-        "sentimentScore": 0.8980939388275146
+        "sentimentScore": 0.5695779919624329
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
-        "neutral": 1,
-        "negative": 1
+        "positive": 5,
+        "neutral": 2,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.8,
-        "neutral": 0.1,
-        "negative": 0.1
+        "positive": 0.5,
+        "neutral": 0.2,
+        "negative": 0.3
       },
       "total": 10
     }

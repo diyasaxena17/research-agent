@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-03T06:25:24Z",
+  "asOf": "2026-12-04T14:25:59Z",
   "metrics": {
-    "cumulativeReturn": -0.002490951822242349,
+    "cumulativeReturn": -0.028554219887897858,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.3407836807668515,
-    "downsideDeviation": 0.2187623087366072,
+    "annualizedVolatility": 0.3413145564910761,
+    "downsideDeviation": 0.21966261874601606,
     "betaVsBenchmark": 0.918,
-    "lastClose": 476.5400085449219
+    "lastClose": 467.1099853515625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-03",
-      "close": 477.7300109863281
-    },
     {
       "date": "2025-12-04",
       "close": 480.8399963378906
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-02",
       "close": 476.5400085449219
+    },
+    {
+      "date": "2026-12-03",
+      "close": 467.1099853515625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.7915689945220947
-      },
-      {
-        "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
-        "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
+        "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+        "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "negative",
-        "sentimentScore": 0.9485466480255127
-      },
-      {
-        "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-        "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.91633141040802
-      },
-      {
-        "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-        "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9138515591621399
-      },
-      {
-        "title": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
-        "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-        "publisher": "Reuters",
-        "sentiment": "positive",
-        "sentimentScore": 0.7704761028289795
-      },
-      {
-        "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: \u201cThings Are Just Getting Started\u201d",
-        "url": "https://www.tikr.com/blog/microsoft-ai-overbuild-fears-suleyman-azure-growth?ref=yahoofinance&tlnk=yf-261203-m862w9m4",
-        "publisher": "TIKR",
         "sentiment": "neutral",
-        "sentimentScore": 0.549370527267456
+        "sentimentScore": 0.9372739195823669
       },
       {
-        "title": "Microsoft AI Partnership Might Change The Case For Investing In V2X (VVX)",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-partnership-might-change-043140095.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9255326986312866
+        "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
+        "url": "https://247wallst.com/investing/2026/12/04/nasdaq-composite-today-tech-wobbles-after-openai-swings-and-misses-on-revenue/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9662126302719116
       },
       {
-        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
-        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/",
+        "title": "Stock Market Today: OpenAI\u2019s Big Whiff Rattles Tech Stocks",
+        "url": "https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8614879250526428
+      },
+      {
+        "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
+        "url": "https://www.fool.com/investing/2026/12/04/2-ai-infrastructure-stocks-that-could-help-make-you-a-fortune/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8841504454612732
+        "sentimentScore": 0.760953962802887
       },
       {
-        "title": "\u200b\u200bSNOW Stock Pops On Higher Product Revenue Forecast, Expanded Azure Deal \u2014 What\u2019s The Nebius Connection?",
-        "url": "https://stocktwits.com/news-articles/markets/equity/snow-stock-pops-on-higher-product-revenue-forecast-expanded-azure-deal-what-s-the-nebius-connection/cN55aAlR9qB",
-        "publisher": "Stocktwits",
-        "sentiment": "positive",
-        "sentimentScore": 0.7494831085205078
+        "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8305161595344543
       },
       {
-        "title": "What Snowflake (SNOW) Said on Its Q3 Earnings Call",
-        "url": "https://www.marketbeat.com/instant-alerts/transcript-what-snowflake-snow-said-on-its-q3-earnings-call-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
-        "publisher": "MarketBeat",
+        "title": "Snowflake at $284: Exit Into $320 Resistance, Cut Losses Below $265",
+        "url": "https://247wallst.com/investing/2026/12/04/snowflake-at-284-exit-into-320-resistance-cut-losses-below-265/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.8540736436843872
+      },
+      {
+        "title": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
+        "url": "https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/",
+        "publisher": "Motley Fool",
+        "sentiment": "negative",
+        "sentimentScore": 0.6034727692604065
+      },
+      {
+        "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.6276405453681946
+      },
+      {
+        "title": "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-portfolio-post-solid-131000906.html",
+        "publisher": "Zacks",
+        "sentiment": "negative",
+        "sentimentScore": 0.574482798576355
+      },
+      {
+        "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
+        "url": "https://www.fool.com/investing/2026/12/04/amazon-challenge-microsoft-suite-office-new-ai-solution-displace-microsoft-unbreakable-grip/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9442823529243469
+        "sentimentScore": 0.7082712650299072
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
-        "neutral": 1,
-        "negative": 1
+        "positive": 2,
+        "neutral": 4,
+        "negative": 4
       },
       "ratios": {
-        "positive": 0.8,
-        "neutral": 0.1,
-        "negative": 0.1
+        "positive": 0.2,
+        "neutral": 0.4,
+        "negative": 0.4
       },
       "total": 10
     }

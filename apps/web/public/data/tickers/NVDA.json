@@ -1,23 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-04T14:25:59Z",
+  "asOf": "2026-12-07T18:39:14Z",
   "metrics": {
-    "cumulativeReturn": -0.17891807549880212,
+    "cumulativeReturn": -0.2997041579479951,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5244957420725676,
-    "downsideDeviation": 0.3216615523462325,
-    "betaVsBenchmark": 2.418,
-    "lastClose": 150.57000732421875
+    "annualizedVolatility": 0.5337533524089917,
+    "downsideDeviation": 0.3371985778779293,
+    "betaVsBenchmark": 2.467,
+    "lastClose": 129.9398956298828
   },
   "priceSeries": [
-    {
-      "date": "2025-12-04",
-      "close": 183.3800048828125
-    },
-    {
-      "date": "2025-12-05",
-      "close": 182.41000366210938
-    },
     {
       "date": "2025-12-08",
       "close": 185.5500030517578
@@ -1013,91 +1005,99 @@
     {
       "date": "2026-12-03",
       "close": 150.57000732421875
+    },
+    {
+      "date": "2026-12-04",
+      "close": 138.80999755859375
+    },
+    {
+      "date": "2026-12-07",
+      "close": 129.9398956298828
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-        "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+        "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
+        "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9243535399436951
+        "sentimentScore": 0.8400852084159851
       },
       {
-        "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon.",
-        "url": "https://finance.yahoo.com/markets/article/goldman-loves-nvidia-but-dont-expect-the-stock-to-beat-its-peers-anytime-soon-114949292.html",
+        "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+        "url": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "negative",
-        "sentimentScore": 0.5541456341743469
-      },
-      {
-        "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?",
-        "url": "https://www.fool.com/investing/2026/12/04/should-you-buy-micron-stock-before-it-reports-earnings-on-dec-17/",
-        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9345180988311768
+        "sentimentScore": 0.9318056106567383
       },
       {
-        "title": "How much regulatory risk does Nvidia face after Huang\u2019s Senate testimony?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/much-regulatory-risk-does-nvidia-141905190.html",
-        "publisher": "Investing.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.8362014293670654
+        "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
+        "url": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9658774733543396
       },
       {
-        "title": "A sector-by-sector breakdown of the Nov. jobs report",
-        "url": "https://finance.yahoo.com/video/a-sector-by-sector-breakdown-of-the-nov-jobs-report-141817812.html",
+        "title": "A Fed tightening cycle could be bigger risk to stocks, AI trade",
+        "url": "https://finance.yahoo.com/video/a-fed-tightening-cycle-could-be-bigger-risk-to-stocks-ai-trade-154103827.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7342334389686584
+      },
+      {
+        "title": "Why Wall Street might have a celebrity CEO problem",
+        "url": "https://finance.yahoo.com/video/why-wall-street-might-have-a-celebrity-ceo-problem-151836670.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.6802952885627747
+        "sentimentScore": 0.9009760022163391
       },
       {
-        "title": "Michael Wilson Added Broadcom to Morgan Stanley\u2019s Buy List Monday. Today It\u2019s Down 5% as OpenAI\u2019s Revenue Report Hits AI Chips",
-        "url": "https://247wallst.com/investing/2026/12/04/michael-wilson-added-broadcom-to-morgan-stanleys-buy-list-monday-today-its-down-5-as-openais-revenue-report-hits-ai-chips/",
-        "publisher": "24/7 Wall St.",
+        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "neutral",
-        "sentimentScore": 0.9745720028877258
+        "sentimentScore": 0.941853404045105
       },
       {
-        "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
-        "url": "https://247wallst.com/investing/2026/12/04/nasdaq-composite-today-tech-wobbles-after-openai-swings-and-misses-on-revenue/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9662126302719116
-      },
-      {
-        "title": "Stock Market Today: OpenAI\u2019s Big Whiff Rattles Tech Stocks",
-        "url": "https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8614879250526428
-      },
-      {
-        "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
-        "url": "https://www.fool.com/investing/2026/12/04/2-ai-infrastructure-stocks-that-could-help-make-you-a-fortune/",
-        "publisher": "Motley Fool",
+        "title": "Citi slashes Nvidia price target by 20%: What to know",
+        "url": "https://finance.yahoo.com/video/citi-slashes-nvidia-price-target-by-20-what-to-know-151105661.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.760953962802887
+        "sentimentScore": 0.5047899484634399
       },
       {
-        "title": "Trump Heads to TSMC\u2019s Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI\u2019s Revenue Rattles Chip Stocks",
-        "url": "https://247wallst.com/investing/2026/12/04/trump-heads-to-tsmcs-arizona-plant-today-taiwan-semiconductor-slides-3-as-a-report-on-openais-revenue-rattles-chip-stocks/",
-        "publisher": "24/7 Wall St.",
+        "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
+        "url": "https://finance.yahoo.com/video/tesla-ends-merger-talks-with-spacex-bitcoin-swings-in-volatile-trading-nvidias-stock-slides-145222254.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "neutral",
-        "sentimentScore": 0.9673380851745605
+        "sentimentScore": 0.9151474833488464
+      },
+      {
+        "title": "Nvidia stock sinks on SEC filing delay, DOJ investigation, and more",
+        "url": "https://finance.yahoo.com/video/nvidia-stock-sinks-on-sec-filing-delay-doj-investigation-and-more-145214200.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9634720087051392
+      },
+      {
+        "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9656886458396912
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 5,
-        "negative": 1
+        "positive": 3,
+        "neutral": 7,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.5,
-        "negative": 0.1
+        "positive": 0.3,
+        "neutral": 0.7,
+        "negative": 0.0
       },
       "total": 10
     }

@@ -1,23 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-04T14:25:58Z",
+  "asOf": "2026-12-07T18:39:13Z",
   "metrics": {
-    "cumulativeReturn": 0.23566081588801358,
+    "cumulativeReturn": 0.2529777397072228,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.2499837369919589,
-    "downsideDeviation": 0.17081566587913458,
-    "betaVsBenchmark": 0.566,
-    "lastClose": 346.8500061035156
+    "annualizedVolatility": 0.24991938020259213,
+    "downsideDeviation": 0.1706710419641064,
+    "betaVsBenchmark": 0.559,
+    "lastClose": 348.19000244140625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-04",
-      "close": 280.70001220703125
-    },
-    {
-      "date": "2025-12-05",
-      "close": 278.7799987792969
-    },
     {
       "date": "2025-12-08",
       "close": 277.8900146484375
@@ -1013,90 +1005,98 @@
     {
       "date": "2026-12-03",
       "close": 346.8500061035156
+    },
+    {
+      "date": "2026-12-04",
+      "close": 345.8699951171875
+    },
+    {
+      "date": "2026-12-07",
+      "close": 348.19000244140625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
-        "url": "https://247wallst.com/investing/2026/12/04/nasdaq-composite-today-tech-wobbles-after-openai-swings-and-misses-on-revenue/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9662126302719116
-      },
-      {
-        "title": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
-        "url": "https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/",
-        "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.6034730076789856
-      },
-      {
-        "title": "General Electric (GE) Stock Is Facing A Michael Burry Short Bet",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-stock-facing-131415508.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9349806308746338
-      },
-      {
-        "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.6276401281356812
-      },
-      {
-        "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
-        "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/",
-        "publisher": "Motley Fool",
+        "title": "Apple is considering an App Store for AI agents: Report",
+        "url": "https://finance.yahoo.com/technology/article/apple-is-considering-an-app-store-for-ai-agents-report-144629154.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.7854644060134888
+        "sentimentScore": 0.932590663433075
       },
       {
-        "title": "Own Apple Stock? What Should You Be Watching Now?",
-        "url": "https://www.trefis.com/stock/aapl/articles/631374/own-apple-stock-what-should-you-be-watching-now/2026-12-04",
-        "publisher": "Trefis",
+        "title": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
+        "url": "https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9035956859588623
+        "sentimentScore": 0.6949057579040527
       },
       {
-        "title": "Meta Wants AI Beyond Your Phone. Smart Glasses May Be Just the Beginning",
-        "url": "https://finance.yahoo.com/technology/articles/meta-wants-ai-beyond-phone-121657278.html",
-        "publisher": "GuruFocus.com",
+        "title": "Why John Morgan spends $700M a year on advertising his law firm",
+        "url": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.942905068397522
+        "sentimentScore": 0.9341078400611877
       },
       {
-        "title": "Democrats Take the Gavel in January With Apple and Meta in Sight\u2014The Hidden Trap Retail Bulls Are Ignoring",
-        "url": "https://247wallst.com/investing/2026/12/04/democrats-take-the-gavel-in-january-with-apple-and-meta-in-sight-the-hidden-trap-retail-bulls-are-ignoring/",
+        "title": "She\u2019ll Inherit $300,000 of Apple Stock From Her Father in March and Sell It in April. Everyone Says a Sale Within a Year Is Taxed at Short-Term Rates. Inherited Stock Is Always Long-Term, and With the Step-Up She\u2019ll Owe Tax Only on What It Gained Since the Day He Died",
+        "url": "https://247wallst.com/personal-finance/2026/12/07/shell-inherit-300000-of-apple-stock-from-her-father-in-march-and-sell-it-in-april-everyone-says-a-sale-within-a-year-is-taxed-at-short-term-rates-inherited-stock-is-always-long-term-and-with-th/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.7350248694419861
+        "sentimentScore": 0.9023849964141846
       },
       {
-        "title": "Apple Stocks Fall 1.43% as November App Store Growth Slows to 6%",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-fall-1-43-121320272.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9729943871498108
+        "title": "Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027",
+        "url": "https://www.fool.com/investing/2026/12/07/apple-vs-alphabet-billionaires-are-buying-one-and-selling-the-other-ahead-of-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8903166651725769
       },
       {
-        "title": "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-1-9-121229448.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9706518054008484
+        "title": "Why Morgan Stanley Prefers a Little-Known AI Supplier Over \u2018Wildcard\u2019 Apple Stock",
+        "url": "https://www.barrons.com/articles/td-synnex-apple-stock-morgan-stanley-8f4c18c6?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.9288904666900635
+      },
+      {
+        "title": "The Magnificent Seven Are No Longer Leading Wall Street\u2019s Recovery. Here\u2019s Where the Money Is Going.",
+        "url": "https://247wallst.com/investing/etf/2026/12/07/the-magnificent-seven-are-no-longer-leading-wall-streets-recovery-heres-where-the-money-is-going/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9209198951721191
+      },
+      {
+        "title": "IBM Well Positioned to Benefit From Transition to Post-Quantum Cryptography, Wedbush Says",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ibm-well-positioned-benefit-transition-154748131.html",
+        "publisher": "MT Newswires",
+        "sentiment": "negative",
+        "sentimentScore": 0.9307095408439636
+      },
+      {
+        "title": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump",
+        "url": "https://www.barrons.com/articles/amazon-apple-alphabet-tech-stocks-6d7aab3a?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "negative",
+        "sentimentScore": 0.8045162558555603
+      },
+      {
+        "title": "Apple maneuvers in wallet lawsuit",
+        "url": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/",
+        "publisher": "Payments Dive",
+        "sentiment": "positive",
+        "sentimentScore": 0.7341699004173279
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 4,
+        "positive": 8,
+        "neutral": 0,
         "negative": 2
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.4,
+        "positive": 0.8,
+        "neutral": 0.0,
         "negative": 0.2
       },
       "total": 10

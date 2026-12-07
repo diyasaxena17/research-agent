@@ -1,23 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-04T14:25:59Z",
+  "asOf": "2026-12-07T18:39:14Z",
   "metrics": {
-    "cumulativeReturn": -0.028554219887897858,
+    "cumulativeReturn": -0.07727786578070261,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.3413145564910761,
-    "downsideDeviation": 0.21966261874601606,
-    "betaVsBenchmark": 0.918,
-    "lastClose": 467.1099853515625
+    "annualizedVolatility": 0.34294357994969255,
+    "downsideDeviation": 0.22271981718655648,
+    "betaVsBenchmark": 0.929,
+    "lastClose": 453.07501220703125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-04",
-      "close": 480.8399963378906
-    },
-    {
-      "date": "2025-12-05",
-      "close": 483.1600036621094
-    },
     {
       "date": "2025-12-08",
       "close": 491.0199890136719
@@ -1013,91 +1005,99 @@
     {
       "date": "2026-12-03",
       "close": 467.1099853515625
+    },
+    {
+      "date": "2026-12-04",
+      "close": 450.0
+    },
+    {
+      "date": "2026-12-07",
+      "close": 453.07501220703125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-        "url": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+        "title": "Why OpenAI's growth rate is becoming Microsoft's problem",
+        "url": "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9021540284156799
+      },
+      {
+        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.941853404045105
+      },
+      {
+        "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
+        "url": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9372739195823669
+        "sentimentScore": 0.9306530952453613
       },
       {
-        "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
-        "url": "https://247wallst.com/investing/2026/12/04/nasdaq-composite-today-tech-wobbles-after-openai-swings-and-misses-on-revenue/",
-        "publisher": "24/7 Wall St.",
+        "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography",
+        "url": "https://www.fool.com/investing/2026/12/07/billionaire-michael-saylor-just-pushed-back-on-concerns-that-quantum-computing-or-artificial-intelligence-could-break-bitcoin-s-cryptography/",
+        "publisher": "Motley Fool",
         "sentiment": "neutral",
-        "sentimentScore": 0.9662126302719116
+        "sentimentScore": 0.7888309359550476
       },
       {
-        "title": "Stock Market Today: OpenAI\u2019s Big Whiff Rattles Tech Stocks",
-        "url": "https://247wallst.com/investing/2026/12/04/stock-market-today-openais-big-whiff-rattles-tech-stocks/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8614879250526428
-      },
-      {
-        "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
-        "url": "https://www.fool.com/investing/2026/12/04/2-ai-infrastructure-stocks-that-could-help-make-you-a-fortune/",
+        "title": "Oracle vs. Palo Alto Networks: Which Tech Stock Is a Better Buy?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/07/oracle-vs-palo-alto-networks-which-tech-stock-is-a-better-buy/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.760953962802887
+        "sentimentScore": 0.9054057002067566
       },
       {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-        "publisher": "Yahoo Finance",
+        "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-rise-2-stifel-180557363.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.8305161595344543
+        "sentimentScore": 0.6489920616149902
       },
       {
-        "title": "Snowflake at $284: Exit Into $320 Resistance, Cut Losses Below $265",
-        "url": "https://247wallst.com/investing/2026/12/04/snowflake-at-284-exit-into-320-resistance-cut-losses-below-265/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.8540736436843872
-      },
-      {
-        "title": "These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare",
-        "url": "https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/",
+        "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next.",
+        "url": "https://www.fool.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-while-the-market-barely-moved-history-says-what-usually-comes-next/",
         "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.6034727692604065
+        "sentiment": "neutral",
+        "sentimentScore": 0.745108425617218
       },
       {
-        "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-joins-nasdaq-100-131021413.html",
+        "title": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030?",
+        "url": "https://247wallst.com/investing/2026/12/07/1000-in-nvidia-stock-vs-1000-in-amd-which-could-be-worth-more-by-2030/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9176937937736511
+      },
+      {
+        "title": "Is IREN (IREN) Trading At A Discount To Its Sales?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-trading-discount-sales-171322412.html",
         "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.6276405453681946
-      },
-      {
-        "title": "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-portfolio-post-solid-131000906.html",
-        "publisher": "Zacks",
-        "sentiment": "negative",
-        "sentimentScore": 0.574482798576355
-      },
-      {
-        "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
-        "url": "https://www.fool.com/investing/2026/12/04/amazon-challenge-microsoft-suite-office-new-ai-solution-displace-microsoft-unbreakable-grip/",
-        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7082712650299072
+        "sentimentScore": 0.9113962054252625
+      },
+      {
+        "title": "The tool behind the CIA and FBI hacks was built to stop hackers",
+        "url": "https://www.thestreet.com/technology/artex-hacking-tool-built-to-stop-hackers-cia-fbi",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.9153083562850952
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 2,
-        "neutral": 4,
-        "negative": 4
+        "positive": 5,
+        "neutral": 5,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.2,
-        "neutral": 0.4,
-        "negative": 0.4
+        "positive": 0.5,
+        "neutral": 0.5,
+        "negative": 0.0
       },
       "total": 10
     }

@@ -1,23 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-04T14:25:59Z",
+  "asOf": "2026-12-07T18:39:14Z",
   "metrics": {
-    "cumulativeReturn": -0.06549620287686908,
+    "cumulativeReturn": -0.16558983632294477,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.47381487009203477,
-    "downsideDeviation": 0.3377632575190168,
-    "betaVsBenchmark": 2.119,
-    "lastClose": 424.760009765625
+    "annualizedVolatility": 0.4857886970557168,
+    "downsideDeviation": 0.3543126301326248,
+    "betaVsBenchmark": 2.151,
+    "lastClose": 366.7900085449219
   },
   "priceSeries": [
-    {
-      "date": "2025-12-04",
-      "close": 454.5299987792969
-    },
-    {
-      "date": "2025-12-05",
-      "close": 455.0
-    },
     {
       "date": "2025-12-08",
       "close": 439.5799865722656
@@ -1013,91 +1005,99 @@
     {
       "date": "2026-12-03",
       "close": 424.760009765625
+    },
+    {
+      "date": "2026-12-04",
+      "close": 410.6499938964844
+    },
+    {
+      "date": "2026-12-07",
+      "close": 366.7900085449219
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study",
-        "url": "https://finance.yahoo.com/technology/article/teslas-elon-musk-on-grimy-robotaxis-naps-behind-the-wheel-and-what-kids-should-study-133942636.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9073476791381836
-      },
-      {
-        "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
-        "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5194250345230103
-      },
-      {
-        "title": "Elon Musk: Personal \u2018C-3PO or R2-D2\u2019 Optimus robots are coming in a year",
-        "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+        "title": "Is the SpaceX, Tesla merger dead forever?",
+        "url": "https://finance.yahoo.com/video/is-the-spacex-tesla-merger-dead-forever-181201722.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8785139322280884
+        "sentimentScore": 0.779988706111908
       },
       {
-        "title": "Tesla Receives Boost Ahead Of EU Vote After French Transport Minister Backs FSD \u2013 \u2018These Technologies Can Help Make Our Roads Safer\u2019",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-receives-boost-ahead-of-eu-vote-after-french-transport-minister-backs-fsd/cN54zBzR9sc",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.9395676851272583
-      },
-      {
-        "title": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
-        "url": "https://www.investors.com/news/tesla-fsd-full-self-driving-elon-musk-china-robotaxi-autonomous-vehicle/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "positive",
-        "sentimentScore": 0.9468117356300354
-      },
-      {
-        "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/intel-shares-tumble-despite-surprise-135801770.html",
-        "publisher": "GuruFocus.com",
+        "title": "Tesla drops 10% as SpaceX merger talks collapse: Winners and losers",
+        "url": "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9530507922172546
+        "sentimentScore": 0.9524818062782288
       },
       {
-        "title": "Should One Number Scare You About Tesla Stock?",
-        "url": "https://www.trefis.com/stock/tsla/articles/631402/should-one-number-scare-you-about-tesla-stock/2026-12-04",
-        "publisher": "Trefis",
+        "title": "Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks",
+        "url": "https://finance.yahoo.com/video/why-teslas-stock-is-hurting-worse-than-spacexs-over-canceled-merger-talks-154046140.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9491844177246094
+      },
+      {
+        "title": "Why Wall Street might have a celebrity CEO problem",
+        "url": "https://finance.yahoo.com/video/why-wall-street-might-have-a-celebrity-ceo-problem-151836670.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.884911060333252
+        "sentimentScore": 0.9009760022163391
       },
       {
-        "title": "Tesla Gets Partial China Nod for Advanced Driver Assistance",
-        "url": "https://finance.yahoo.com/technology/articles/tesla-gets-partial-china-nod-105752635.html",
-        "publisher": "Bloomberg",
-        "sentiment": "negative",
-        "sentimentScore": 0.8417131900787354
+        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.941853404045105
       },
       {
-        "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
-        "url": "https://www.fool.com/investing/2026/12/04/spacex-and-tesla-could-soon-merge-and-history-says-it-s-obvious-what-comes-next/",
-        "publisher": "Motley Fool",
+        "title": "Ives calls Tesla-SpaceX merger termination a 'shocker' but thinks it could 'still happen'",
+        "url": "https://finance.yahoo.com/technology/article/ives-calls-tesla-spacex-merger-termination-a-shocker-but-thinks-it-could-still-happen-150902769.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8842775821685791
+      },
+      {
+        "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
+        "url": "https://finance.yahoo.com/video/tesla-ends-merger-talks-with-spacex-bitcoin-swings-in-volatile-trading-nvidias-stock-slides-145222254.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9151474833488464
+      },
+      {
+        "title": "Elon Musk and Jensen Huang are not above corporate governance rules. Investors need to remember that.",
+        "url": "https://finance.yahoo.com/markets/article/elon-musk-and-jensen-huang-are-not-above-corporate-governance-rules-investors-need-to-remember-that-143254991.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9252768754959106
+        "sentimentScore": 0.891631007194519
       },
       {
-        "title": "OpenAI Hits a Raw Nerve for the Stock Market",
-        "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-b4ecfeaf?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.5695779919624329
+        "title": "Why Elon Musk is calling off Tesla\u2013SpaceX merger talks",
+        "url": "https://finance.yahoo.com/video/why-elon-musk-is-calling-off-teslaspacex-merger-talks-141026507.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7562703490257263
+      },
+      {
+        "title": "Tesla and SpaceX call off merger talks",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7662214040756226
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 2,
-        "negative": 3
+        "positive": 4,
+        "neutral": 6,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.2,
-        "negative": 0.3
+        "positive": 0.4,
+        "neutral": 0.6,
+        "negative": 0.0
       },
       "total": 10
     }

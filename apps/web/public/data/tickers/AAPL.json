@@ -1,13 +1,13 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-07T18:39:13Z",
+  "asOf": "2026-12-08T17:46:28Z",
   "metrics": {
-    "cumulativeReturn": 0.2529777397072228,
+    "cumulativeReturn": 0.26769577965934177,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.24991938020259213,
-    "downsideDeviation": 0.1706710419641064,
-    "betaVsBenchmark": 0.559,
-    "lastClose": 348.19000244140625
+    "annualizedVolatility": 0.2496298230456732,
+    "downsideDeviation": 0.17033072050491327,
+    "betaVsBenchmark": 0.557,
+    "lastClose": 352.2799987792969
   },
   "priceSeries": [
     {
@@ -1012,92 +1012,96 @@
     },
     {
       "date": "2026-12-07",
-      "close": 348.19000244140625
+      "close": 349.4599914550781
+    },
+    {
+      "date": "2026-12-08",
+      "close": 352.2799987792969
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Apple is considering an App Store for AI agents: Report",
-        "url": "https://finance.yahoo.com/technology/article/apple-is-considering-an-app-store-for-ai-agents-report-144629154.html",
+        "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
+        "url": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.932590663433075
+        "sentimentScore": 0.7372755408287048
       },
       {
-        "title": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
-        "url": "https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.6949057579040527
+        "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
+        "url": "https://www.investors.com/news/technology/apple-stock-holds-tight-holiday-shopping-season/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "neutral",
+        "sentimentScore": 0.919519305229187
       },
       {
-        "title": "Why John Morgan spends $700M a year on advertising his law firm",
-        "url": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html",
+        "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
+        "url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9341078400611877
+        "sentimentScore": 0.8220803141593933
       },
       {
-        "title": "She\u2019ll Inherit $300,000 of Apple Stock From Her Father in March and Sell It in April. Everyone Says a Sale Within a Year Is Taxed at Short-Term Rates. Inherited Stock Is Always Long-Term, and With the Step-Up She\u2019ll Owe Tax Only on What It Gained Since the Day He Died",
-        "url": "https://247wallst.com/personal-finance/2026/12/07/shell-inherit-300000-of-apple-stock-from-her-father-in-march-and-sell-it-in-april-everyone-says-a-sale-within-a-year-is-taxed-at-short-term-rates-inherited-stock-is-always-long-term-and-with-th/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9023849964141846
-      },
-      {
-        "title": "Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027",
-        "url": "https://www.fool.com/investing/2026/12/07/apple-vs-alphabet-billionaires-are-buying-one-and-selling-the-other-ahead-of-2027/",
+        "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/goldman-sachs-vs-jpmorgan-chase-which-financial-stock-is-a-better-buy-for-2027/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8903166651725769
+        "sentimentScore": 0.9091385006904602
       },
       {
-        "title": "Why Morgan Stanley Prefers a Little-Known AI Supplier Over \u2018Wildcard\u2019 Apple Stock",
-        "url": "https://www.barrons.com/articles/td-synnex-apple-stock-morgan-stanley-8f4c18c6?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
+        "title": "Top Investing Lessons Learned from Warren Buffett",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-investing-lessons-learned-warren-161100119.html",
+        "publisher": "Zacks",
         "sentiment": "positive",
-        "sentimentScore": 0.9288904666900635
+        "sentimentScore": 0.8874314427375793
       },
       {
-        "title": "The Magnificent Seven Are No Longer Leading Wall Street\u2019s Recovery. Here\u2019s Where the Money Is Going.",
-        "url": "https://247wallst.com/investing/etf/2026/12/07/the-magnificent-seven-are-no-longer-leading-wall-streets-recovery-heres-where-the-money-is-going/",
+        "title": "Web outage at major 401(k) provider nears a week, with no firm recovery date",
+        "url": "https://finance.yahoo.com/markets/options/articles/outage-major-401-k-provider-160155194.html",
+        "publisher": "Investing.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9614633321762085
+      },
+      {
+        "title": "Prediction: This Growth Stock Could Have More Upside Than Investors Expect",
+        "url": "https://247wallst.com/investing/2026/12/08/prediction-this-growth-stock-could-have-more-upside-than-investors-expect/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9209198951721191
+        "sentimentScore": 0.7377369999885559
       },
       {
-        "title": "IBM Well Positioned to Benefit From Transition to Post-Quantum Cryptography, Wedbush Says",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ibm-well-positioned-benefit-transition-154748131.html",
-        "publisher": "MT Newswires",
-        "sentiment": "negative",
-        "sentimentScore": 0.9307095408439636
-      },
-      {
-        "title": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump",
-        "url": "https://www.barrons.com/articles/amazon-apple-alphabet-tech-stocks-6d7aab3a?siteid=yhoof2&yptr=yahoo",
+        "title": "Oracle Stock Is a New AI Battleground. Shares Could Hit $400\u2014or $100.",
+        "url": "https://www.barrons.com/articles/oracle-stock-ai-spending-2633ddb1?siteid=yhoof2&yptr=yahoo",
         "publisher": "Barrons.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.8045162558555603
+        "sentiment": "positive",
+        "sentimentScore": 0.877206563949585
       },
       {
-        "title": "Apple maneuvers in wallet lawsuit",
-        "url": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/",
-        "publisher": "Payments Dive",
+        "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
+        "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.7341699004173279
+        "sentimentScore": 0.8899688720703125
+      },
+      {
+        "title": "It could be time for Wall Street to move on from the AI trade",
+        "url": "https://finance.yahoo.com/video/it-could-be-time-for-wall-street-to-move-on-from-the-ai-trade-152611825.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7319992184638977
       }
     ],
     "sentimentSummary": {
       "counts": {
         "positive": 8,
-        "neutral": 0,
-        "negative": 2
+        "neutral": 2,
+        "negative": 0
       },
       "ratios": {
         "positive": 0.8,
-        "neutral": 0.0,
-        "negative": 0.2
+        "neutral": 0.2,
+        "negative": 0.0
       },
       "total": 10
     }

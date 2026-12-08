@@ -1,13 +1,13 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-07T18:39:14Z",
+  "asOf": "2026-12-08T17:46:29Z",
   "metrics": {
-    "cumulativeReturn": -0.07727786578070261,
+    "cumulativeReturn": -0.03749338942206848,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.34294357994969255,
-    "downsideDeviation": 0.22271981718655648,
-    "betaVsBenchmark": 0.929,
-    "lastClose": 453.07501220703125
+    "annualizedVolatility": 0.34409867342064776,
+    "downsideDeviation": 0.2222757094322246,
+    "betaVsBenchmark": 0.926,
+    "lastClose": 472.6099853515625
   },
   "priceSeries": [
     {
@@ -1012,91 +1012,95 @@
     },
     {
       "date": "2026-12-07",
-      "close": 453.07501220703125
+      "close": 458.57000732421875
+    },
+    {
+      "date": "2026-12-08",
+      "close": 472.6099853515625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Why OpenAI's growth rate is becoming Microsoft's problem",
-        "url": "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html",
+        "title": "The reason data center projects keep government NDAs secret",
+        "url": "https://finance.yahoo.com/video/the-reason-data-center-projects-keep-government-ndas-secret-150054869.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9021540284156799
+        "sentimentScore": 0.9257155060768127
       },
       {
-        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
-        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.941853404045105
-      },
-      {
-        "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
-        "url": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html",
+        "title": "Microsoft: Government should be able to block 'dangerous' AI models",
+        "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9306530952453613
-      },
-      {
-        "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography",
-        "url": "https://www.fool.com/investing/2026/12/07/billionaire-michael-saylor-just-pushed-back-on-concerns-that-quantum-computing-or-artificial-intelligence-could-break-bitcoin-s-cryptography/",
-        "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7888309359550476
-      },
-      {
-        "title": "Oracle vs. Palo Alto Networks: Which Tech Stock Is a Better Buy?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/07/oracle-vs-palo-alto-networks-which-tech-stock-is-a-better-buy/",
-        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9054057002067566
+        "sentimentScore": 0.6137999892234802
       },
       {
-        "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-rise-2-stifel-180557363.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6489920616149902
-      },
-      {
-        "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next.",
-        "url": "https://www.fool.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-while-the-market-barely-moved-history-says-what-usually-comes-next/",
-        "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.745108425617218
-      },
-      {
-        "title": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030?",
-        "url": "https://247wallst.com/investing/2026/12/07/1000-in-nvidia-stock-vs-1000-in-amd-which-could-be-worth-more-by-2030/",
+        "title": "Billionaire Richard Chilton\u2019s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services",
+        "url": "https://247wallst.com/investing/2026/12/08/billionaire-richard-chiltons-chilton-investment-has-32-of-its-3-9-billion-portfolio-in-just-5-stocks-led-by-microsoft-costco-and-republic-services/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9176937937736511
+        "sentimentScore": 0.9404675960540771
       },
       {
-        "title": "Is IREN (IREN) Trading At A Discount To Its Sales?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-trading-discount-sales-171322412.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9113962054252625
+        "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-edge-ai-110211920.html",
+        "publisher": "Reuters",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9452025294303894
       },
       {
-        "title": "The tool behind the CIA and FBI hacks was built to stop hackers",
-        "url": "https://www.thestreet.com/technology/artex-hacking-tool-built-to-stop-hackers-cia-fbi",
-        "publisher": "TheStreet",
+        "title": "Top Midday Stories: DOJ Says Megaspeed Facilitated Nvidia Chip Diversions to China; Microsoft Calls for AI Safety Legislation in US",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-doj-says-170256632.html",
+        "publisher": "MT Newswires",
         "sentiment": "positive",
-        "sentimentScore": 0.9153083562850952
+        "sentimentScore": 0.6182515025138855
+      },
+      {
+        "title": "Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556",
+        "url": "https://www.tikr.com/blog/opinion-microsoft-is-19-below-its-high-23x-fiscal-2028-earnings-would-take-it-back-to-556?ref=yahoofinance&tlnk=yf-261208-wmxq7cg9",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.970734179019928
+      },
+      {
+        "title": "3 Dividend-Paying Tech Stocks to Buy in 2027 and Hold for the Next Decade",
+        "url": "https://www.fool.com/investing/2026/12/08/3-dividend-paying-tech-stocks-to-buy-in-2027-and-hold-for-the-next-decade/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9172678589820862
+      },
+      {
+        "title": "Stocks give up gains as AI angst persists",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
+        "publisher": "AFP",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9198982119560242
+      },
+      {
+        "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
+        "url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8220804929733276
+      },
+      {
+        "title": "DocuSign vs. Palantir Technologies: If I Could Only Buy One Stock, It Would Be This.",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/docusign-vs-palantir-technologies-if-i-could-only-buy-one-stock-it-would-be-this/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9361737370491028
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 5,
+        "positive": 7,
+        "neutral": 3,
         "negative": 0
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.5,
+        "positive": 0.7,
+        "neutral": 0.3,
         "negative": 0.0
       },
       "total": 10

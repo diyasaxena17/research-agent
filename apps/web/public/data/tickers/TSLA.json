@@ -1,13 +1,13 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-07T18:39:14Z",
+  "asOf": "2026-12-08T17:46:29Z",
   "metrics": {
-    "cumulativeReturn": -0.16558983632294477,
+    "cumulativeReturn": -0.1866096710831463,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4857886970557168,
-    "downsideDeviation": 0.3543126301326248,
-    "betaVsBenchmark": 2.151,
-    "lastClose": 366.7900085449219
+    "annualizedVolatility": 0.4849489647783481,
+    "downsideDeviation": 0.3538092155506151,
+    "betaVsBenchmark": 2.148,
+    "lastClose": 357.55010986328125
   },
   "priceSeries": [
     {
@@ -1012,92 +1012,96 @@
     },
     {
       "date": "2026-12-07",
-      "close": 366.7900085449219
+      "close": 368.1199951171875
+    },
+    {
+      "date": "2026-12-08",
+      "close": 357.55010986328125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Is the SpaceX, Tesla merger dead forever?",
-        "url": "https://finance.yahoo.com/video/is-the-spacex-tesla-merger-dead-forever-181201722.html",
+        "title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
+        "url": "https://finance.yahoo.com/video/why-teslas-valuation-may-have-been-too-hard-to-price-for-a-spacex-merger-150640710.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.779988706111908
+        "sentimentScore": 0.8900150656700134
       },
       {
-        "title": "Tesla drops 10% as SpaceX merger talks collapse: Winners and losers",
-        "url": "https://finance.yahoo.com/technology/article/tesla-drops-10-as-spacex-merger-talks-collapse-winners-and-losers-160233369.html",
+        "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
+        "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9524818062782288
+        "sentimentScore": 0.87760990858078
       },
       {
-        "title": "Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks",
-        "url": "https://finance.yahoo.com/video/why-teslas-stock-is-hurting-worse-than-spacexs-over-canceled-merger-talks-154046140.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
+        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9491844177246094
+        "sentimentScore": 0.9545614719390869
       },
       {
-        "title": "Why Wall Street might have a celebrity CEO problem",
-        "url": "https://finance.yahoo.com/video/why-wall-street-might-have-a-celebrity-ceo-problem-151836670.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
+        "publisher": "Motley Fool",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7903767228126526
+      },
+      {
+        "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+        "url": "https://www.investors.com/news/elon-musk-comments-spacex-telsa-merger-snuffed-ussf-mission/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
         "sentiment": "positive",
-        "sentimentScore": 0.9009760022163391
+        "sentimentScore": 0.8224372267723083
       },
       {
-        "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
-        "url": "https://finance.yahoo.com/video/tesla-spacex-merger-off-more-issues-for-nvidia-openai-slowdown-hurts-microsoft-151151789.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.941853404045105
-      },
-      {
-        "title": "Ives calls Tesla-SpaceX merger termination a 'shocker' but thinks it could 'still happen'",
-        "url": "https://finance.yahoo.com/technology/article/ives-calls-tesla-spacex-merger-termination-a-shocker-but-thinks-it-could-still-happen-150902769.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8842775821685791
-      },
-      {
-        "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
-        "url": "https://finance.yahoo.com/video/tesla-ends-merger-talks-with-spacex-bitcoin-swings-in-volatile-trading-nvidias-stock-slides-145222254.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9151474833488464
-      },
-      {
-        "title": "Elon Musk and Jensen Huang are not above corporate governance rules. Investors need to remember that.",
-        "url": "https://finance.yahoo.com/markets/article/elon-musk-and-jensen-huang-are-not-above-corporate-governance-rules-investors-need-to-remember-that-143254991.html",
-        "publisher": "Yahoo Finance",
+        "title": "Musk Says Starlink Will Give Cybercab Riders \u201cSuper High Bandwidth WiFi.\u201d The Merger Is Dead, but the Tie-Up Isn\u2019t",
+        "url": "https://www.tikr.com/blog/musk-says-starlink-will-give-cybercab-riders-super-high-bandwidth-wifi-the-merger-is-dead-but-the-tie-up-isnt?ref=yahoofinance&tlnk=yf-261208-76gxprfv",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.891631007194519
+        "sentimentScore": 0.890609085559845
       },
       {
-        "title": "Why Elon Musk is calling off Tesla\u2013SpaceX merger talks",
-        "url": "https://finance.yahoo.com/video/why-elon-musk-is-calling-off-teslaspacex-merger-talks-141026507.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.7562703490257263
-      },
-      {
-        "title": "Tesla and SpaceX call off merger talks",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
-        "publisher": "Yahoo Finance",
+        "title": "Stock Market Today: Dow Edges Higher, Anthropic Slips Below Entry; Ulta Rebounds (Live Coverage)",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
         "sentiment": "neutral",
-        "sentimentScore": 0.7662214040756226
+        "sentimentScore": 0.5928689241409302
+      },
+      {
+        "title": "Musk: Tesla\u2019s \u201cDemand Exceeds Production.\u201d Its China Retail Sales Rebounded 519% in November",
+        "url": "https://www.tikr.com/blog/musk-teslas-demand-exceeds-production-its-china-retail-sales-rebounded-519-in-november?ref=yahoofinance&tlnk=yf-261208-h7mwhhqp",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.9523851275444031
+      },
+      {
+        "title": "Cathie Wood Sees an 'Buying Opportunity' in SpaceX's Post-Merger Sell-Off",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sees-buying-opportunity-164642597.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "negative",
+        "sentimentScore": 0.7787750363349915
+      },
+      {
+        "title": "Musk Admits Tesla Is Selling Its First $29,990 Cybercabs Partly Because Of A YouTuber\u2019s Bet. \u2018I Do Hate Losing Bets\u2019",
+        "url": "https://247wallst.com/investing/2026/12/08/musk-admits-tesla-is-selling-its-first-29990-cybercabs-partly-because-of-a-youtubers-bet-i-do-hate-losing-bets/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.56300288438797
       }
     ],
     "sentimentSummary": {
       "counts": {
         "positive": 4,
-        "neutral": 6,
-        "negative": 0
+        "neutral": 4,
+        "negative": 2
       },
       "ratios": {
         "positive": 0.4,
-        "neutral": 0.6,
-        "negative": 0.0
+        "neutral": 0.4,
+        "negative": 0.2
       },
       "total": 10
     }

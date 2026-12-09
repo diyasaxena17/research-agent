@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-08T17:46:28Z",
+  "asOf": "2026-12-09T20:04:48Z",
   "metrics": {
-    "cumulativeReturn": 0.26769577965934177,
+    "cumulativeReturn": 0.26246483123728215,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.2496298230456732,
-    "downsideDeviation": 0.17033072050491327,
-    "betaVsBenchmark": 0.557,
-    "lastClose": 352.2799987792969
+    "annualizedVolatility": 0.2501235978158478,
+    "downsideDeviation": 0.17071014551607133,
+    "betaVsBenchmark": 0.56,
+    "lastClose": 349.92999267578125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-08",
-      "close": 277.8900146484375
-    },
     {
       "date": "2025-12-09",
       "close": 277.17999267578125
@@ -1016,91 +1012,95 @@
     },
     {
       "date": "2026-12-08",
-      "close": 352.2799987792969
+      "close": 354.04998779296875
+    },
+    {
+      "date": "2026-12-09",
+      "close": 349.92999267578125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-        "url": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.7372755408287048
-      },
-      {
-        "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
-        "url": "https://www.investors.com/news/technology/apple-stock-holds-tight-holiday-shopping-season/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "neutral",
-        "sentimentScore": 0.919519305229187
-      },
-      {
-        "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
-        "url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html",
+        "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
+        "url": "https://finance.yahoo.com/video/outage-reports-hit-cloudflare-bitcoin-193000315.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8220803141593933
-      },
-      {
-        "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/goldman-sachs-vs-jpmorgan-chase-which-financial-stock-is-a-better-buy-for-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9091385006904602
-      },
-      {
-        "title": "Top Investing Lessons Learned from Warren Buffett",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-investing-lessons-learned-warren-161100119.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.8874314427375793
-      },
-      {
-        "title": "Web outage at major 401(k) provider nears a week, with no firm recovery date",
-        "url": "https://finance.yahoo.com/markets/options/articles/outage-major-401-k-provider-160155194.html",
-        "publisher": "Investing.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.9614633321762085
+        "sentimentScore": 0.9431368112564087
       },
       {
-        "title": "Prediction: This Growth Stock Could Have More Upside Than Investors Expect",
-        "url": "https://247wallst.com/investing/2026/12/08/prediction-this-growth-stock-could-have-more-upside-than-investors-expect/",
+        "title": "Michael Platt\u2019s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here\u2019s Why Options Make That Number Misleading.",
+        "url": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.7377369999885559
+        "sentimentScore": 0.8116745948791504
       },
       {
-        "title": "Oracle Stock Is a New AI Battleground. Shares Could Hit $400\u2014or $100.",
-        "url": "https://www.barrons.com/articles/oracle-stock-ai-spending-2633ddb1?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
+        "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+        "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.877206563949585
+        "sentimentScore": 0.6831222176551819
       },
       {
-        "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
-        "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html",
+        "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.8180326819419861
+      },
+      {
+        "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.948561429977417
+      },
+      {
+        "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/corning-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9066048264503479
+      },
+      {
+        "title": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
+        "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?siteid=yhoof2&yptr=yahoo",
+        "publisher": "The Wall Street Journal",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9093310236930847
+      },
+      {
+        "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+        "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/",
+        "publisher": "USA TODAY",
+        "sentiment": "positive",
+        "sentimentScore": 0.4915364384651184
+      },
+      {
+        "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-fast-tracking-homeview-161032577.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.6985265612602234
+      },
+      {
+        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8899688720703125
-      },
-      {
-        "title": "It could be time for Wall Street to move on from the AI trade",
-        "url": "https://finance.yahoo.com/video/it-could-be-time-for-wall-street-to-move-on-from-the-ai-trade-152611825.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.7319992184638977
+        "sentimentScore": 0.9234127998352051
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
-        "neutral": 2,
+        "positive": 7,
+        "neutral": 3,
         "negative": 0
       },
       "ratios": {
-        "positive": 0.8,
-        "neutral": 0.2,
+        "positive": 0.7,
+        "neutral": 0.3,
         "negative": 0.0
       },
       "total": 10

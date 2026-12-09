@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-08T17:46:29Z",
+  "asOf": "2026-12-09T20:04:49Z",
   "metrics": {
-    "cumulativeReturn": -0.03749338942206848,
+    "cumulativeReturn": -0.07416344761681348,
     "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.34409867342064776,
-    "downsideDeviation": 0.2222757094322246,
-    "betaVsBenchmark": 0.926,
-    "lastClose": 472.6099853515625
+    "annualizedVolatility": 0.3479691274511444,
+    "downsideDeviation": 0.2267572022170457,
+    "betaVsBenchmark": 0.938,
+    "lastClose": 455.53009033203125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-08",
-      "close": 491.0199890136719
-    },
     {
       "date": "2025-12-09",
       "close": 492.0199890136719
@@ -1016,92 +1012,96 @@
     },
     {
       "date": "2026-12-08",
-      "close": 472.6099853515625
+      "close": 476.8800048828125
+    },
+    {
+      "date": "2026-12-09",
+      "close": 455.53009033203125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "The reason data center projects keep government NDAs secret",
-        "url": "https://finance.yahoo.com/video/the-reason-data-center-projects-keep-government-ndas-secret-150054869.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9257155060768127
-      },
-      {
-        "title": "Microsoft: Government should be able to block 'dangerous' AI models",
-        "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+        "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+        "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.6137999892234802
+        "sentimentScore": 0.9424668550491333
       },
       {
-        "title": "Billionaire Richard Chilton\u2019s Chilton Investment Has 32% of Its $3.9 Billion Portfolio in Just 5 Stocks, Led by Microsoft, Costco and Republic Services",
-        "url": "https://247wallst.com/investing/2026/12/08/billionaire-richard-chiltons-chilton-investment-has-32-of-its-3-9-billion-portfolio-in-just-5-stocks-led-by-microsoft-costco-and-republic-services/",
+        "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.6691372990608215
+      },
+      {
+        "title": "Why Is IBM Stock Going Up?",
+        "url": "https://www.trefis.com/stock/ibm/articles/632548/why-is-ibm-stock-going-up/2026-12-09",
+        "publisher": "Trefis",
+        "sentiment": "neutral",
+        "sentimentScore": 0.49801012873649597
+      },
+      {
+        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I\u2019d Own Through 2027",
+        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9434207677841187
+      },
+      {
+        "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+        "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.8180326819419861
+      },
+      {
+        "title": "Musk Sees GPU Rents \u201cIncrease Significantly.\u201d IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
+        "url": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.9360570311546326
+      },
+      {
+        "title": "Microsoft Stocks Fall 2.11% After President Asks Congress to Let Government Halt AI Releases",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9521517157554626
+      },
+      {
+        "title": "Oracle\u2019s $664 Billion Backlog Isn\u2019t IOUs\u2014$75 Billion Is Already Prepaid or Customer-Supplied",
+        "url": "https://247wallst.com/investing/2026/12/09/oracles-664-billion-backlog-isnt-ious-75-billion-is-already-prepaid-or-customer-supplied/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9404675960540771
+        "sentimentScore": 0.8088817000389099
       },
       {
-        "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-edge-ai-110211920.html",
-        "publisher": "Reuters",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9452025294303894
-      },
-      {
-        "title": "Top Midday Stories: DOJ Says Megaspeed Facilitated Nvidia Chip Diversions to China; Microsoft Calls for AI Safety Legislation in US",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-doj-says-170256632.html",
-        "publisher": "MT Newswires",
-        "sentiment": "positive",
-        "sentimentScore": 0.6182515025138855
-      },
-      {
-        "title": "Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556",
-        "url": "https://www.tikr.com/blog/opinion-microsoft-is-19-below-its-high-23x-fiscal-2028-earnings-would-take-it-back-to-556?ref=yahoofinance&tlnk=yf-261208-wmxq7cg9",
+        "title": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns \u201cNearly Every Enabling Condition Has Since Weakened.\u201d Time to Buy?",
+        "url": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3",
         "publisher": "TIKR",
         "sentiment": "neutral",
-        "sentimentScore": 0.970734179019928
+        "sentimentScore": 0.9154242277145386
       },
       {
-        "title": "3 Dividend-Paying Tech Stocks to Buy in 2027 and Hold for the Next Decade",
-        "url": "https://www.fool.com/investing/2026/12/08/3-dividend-paying-tech-stocks-to-buy-in-2027-and-hold-for-the-next-decade/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9172678589820862
-      },
-      {
-        "title": "Stocks give up gains as AI angst persists",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
-        "publisher": "AFP",
+        "title": "The AI Boom Could Face a Fed Problem",
+        "url": "https://www.barrons.com/livecoverage/fed-december-meeting-rate-decision-today/card/the-ai-boom-could-face-a-fed-problem-q0uWgwutnnxLMeYf9hpb?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.9198982119560242
-      },
-      {
-        "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
-        "url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8220804929733276
-      },
-      {
-        "title": "DocuSign vs. Palantir Technologies: If I Could Only Buy One Stock, It Would Be This.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/08/docusign-vs-palantir-technologies-if-i-could-only-buy-one-stock-it-would-be-this/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9361737370491028
+        "sentimentScore": 0.9213160872459412
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 3,
-        "negative": 0
+        "positive": 5,
+        "neutral": 4,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.3,
-        "negative": 0.0
+        "positive": 0.5,
+        "neutral": 0.4,
+        "negative": 0.1
       },
       "total": 10
     }

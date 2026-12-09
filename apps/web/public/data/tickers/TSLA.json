@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-08T17:46:29Z",
+  "asOf": "2026-12-09T20:04:50Z",
   "metrics": {
-    "cumulativeReturn": -0.1866096710831463,
+    "cumulativeReturn": -0.20585397013339868,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4849489647783481,
-    "downsideDeviation": 0.3538092155506151,
-    "betaVsBenchmark": 2.148,
-    "lastClose": 357.55010986328125
+    "annualizedVolatility": 0.484968782426524,
+    "downsideDeviation": 0.35409277787216814,
+    "betaVsBenchmark": 2.153,
+    "lastClose": 353.5299987792969
   },
   "priceSeries": [
-    {
-      "date": "2025-12-08",
-      "close": 439.5799865722656
-    },
     {
       "date": "2025-12-09",
       "close": 445.1700134277344
@@ -1016,92 +1012,96 @@
     },
     {
       "date": "2026-12-08",
-      "close": 357.55010986328125
+      "close": 364.70001220703125
+    },
+    {
+      "date": "2026-12-09",
+      "close": 353.5299987792969
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
-        "url": "https://finance.yahoo.com/video/why-teslas-valuation-may-have-been-too-hard-to-price-for-a-spacex-merger-150640710.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8900150656700134
-      },
-      {
-        "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
-        "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html",
+        "title": "Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving",
+        "url": "https://finance.yahoo.com/markets/stocks/article/rivian-takes-aim-at-tesla-fsd-with-new-point-to-point-self-driving-153919339.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.87760990858078
-      },
-      {
-        "title": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
-        "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9545614719390869
-      },
-      {
-        "title": "Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
-        "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7903767228126526
-      },
-      {
-        "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-        "url": "https://www.investors.com/news/elon-musk-comments-spacex-telsa-merger-snuffed-ussf-mission/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
         "sentiment": "positive",
-        "sentimentScore": 0.8224372267723083
+        "sentimentScore": 0.8345802426338196
       },
       {
-        "title": "Musk Says Starlink Will Give Cybercab Riders \u201cSuper High Bandwidth WiFi.\u201d The Merger Is Dead, but the Tie-Up Isn\u2019t",
-        "url": "https://www.tikr.com/blog/musk-says-starlink-will-give-cybercab-riders-super-high-bandwidth-wifi-the-merger-is-dead-but-the-tie-up-isnt?ref=yahoofinance&tlnk=yf-261208-76gxprfv",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.890609085559845
-      },
-      {
-        "title": "Stock Market Today: Dow Edges Higher, Anthropic Slips Below Entry; Ulta Rebounds (Live Coverage)",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5928689241409302
-      },
-      {
-        "title": "Musk: Tesla\u2019s \u201cDemand Exceeds Production.\u201d Its China Retail Sales Rebounded 519% in November",
-        "url": "https://www.tikr.com/blog/musk-teslas-demand-exceeds-production-its-china-retail-sales-rebounded-519-in-november?ref=yahoofinance&tlnk=yf-261208-h7mwhhqp",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.9523851275444031
-      },
-      {
-        "title": "Cathie Wood Sees an 'Buying Opportunity' in SpaceX's Post-Merger Sell-Off",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sees-buying-opportunity-164642597.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.7787750363349915
-      },
-      {
-        "title": "Musk Admits Tesla Is Selling Its First $29,990 Cybercabs Partly Because Of A YouTuber\u2019s Bet. \u2018I Do Hate Losing Bets\u2019",
-        "url": "https://247wallst.com/investing/2026/12/08/musk-admits-tesla-is-selling-its-first-29990-cybercabs-partly-because-of-a-youtubers-bet-i-do-hate-losing-bets/",
+        "title": "A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signaling EU Approval for Musk\u2019s Self-Driving Tech. Here\u2019s What\u2019s Left of His $30,000 Gain",
+        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-tesla-shares-at-335-just-watched-it-fall-3-despite-germany-signaling-eu-approval-for-musks-self-driving-tech-heres-whats-left-of-his-30000-gain/",
         "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.780536413192749
+      },
+      {
+        "title": "Musk\u2019s Own SpaceX Lockup Ends \u201cIn June Next Year.\u201d Tesla\u2019s $2.9 Billion SpaceX Stake Gets Out First",
+        "url": "https://www.tikr.com/blog/musks-own-spacex-lockup-ends-in-june-next-year-teslas-2-9-billion-spacex-stake-gets-out-first?ref=yahoofinance&tlnk=yf-261209-42v24jmg",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.56300288438797
+        "sentimentScore": 0.9386814832687378
+      },
+      {
+        "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
+        "url": "https://www.fool.com/investing/2026/12/09/not-tesla-not-alphabet-this-is-the-robotaxi-stock-id-buy-for-2030/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9443392157554626
+      },
+      {
+        "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
+        "url": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5750809907913208
+      },
+      {
+        "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-183009316.html",
+        "publisher": "Benzinga",
+        "sentiment": "positive",
+        "sentimentScore": 0.8805471062660217
+      },
+      {
+        "title": "Tesla Stocks Fall 1.28% After SpaceX Merger Talks End and Share-Sale Limits Expire",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-1-28-181208745.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9693165421485901
+      },
+      {
+        "title": "Tesla looks to build AI lab inside Austin\u2019s historic Seaholm Power Plant",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-looks-build-ai-lab-175942643.html",
+        "publisher": "The Real Deal",
+        "sentiment": "positive",
+        "sentimentScore": 0.7787383794784546
+      },
+      {
+        "title": "Tesla Says Its Lithium Refinery Is Now Making \u201cBattery-Grade Lithium.\u201d That\u2019s a Problem for Albemarle",
+        "url": "https://www.tikr.com/blog/tesla-says-its-lithium-refinery-is-now-making-battery-grade-lithium-thats-a-problem-for-albemarle?ref=yahoofinance&tlnk=yf-261209-379prw8g",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.5484833121299744
+      },
+      {
+        "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
+        "url": "https://www.barrons.com/articles/spacex-stock-sell-42e08453?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.8315578103065491
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 4,
-        "negative": 2
+        "positive": 7,
+        "neutral": 3,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.4,
-        "negative": 0.2
+        "positive": 0.7,
+        "neutral": 0.3,
+        "negative": 0.0
       },
       "total": 10
     }

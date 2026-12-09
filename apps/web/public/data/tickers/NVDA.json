@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-08T17:46:29Z",
+  "asOf": "2026-12-09T20:04:49Z",
   "metrics": {
-    "cumulativeReturn": -0.2936130599771961,
+    "cumulativeReturn": -0.2901011153591503,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5319329897123534,
-    "downsideDeviation": 0.33531359201080785,
-    "betaVsBenchmark": 2.464,
-    "lastClose": 131.07009887695312
+    "annualizedVolatility": 0.5321041076443177,
+    "downsideDeviation": 0.3353881226805146,
+    "betaVsBenchmark": 2.456,
+    "lastClose": 131.30999755859375
   },
   "priceSeries": [
-    {
-      "date": "2025-12-08",
-      "close": 185.5500030517578
-    },
     {
       "date": "2025-12-09",
       "close": 184.97000122070312
@@ -1016,92 +1012,96 @@
     },
     {
       "date": "2026-12-08",
-      "close": 131.07009887695312
+      "close": 129.86000061035156
+    },
+    {
+      "date": "2026-12-09",
+      "close": 131.30999755859375
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-        "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7865500450134277
-      },
-      {
-        "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
-        "url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8220803141593933
-      },
-      {
-        "title": "US intelligence is investigating whether Megaspeed is a Chinese government front",
-        "url": "https://finance.yahoo.com/markets/stocks/article/us-intelligence-is-investigating-whether-megaspeed-is-a-chinese-government-front-162122237.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8397961854934692
-      },
-      {
-        "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9060766696929932
-      },
-      {
-        "title": "Vance: Jensen Huang \u2018was not under investigation\u2019",
-        "url": "https://finance.yahoo.com/video/vance-jensen-huang-was-not-under-investigation-154129077.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.7130080461502075
-      },
-      {
-        "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
-        "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8899688720703125
-      },
-      {
-        "title": "How Jensen Huang's testimony contradicted Nvidia's lawyer Tim Teter's",
-        "url": "https://finance.yahoo.com/video/how-jensen-huangs-testimony-contradicted-nvidias-lawyer-tim-teters-152537452.html",
+        "title": "Trump weighs in on interest rate decision, AI concerns piling up, Nvidia faces test with auditor",
+        "url": "https://finance.yahoo.com/video/trump-weighs-in-on-interest-rate-decision-ai-concerns-piling-up-nvidia-faces-test-with-auditor-184053741.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "neutral",
-        "sentimentScore": 0.7178038954734802
+        "sentimentScore": 0.8633930087089539
       },
       {
-        "title": "The Federal Reserve could be the stock market's next big problem",
-        "url": "https://finance.yahoo.com/markets/article/the-federal-reserve-could-be-the-stock-markets-next-big-problem-125642145.html",
+        "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
+        "url": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9406757950782776
+      },
+      {
+        "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
+        "url": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.7737374901771545
-      },
-      {
-        "title": "Update: US Equity Indexes March Higher as Fed Kicks Off Policy Meeting, Rumors Swirl Nvidia Could Delay Filing Second Time",
-        "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-march-higher-174345509.html",
-        "publisher": "MT Newswires",
         "sentiment": "neutral",
-        "sentimentScore": 0.5152824521064758
+        "sentimentScore": 0.9264411926269531
       },
       {
-        "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here\u2019s What Would Happen If It Misses the Deadline.",
-        "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/",
-        "publisher": "Motley Fool",
+        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.49895334243774414
+        "sentimentScore": 0.9234127998352051
+      },
+      {
+        "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
+        "url": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8649926781654358
+      },
+      {
+        "title": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
+        "url": "https://finance.yahoo.com/video/investors-brace-for-market-whipsaw-and-breaking-down-comparisons-of-nvidia-and-enron-150828100.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9172682762145996
+      },
+      {
+        "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8082389831542969
+      },
+      {
+        "title": "Fed decision nears, Nvidia delay keeps Wall Street waiting, Anthropic pauses encryption work",
+        "url": "https://finance.yahoo.com/video/fed-decision-nears-nvidia-delay-keeps-wall-street-waiting-anthropic-pauses-encryption-work-144637659.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7092804312705994
+      },
+      {
+        "title": "What happens if Nvidia misses its SEC filing deadline?",
+        "url": "https://finance.yahoo.com/video/what-happens-if-nvidia-misses-its-sec-filing-deadline-140940937.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.670074462890625
+      },
+      {
+        "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+        "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "negative",
+        "sentimentScore": 0.6557765603065491
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 4,
-        "negative": 0
+        "positive": 4,
+        "neutral": 5,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.4,
-        "negative": 0.0
+        "positive": 0.4,
+        "neutral": 0.5,
+        "negative": 0.1
       },
       "total": 10
     }

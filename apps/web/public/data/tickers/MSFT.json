@@ -1,23 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-09T20:04:49Z",
+  "asOf": "2026-12-10T22:02:27Z",
   "metrics": {
-    "cumulativeReturn": -0.07416344761681348,
-    "maxDrawdown": -0.2828950155468959,
-    "annualizedVolatility": 0.3479691274511444,
-    "downsideDeviation": 0.2267572022170457,
-    "betaVsBenchmark": 0.938,
-    "lastClose": 455.53009033203125
+    "cumulativeReturn": -0.08660308811605855,
+    "maxDrawdown": -0.277017346594012,
+    "annualizedVolatility": 0.3486537111318235,
+    "downsideDeviation": 0.22742903206445117,
+    "betaVsBenchmark": 0.948,
+    "lastClose": 441.6000061035156
   },
   "priceSeries": [
-    {
-      "date": "2025-12-09",
-      "close": 492.0199890136719
-    },
-    {
-      "date": "2025-12-10",
-      "close": 478.55999755859375
-    },
     {
       "date": "2025-12-11",
       "close": 483.4700012207031
@@ -1016,92 +1008,96 @@
     },
     {
       "date": "2026-12-09",
-      "close": 455.53009033203125
+      "close": 457.8900146484375
+    },
+    {
+      "date": "2026-12-10",
+      "close": 441.6000061035156
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-        "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html",
+        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9424668550491333
-      },
-      {
-        "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.6691372990608215
-      },
-      {
-        "title": "Why Is IBM Stock Going Up?",
-        "url": "https://www.trefis.com/stock/ibm/articles/632548/why-is-ibm-stock-going-up/2026-12-09",
-        "publisher": "Trefis",
         "sentiment": "neutral",
-        "sentimentScore": 0.49801012873649597
+        "sentimentScore": 0.905856192111969
       },
       {
-        "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I\u2019d Own Through 2027",
-        "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6",
-        "publisher": "TIKR",
+        "title": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
+        "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karps-latest-ai-offering-fuels-the-open-vs-closed-model-debate-213220474.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9434207677841187
+        "sentimentScore": 0.783930778503418
       },
       {
-        "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears",
-        "publisher": "TheStreet",
+        "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+        "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+        "publisher": "decrypt",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9624049067497253
+      },
+      {
+        "title": "A Look at Stock Concentration",
+        "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/a-look-at-stock-concentration-Wucj3Jk1Kr1kgDmk3RmU?siteid=yhoof2&yptr=yahoo",
+        "publisher": "The Wall Street Journal",
         "sentiment": "positive",
-        "sentimentScore": 0.8180326819419861
+        "sentimentScore": 0.9277653098106384
       },
       {
-        "title": "Musk Sees GPU Rents \u201cIncrease Significantly.\u201d IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
-        "url": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp",
-        "publisher": "TIKR",
+        "title": "The Walton Family\u2019s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+        "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.9360570311546326
+        "sentimentScore": 0.9523508548736572
       },
       {
-        "title": "Microsoft Stocks Fall 2.11% After President Asks Congress to Let Government Halt AI Releases",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9521517157554626
-      },
-      {
-        "title": "Oracle\u2019s $664 Billion Backlog Isn\u2019t IOUs\u2014$75 Billion Is Already Prepaid or Customer-Supplied",
-        "url": "https://247wallst.com/investing/2026/12/09/oracles-664-billion-backlog-isnt-ious-75-billion-is-already-prepaid-or-customer-supplied/",
+        "title": "I\u2019m 58, Took Microsoft\u2019s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
+        "url": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8088817000389099
+        "sentimentScore": 0.9120849967002869
       },
       {
-        "title": "Nebius Sinks 7% in a Week as Bloomberg Intelligence Warns \u201cNearly Every Enabling Condition Has Since Weakened.\u201d Time to Buy?",
-        "url": "https://www.tikr.com/blog/nebius-sinks-11-in-a-week-as-bloomberg-intelligence-warns-nearly-every-enabling-condition-has-since-weakened-time-to-buy?ref=yahoofinance&tlnk=yf-261209-59842hc3",
+        "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+        "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+        "publisher": "Fox Business",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8130308389663696
+      },
+      {
+        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+        "url": "https://www.investors.com/research/ibd-stock-analysis/aramark-armk-stock-joins-nvidia-amazon-fortune-aiq-75/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "positive",
+        "sentimentScore": 0.8385999798774719
+      },
+      {
+        "title": "Billionaire Cliff Asness\u2019 AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+        "url": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9481729865074158
+      },
+      {
+        "title": "Musk Says the Data Center Debt Crisis Is \u201cAlready Here.\u201d That\u2019s Bad News for CoreWeave and Nebius",
+        "url": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf",
         "publisher": "TIKR",
         "sentiment": "neutral",
-        "sentimentScore": 0.9154242277145386
-      },
-      {
-        "title": "The AI Boom Could Face a Fed Problem",
-        "url": "https://www.barrons.com/livecoverage/fed-december-meeting-rate-decision-today/card/the-ai-boom-could-face-a-fed-problem-q0uWgwutnnxLMeYf9hpb?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9213160872459412
+        "sentimentScore": 0.9532700777053833
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
+        "positive": 4,
         "neutral": 4,
-        "negative": 1
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.5,
+        "positive": 0.4,
         "neutral": 0.4,
-        "negative": 0.1
+        "negative": 0.2
       },
       "total": 10
     }

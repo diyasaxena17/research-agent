@@ -1,23 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-09T20:04:48Z",
+  "asOf": "2026-12-10T22:02:26Z",
   "metrics": {
-    "cumulativeReturn": 0.26246483123728215,
+    "cumulativeReturn": 0.22803292513342033,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.2501235978158478,
-    "downsideDeviation": 0.17071014551607133,
-    "betaVsBenchmark": 0.56,
-    "lastClose": 349.92999267578125
+    "annualizedVolatility": 0.25233517187797794,
+    "downsideDeviation": 0.17347820700534322,
+    "betaVsBenchmark": 0.577,
+    "lastClose": 341.42999267578125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-09",
-      "close": 277.17999267578125
-    },
-    {
-      "date": "2025-12-10",
-      "close": 278.7799987792969
-    },
     {
       "date": "2025-12-11",
       "close": 278.0299987792969
@@ -1016,92 +1008,96 @@
     },
     {
       "date": "2026-12-09",
-      "close": 349.92999267578125
+      "close": 352.2699890136719
+    },
+    {
+      "date": "2026-12-10",
+      "close": 341.42999267578125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
-        "url": "https://finance.yahoo.com/video/outage-reports-hit-cloudflare-bitcoin-193000315.html",
+        "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
+        "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html",
         "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9250047206878662
+      },
+      {
+        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9431368112564087
+        "sentimentScore": 0.905856192111969
       },
       {
-        "title": "Michael Platt\u2019s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here\u2019s Why Options Make That Number Misleading.",
-        "url": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8116745948791504
-      },
-      {
-        "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
-        "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.6831222176551819
-      },
-      {
-        "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
-        "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears",
-        "publisher": "TheStreet",
-        "sentiment": "positive",
-        "sentimentScore": 0.8180326819419861
-      },
-      {
-        "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.948561429977417
-      },
-      {
-        "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/09/corning-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9066048264503479
-      },
-      {
-        "title": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
-        "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?siteid=yhoof2&yptr=yahoo",
+        "title": "A Look at Stock Concentration",
+        "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/a-look-at-stock-concentration-Wucj3Jk1Kr1kgDmk3RmU?siteid=yhoof2&yptr=yahoo",
         "publisher": "The Wall Street Journal",
+        "sentiment": "positive",
+        "sentimentScore": 0.9277653098106384
+      },
+      {
+        "title": "The Walton Family\u2019s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+        "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9523508548736572
+      },
+      {
+        "title": "How the Fed just crushed the stock market",
+        "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.6094437837600708
+      },
+      {
+        "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.8958266973495483
+      },
+      {
+        "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+        "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+        "publisher": "Fox Business",
         "sentiment": "neutral",
-        "sentimentScore": 0.9093310236930847
+        "sentimentScore": 0.8130308389663696
       },
       {
-        "title": "Apple's iPhone $250M settlement claim deadline is coming up",
-        "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/",
-        "publisher": "USA TODAY",
-        "sentiment": "positive",
-        "sentimentScore": 0.4915364384651184
+        "title": "Billionaire Cliff Asness\u2019 AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+        "url": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9481729865074158
       },
       {
-        "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-fast-tracking-homeview-161032577.html",
-        "publisher": "Simply Wall St.",
+        "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html",
+        "publisher": "Benzinga",
         "sentiment": "positive",
-        "sentimentScore": 0.6985265612602234
+        "sentimentScore": 0.49362319707870483
       },
       {
-        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9234127998352051
+        "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
+        "url": "https://247wallst.com/investing/2026/12/10/prediction-qualcomm-could-become-an-ai-winner-without-winning-the-data-center/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.8570581078529358
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 3,
-        "negative": 0
+        "positive": 5,
+        "neutral": 2,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.3,
-        "negative": 0.0
+        "positive": 0.5,
+        "neutral": 0.2,
+        "negative": 0.3
       },
       "total": 10
     }

@@ -1,23 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-09T20:04:49Z",
+  "asOf": "2026-12-10T22:02:27Z",
   "metrics": {
-    "cumulativeReturn": -0.2901011153591503,
+    "cumulativeReturn": -0.305974659934684,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5321041076443177,
-    "downsideDeviation": 0.3353881226805146,
-    "betaVsBenchmark": 2.456,
-    "lastClose": 131.30999755859375
+    "annualizedVolatility": 0.5360630777339623,
+    "downsideDeviation": 0.3400799627715123,
+    "betaVsBenchmark": 2.445,
+    "lastClose": 125.56999969482422
   },
   "priceSeries": [
-    {
-      "date": "2025-12-09",
-      "close": 184.97000122070312
-    },
-    {
-      "date": "2025-12-10",
-      "close": 183.77999877929688
-    },
     {
       "date": "2025-12-11",
       "close": 180.92999267578125
@@ -1016,92 +1008,96 @@
     },
     {
       "date": "2026-12-09",
-      "close": 131.30999755859375
+      "close": 132.82000732421875
+    },
+    {
+      "date": "2026-12-10",
+      "close": 125.56999969482422
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Trump weighs in on interest rate decision, AI concerns piling up, Nvidia faces test with auditor",
-        "url": "https://finance.yahoo.com/video/trump-weighs-in-on-interest-rate-decision-ai-concerns-piling-up-nvidia-faces-test-with-auditor-184053741.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8633930087089539
-      },
-      {
-        "title": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
-        "url": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9406757950782776
-      },
-      {
-        "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
-        "url": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html",
+        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9264411926269531
+        "sentimentScore": 0.9058558940887451
       },
       {
-        "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-        "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9234127998352051
-      },
-      {
-        "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
-        "url": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8649926781654358
-      },
-      {
-        "title": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
-        "url": "https://finance.yahoo.com/video/investors-brace-for-market-whipsaw-and-breaking-down-comparisons-of-nvidia-and-enron-150828100.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9172682762145996
-      },
-      {
-        "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html",
+        "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8082389831542969
-      },
-      {
-        "title": "Fed decision nears, Nvidia delay keeps Wall Street waiting, Anthropic pauses encryption work",
-        "url": "https://finance.yahoo.com/video/fed-decision-nears-nvidia-delay-keeps-wall-street-waiting-anthropic-pauses-encryption-work-144637659.html",
-        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.7092804312705994
+        "sentimentScore": 0.8776096105575562
       },
       {
-        "title": "What happens if Nvidia misses its SEC filing deadline?",
-        "url": "https://finance.yahoo.com/video/what-happens-if-nvidia-misses-its-sec-filing-deadline-140940937.html",
+        "title": "Amodei named Time's Person of the Year & sorting out new economic data and rate hikes",
+        "url": "https://finance.yahoo.com/video/amodei-named-times-person-of-the-year--sorting-out-new-economic-data-and-rate-hikes-184418067.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.670074462890625
+        "sentiment": "negative",
+        "sentimentScore": 0.5715358853340149
       },
       {
-        "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
-        "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html",
+        "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+        "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
         "publisher": "Yahoo Finance",
         "sentiment": "negative",
-        "sentimentScore": 0.6557765603065491
+        "sentimentScore": 0.4706462025642395
+      },
+      {
+        "title": "Key takeaways from Nvidia's delayed 10-Q SEC filing",
+        "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidias-delayed-10-q-sec-filing-154641972.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7958471775054932
+      },
+      {
+        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
+        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9332746863365173
+      },
+      {
+        "title": "Ciena Corporation Q4 2026 Earnings Call Summary",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-ciena-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+        "publisher": "Moby",
+        "sentiment": "positive",
+        "sentimentScore": 0.8963789343833923
+      },
+      {
+        "title": "Duluth Holdings Inc. Q3 2026 Earnings Call Summary",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-duluth-holdings-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+        "publisher": "Moby",
+        "sentiment": "positive",
+        "sentimentScore": 0.8519921898841858
+      },
+      {
+        "title": "Lee Enterprises, Incorporated Q4 2026 Earnings Call Summary",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-lee-enterprises-incorporated-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+        "publisher": "Moby",
+        "sentiment": "positive",
+        "sentimentScore": 0.8951961994171143
+      },
+      {
+        "title": "Update: Nvidia Sell-Off Drag Dow in Worst Index Day Since Early November",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sell-off-drag-dow-214553048.html",
+        "publisher": "MT Newswires",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9655112624168396
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 5,
-        "negative": 1
+        "positive": 6,
+        "neutral": 2,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.5,
-        "negative": 0.1
+        "positive": 0.6,
+        "neutral": 0.2,
+        "negative": 0.2
       },
       "total": 10
     }

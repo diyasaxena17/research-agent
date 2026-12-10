@@ -1,23 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-09T20:04:50Z",
+  "asOf": "2026-12-10T22:02:28Z",
   "metrics": {
-    "cumulativeReturn": -0.20585397013339868,
+    "cumulativeReturn": -0.22157581571641904,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.484968782426524,
-    "downsideDeviation": 0.35409277787216814,
-    "betaVsBenchmark": 2.153,
-    "lastClose": 353.5299987792969
+    "annualizedVolatility": 0.4865668900579576,
+    "downsideDeviation": 0.35596214115107055,
+    "betaVsBenchmark": 2.073,
+    "lastClose": 347.8699951171875
   },
   "priceSeries": [
-    {
-      "date": "2025-12-09",
-      "close": 445.1700134277344
-    },
-    {
-      "date": "2025-12-10",
-      "close": 451.45001220703125
-    },
     {
       "date": "2025-12-11",
       "close": 446.8900146484375
@@ -1016,80 +1008,84 @@
     },
     {
       "date": "2026-12-09",
-      "close": 353.5299987792969
+      "close": 349.0199890136719
+    },
+    {
+      "date": "2026-12-10",
+      "close": 347.8699951171875
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving",
-        "url": "https://finance.yahoo.com/markets/stocks/article/rivian-takes-aim-at-tesla-fsd-with-new-point-to-point-self-driving-153919339.html",
+        "title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
+        "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9141241312026978
+      },
+      {
+        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
+        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9332746863365173
+      },
+      {
+        "title": "Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.",
+        "url": "https://finance.yahoo.com/economy/article/elon-musk-says-americas-debt-crisis-is-already-here-the-numbers-are-ugly-122539279.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8345802426338196
-      },
-      {
-        "title": "A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signaling EU Approval for Musk\u2019s Self-Driving Tech. Here\u2019s What\u2019s Left of His $30,000 Gain",
-        "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-tesla-shares-at-335-just-watched-it-fall-3-despite-germany-signaling-eu-approval-for-musks-self-driving-tech-heres-whats-left-of-his-30000-gain/",
-        "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.780536413192749
+        "sentimentScore": 0.9597196578979492
       },
       {
-        "title": "Musk\u2019s Own SpaceX Lockup Ends \u201cIn June Next Year.\u201d Tesla\u2019s $2.9 Billion SpaceX Stake Gets Out First",
-        "url": "https://www.tikr.com/blog/musks-own-spacex-lockup-ends-in-june-next-year-teslas-2-9-billion-spacex-stake-gets-out-first?ref=yahoofinance&tlnk=yf-261209-42v24jmg",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.9386814832687378
-      },
-      {
-        "title": "Not Tesla. Not Alphabet. This Is the Robotaxi Stock I'd Buy for 2030.",
-        "url": "https://www.fool.com/investing/2026/12/09/not-tesla-not-alphabet-this-is-the-robotaxi-stock-id-buy-for-2030/",
+        "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
+        "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9443392157554626
+        "sentimentScore": 0.8023548722267151
       },
       {
-        "title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?",
-        "url": "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/",
-        "publisher": "24/7 Wall St.",
+        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.5750809907913208
+        "sentimentScore": 0.9058558940887451
       },
       {
-        "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-183009316.html",
-        "publisher": "Benzinga",
+        "title": "A Look at Stock Concentration",
+        "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/a-look-at-stock-concentration-Wucj3Jk1Kr1kgDmk3RmU?siteid=yhoof2&yptr=yahoo",
+        "publisher": "The Wall Street Journal",
         "sentiment": "positive",
-        "sentimentScore": 0.8805471062660217
+        "sentimentScore": 0.9277653098106384
       },
       {
-        "title": "Tesla Stocks Fall 1.28% After SpaceX Merger Talks End and Share-Sale Limits Expire",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-fall-1-28-181208745.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9693165421485901
-      },
-      {
-        "title": "Tesla looks to build AI lab inside Austin\u2019s historic Seaholm Power Plant",
-        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-looks-build-ai-lab-175942643.html",
-        "publisher": "The Real Deal",
+        "title": "How the Fed just crushed the stock market",
+        "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.7787383794784546
+        "sentimentScore": 0.6094437837600708
       },
       {
-        "title": "Tesla Says Its Lithium Refinery Is Now Making \u201cBattery-Grade Lithium.\u201d That\u2019s a Problem for Albemarle",
-        "url": "https://www.tikr.com/blog/tesla-says-its-lithium-refinery-is-now-making-battery-grade-lithium-thats-a-problem-for-albemarle?ref=yahoofinance&tlnk=yf-261209-379prw8g",
+        "title": "Musk Says Tesla Is Building Optimus \u201cin Our Image.\u201d To the Robots, \u201cWe Are the Gods\u201d",
+        "url": "https://www.tikr.com/blog/musk-says-tesla-is-building-optimus-in-our-image-to-the-robots-we-are-the-gods?ref=yahoofinance&tlnk=yf-261210-54v3m82g",
         "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.5484833121299744
+        "sentimentScore": 0.9274625182151794
       },
       {
-        "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
-        "url": "https://www.barrons.com/articles/spacex-stock-sell-42e08453?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
+        "title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.4323471486568451
+      },
+      {
+        "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html",
+        "publisher": "Benzinga",
         "sentiment": "positive",
-        "sentimentScore": 0.8315578103065491
+        "sentimentScore": 0.4936230182647705
       }
     ],
     "sentimentSummary": {

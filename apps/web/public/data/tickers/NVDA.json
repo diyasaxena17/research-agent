@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-10T22:02:27Z",
+  "asOf": "2026-12-11T22:57:50Z",
   "metrics": {
-    "cumulativeReturn": -0.305974659934684,
+    "cumulativeReturn": -0.2713404430000721,
     "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5360630777339623,
-    "downsideDeviation": 0.3400799627715123,
-    "betaVsBenchmark": 2.445,
-    "lastClose": 125.56999969482422
+    "annualizedVolatility": 0.5353604700825219,
+    "downsideDeviation": 0.33849501550630484,
+    "betaVsBenchmark": 2.444,
+    "lastClose": 127.52999877929688
   },
   "priceSeries": [
-    {
-      "date": "2025-12-11",
-      "close": 180.92999267578125
-    },
     {
       "date": "2025-12-12",
       "close": 175.02000427246094
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-10",
       "close": 125.56999969482422
+    },
+    {
+      "date": "2026-12-11",
+      "close": 127.52999877929688
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+        "title": "Anthropic is winning as cracks emerge in the AI boom",
+        "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5674647092819214
+      },
+      {
+        "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
+        "url": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8655334115028381
+      },
+      {
+        "title": "AI leaders are running the 'worst PR campaign I have ever seen,' analyst says",
+        "url": "https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9574995040893555
+      },
+      {
+        "title": "Nvidia stock pops as chip sector attempts to rebound",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9058558940887451
+        "sentimentScore": 0.8313517570495605
       },
       {
-        "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
+        "title": "Who has more influence: The 'Bank of Nvidia' or the Fed?",
+        "url": "https://finance.yahoo.com/video/who-has-more-influence-the-bank-of-nvidia-or-the-fed-181827150.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9249408841133118
+      },
+      {
+        "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
+        "url": "https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8776096105575562
-      },
-      {
-        "title": "Amodei named Time's Person of the Year & sorting out new economic data and rate hikes",
-        "url": "https://finance.yahoo.com/video/amodei-named-times-person-of-the-year--sorting-out-new-economic-data-and-rate-hikes-184418067.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "negative",
-        "sentimentScore": 0.5715358853340149
-      },
-      {
-        "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
-        "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "negative",
-        "sentimentScore": 0.4706462025642395
-      },
-      {
-        "title": "Key takeaways from Nvidia's delayed 10-Q SEC filing",
-        "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidias-delayed-10-q-sec-filing-154641972.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.7958471775054932
-      },
-      {
-        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9332746863365173
-      },
-      {
-        "title": "Ciena Corporation Q4 2026 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-ciena-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-        "publisher": "Moby",
-        "sentiment": "positive",
-        "sentimentScore": 0.8963789343833923
-      },
-      {
-        "title": "Duluth Holdings Inc. Q3 2026 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-duluth-holdings-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-        "publisher": "Moby",
-        "sentiment": "positive",
-        "sentimentScore": 0.8519921898841858
-      },
-      {
-        "title": "Lee Enterprises, Incorporated Q4 2026 Earnings Call Summary",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-lee-enterprises-incorporated-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-        "publisher": "Moby",
-        "sentiment": "positive",
-        "sentimentScore": 0.8951961994171143
-      },
-      {
-        "title": "Update: Nvidia Sell-Off Drag Dow in Worst Index Day Since Early November",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sell-off-drag-dow-214553048.html",
-        "publisher": "MT Newswires",
         "sentiment": "neutral",
-        "sentimentScore": 0.9655112624168396
+        "sentimentScore": 0.7288967370986938
+      },
+      {
+        "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "negative",
+        "sentimentScore": 0.9152281880378723
+      },
+      {
+        "title": "Confidence is still key in an uncertain market: Investing 101",
+        "url": "https://finance.yahoo.com/video/confidence-still-key-uncertain-market-160000161.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7622871398925781
+      },
+      {
+        "title": "2 key reasons AI stocks are getting hammered",
+        "url": "https://finance.yahoo.com/video/2-key-reasons-ai-stocks-are-getting-hammered-152434092.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8447510600090027
+      },
+      {
+        "title": "One Nvidia chart that should terrify investors",
+        "url": "https://finance.yahoo.com/video/one-nvidia-chart-that-should-terrify-investors-152412312.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7808927297592163
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 2,
-        "negative": 2
+        "positive": 4,
+        "neutral": 5,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.2,
-        "negative": 0.2
+        "positive": 0.4,
+        "neutral": 0.5,
+        "negative": 0.1
       },
       "total": 10
     }

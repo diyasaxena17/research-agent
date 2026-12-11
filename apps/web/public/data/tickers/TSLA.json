@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-10T22:02:28Z",
+  "asOf": "2026-12-11T22:57:51Z",
   "metrics": {
-    "cumulativeReturn": -0.22157581571641904,
+    "cumulativeReturn": -0.2392147029619459,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4865668900579576,
+    "annualizedVolatility": 0.48579432111956555,
     "downsideDeviation": 0.35596214115107055,
-    "betaVsBenchmark": 2.073,
-    "lastClose": 347.8699951171875
+    "betaVsBenchmark": 2.097,
+    "lastClose": 349.1700134277344
   },
   "priceSeries": [
-    {
-      "date": "2025-12-11",
-      "close": 446.8900146484375
-    },
     {
       "date": "2025-12-12",
       "close": 458.9599914550781
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-10",
       "close": 347.8699951171875
+    },
+    {
+      "date": "2026-12-11",
+      "close": 349.1700134277344
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
-        "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Why Tesla Bears Were Right Before The Drop",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-bears-were-drop-221044166.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9141241312026978
+        "sentimentScore": 0.8662880063056946
       },
       {
-        "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
-        "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9332746863365173
+        "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/",
+        "publisher": "Motley Fool",
+        "sentiment": "negative",
+        "sentimentScore": 0.9248896837234497
       },
       {
-        "title": "Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.",
-        "url": "https://finance.yahoo.com/economy/article/elon-musk-says-americas-debt-crisis-is-already-here-the-numbers-are-ugly-122539279.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9597196578979492
-      },
-      {
-        "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
-        "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/",
+        "title": "Tesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?",
+        "url": "https://www.fool.com/investing/2026/12/11/tesla-stock-just-lost-its-upside-can-robotaxis-fill-the-gap/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8023548722267151
+        "sentimentScore": 0.5637176036834717
       },
       {
-        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-        "publisher": "Yahoo Finance",
+        "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+        "url": "https://finance.yahoo.com/video/tesla-merger-deal-made-no-211038342.html",
+        "publisher": "Bloomberg",
+        "sentiment": "positive",
+        "sentimentScore": 0.9347726702690125
+      },
+      {
+        "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-faces-robotaxi-squeeze-200241634.html",
+        "publisher": "TipRanks",
         "sentiment": "neutral",
-        "sentimentScore": 0.9058558940887451
+        "sentimentScore": 0.9622504711151123
       },
       {
-        "title": "A Look at Stock Concentration",
-        "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/a-look-at-stock-concentration-Wucj3Jk1Kr1kgDmk3RmU?siteid=yhoof2&yptr=yahoo",
-        "publisher": "The Wall Street Journal",
-        "sentiment": "positive",
-        "sentimentScore": 0.9277653098106384
+        "title": "Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
+        "url": "https://www.fool.com/investing/2026/12/11/tesla-just-gave-back-its-entire-merger-run-up-but-70-to-85-of-its-valuation-is-still-at-risk/",
+        "publisher": "Motley Fool",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5607376098632812
       },
       {
-        "title": "How the Fed just crushed the stock market",
-        "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
+        "title": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
+        "url": "https://finance.yahoo.com/markets/stocks/article/move-over-humans-waymo-robotaxis-have-95-fewer-injury-claims-than-human-drivers-swiss-re-finds-185955505.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.6094437837600708
+        "sentimentScore": 0.6627435684204102
       },
       {
-        "title": "Musk Says Tesla Is Building Optimus \u201cin Our Image.\u201d To the Robots, \u201cWe Are the Gods\u201d",
-        "url": "https://www.tikr.com/blog/musk-says-tesla-is-building-optimus-in-our-image-to-the-robots-we-are-the-gods?ref=yahoofinance&tlnk=yf-261210-54v3m82g",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.9274625182151794
-      },
-      {
-        "title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html",
-        "publisher": "GuruFocus.com",
+        "title": "Tesla Stock Is Having a Terrible Week but Worth Buying at This Level",
+        "url": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.4323471486568451
+        "sentimentScore": 0.6119170188903809
       },
       {
-        "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html",
-        "publisher": "Benzinga",
+        "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
+        "url": "https://www.fool.com/investing/2026/12/11/spacex-vs-tesla-if-i-could-only-buy-1-elon-musk-artificial-intelligence-ai-stock-in-2027-it-would-be-this-one/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.4936230182647705
+        "sentimentScore": 0.9396685361862183
+      },
+      {
+        "title": "Rivian Rises 6% as Stifel Stands by Its $22 Target, Days After the Stock Fell on Its Robotaxi Reveal With Uber",
+        "url": "https://247wallst.com/investing/2026/12/11/rivian-rises-6-as-stifel-stands-by-its-22-target-days-after-the-stock-fell-on-its-robotaxi-reveal-with-uber/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6373564600944519
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 3,
-        "negative": 0
+        "positive": 5,
+        "neutral": 4,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.3,
-        "negative": 0.0
+        "positive": 0.5,
+        "neutral": 0.4,
+        "negative": 0.1
       },
       "total": 10
     }

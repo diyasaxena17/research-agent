@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-10T22:02:27Z",
+  "asOf": "2026-12-11T22:57:50Z",
   "metrics": {
-    "cumulativeReturn": -0.08660308811605855,
+    "cumulativeReturn": -0.0807054839105279,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.3486537111318235,
-    "downsideDeviation": 0.22742903206445117,
+    "annualizedVolatility": 0.3485255090540158,
+    "downsideDeviation": 0.22723003527427868,
     "betaVsBenchmark": 0.948,
-    "lastClose": 441.6000061035156
+    "lastClose": 439.9100036621094
   },
   "priceSeries": [
-    {
-      "date": "2025-12-11",
-      "close": 483.4700012207031
-    },
     {
       "date": "2025-12-12",
       "close": 478.5299987792969
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-10",
       "close": 441.6000061035156
+    },
+    {
+      "date": "2026-12-11",
+      "close": 439.9100036621094
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+        "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+        "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.905856192111969
-      },
-      {
-        "title": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
-        "url": "https://finance.yahoo.com/video/palantir-ceo-alex-karps-latest-ai-offering-fuels-the-open-vs-closed-model-debate-213220474.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.783930778503418
-      },
-      {
-        "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-        "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
-        "publisher": "decrypt",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9624049067497253
-      },
-      {
-        "title": "A Look at Stock Concentration",
-        "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/a-look-at-stock-concentration-Wucj3Jk1Kr1kgDmk3RmU?siteid=yhoof2&yptr=yahoo",
-        "publisher": "The Wall Street Journal",
-        "sentiment": "positive",
-        "sentimentScore": 0.9277653098106384
-      },
-      {
-        "title": "The Walton Family\u2019s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
-        "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/",
-        "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.9523508548736572
+        "sentimentScore": 0.5878417491912842
       },
       {
-        "title": "I\u2019m 58, Took Microsoft\u2019s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
-        "url": "https://247wallst.com/investing/2026/12/10/im-58-took-microsofts-buyout-and-retire-dec-31-with-400000-of-company-stock-in-my-401k-should-i-roll-it-into-an-ira/",
-        "publisher": "24/7 Wall St.",
+        "title": "Bill Gates Just Said AI Broke Bitcoin\u2019s Algorithm. Here\u2019s Why That\u2019s Wrong",
+        "url": "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong",
+        "publisher": "Coinage Coop",
         "sentiment": "positive",
-        "sentimentScore": 0.9120849967002869
+        "sentimentScore": 0.9225509166717529
       },
       {
-        "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-        "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
-        "publisher": "Fox Business",
+        "title": "Arista Networks Offers Growth at a Reasonable Price",
+        "url": "https://www.fool.com/investing/2026/12/11/arista-networks-offers-growth-at-a-reasonable-price/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.6637141108512878
+      },
+      {
+        "title": "Why Est\u00e9e Lauder is building a unified data hub",
+        "url": "https://www.ciodive.com/news/estee-lauder-builds-unified-data-hub/877145/",
+        "publisher": "CIO Dive",
+        "sentiment": "positive",
+        "sentimentScore": 0.890000581741333
+      },
+      {
+        "title": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8746665716171265
+      },
+      {
+        "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It\u2019s a Buying Opportunity",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-pulled-back-high-201730425.html",
+        "publisher": "TipRanks",
         "sentiment": "neutral",
-        "sentimentScore": 0.8130308389663696
+        "sentimentScore": 0.8355820775032043
       },
       {
-        "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
-        "url": "https://www.investors.com/research/ibd-stock-analysis/aramark-armk-stock-joins-nvidia-amazon-fortune-aiq-75/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "positive",
-        "sentimentScore": 0.8385999798774719
-      },
-      {
-        "title": "Billionaire Cliff Asness\u2019 AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
-        "url": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/",
-        "publisher": "24/7 Wall St.",
+        "title": "Cloudflare\u2019s Upgrade Signals More Room to Run for Cybersecurity Stocks",
+        "url": "https://www.barrons.com/articles/cloudflare-stock-upgrade-cybersecurity-ai-cf917c37?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
         "sentiment": "negative",
-        "sentimentScore": 0.9481729865074158
+        "sentimentScore": 0.8785978555679321
       },
       {
-        "title": "Musk Says the Data Center Debt Crisis Is \u201cAlready Here.\u201d That\u2019s Bad News for CoreWeave and Nebius",
-        "url": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf",
-        "publisher": "TIKR",
+        "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+        "url": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9167167544364929
+      },
+      {
+        "title": "Bill Gates warns Bitcoin's security is at risk",
+        "url": "https://www.thestreet.com/crypto/markets/bill-gates-warns-bitcoins-security-is-at-risk",
+        "publisher": "TheStreet",
         "sentiment": "neutral",
-        "sentimentScore": 0.9532700777053833
+        "sentimentScore": 0.9097409844398499
+      },
+      {
+        "title": "Is Oracle Stock Poised for a Rebound as Q2 Earnings Approach?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-poised-rebound-q2-192300442.html",
+        "publisher": "Zacks",
+        "sentiment": "negative",
+        "sentimentScore": 0.6467034816741943
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 4,
-        "negative": 2
+        "positive": 5,
+        "neutral": 2,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.4,
-        "negative": 0.2
+        "positive": 0.5,
+        "neutral": 0.2,
+        "negative": 0.3
       },
       "total": 10
     }

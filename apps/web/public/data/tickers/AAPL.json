@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-10T22:02:26Z",
+  "asOf": "2026-12-11T22:57:50Z",
   "metrics": {
-    "cumulativeReturn": 0.22803292513342033,
+    "cumulativeReturn": 0.2169397562958406,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.25233517187797794,
-    "downsideDeviation": 0.17347820700534322,
-    "betaVsBenchmark": 0.577,
-    "lastClose": 341.42999267578125
+    "annualizedVolatility": 0.25250017397925767,
+    "downsideDeviation": 0.17367070694342218,
+    "betaVsBenchmark": 0.579,
+    "lastClose": 338.6499938964844
   },
   "priceSeries": [
-    {
-      "date": "2025-12-11",
-      "close": 278.0299987792969
-    },
     {
       "date": "2025-12-12",
       "close": 278.2799987792969
@@ -1013,90 +1009,94 @@
     {
       "date": "2026-12-10",
       "close": 341.42999267578125
+    },
+    {
+      "date": "2026-12-11",
+      "close": 338.6499938964844
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "How Arc'teryx gets people to buy $1K jackets in this economy: CEO",
-        "url": "https://finance.yahoo.com/video/arcteryx-gets-people-buy-1k-110000431.html",
+        "title": "Weekly Wrap: Bitcoin\u2019s Struggles Continue As Stock Market Sinks",
+        "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359",
+        "publisher": "CryptoProwl",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9610380530357361
+      },
+      {
+        "title": "Anthropic is winning as cracks emerge in the AI boom",
+        "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9250047206878662
-      },
-      {
-        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.905856192111969
+        "sentimentScore": 0.5674647092819214
       },
       {
-        "title": "A Look at Stock Concentration",
-        "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/a-look-at-stock-concentration-Wucj3Jk1Kr1kgDmk3RmU?siteid=yhoof2&yptr=yahoo",
-        "publisher": "The Wall Street Journal",
-        "sentiment": "positive",
-        "sentimentScore": 0.9277653098106384
-      },
-      {
-        "title": "The Walton Family\u2019s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
-        "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/",
-        "publisher": "24/7 Wall St.",
+        "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+        "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html",
+        "publisher": "TipRanks",
         "sentiment": "negative",
-        "sentimentScore": 0.9523508548736572
+        "sentimentScore": 0.8015853762626648
       },
       {
-        "title": "How the Fed just crushed the stock market",
-        "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html",
+        "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+        "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.6094437837600708
+        "sentiment": "negative",
+        "sentimentScore": 0.5878430008888245
       },
       {
-        "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html",
-        "publisher": "GuruFocus.com",
+        "title": "Amazon makes bold move that could change how you use Alexa",
+        "url": "https://www.thestreet.com/investing/amazon-makes-bold-move-that-could-change-how-you-use-alexa",
+        "publisher": "TheStreet",
         "sentiment": "positive",
-        "sentimentScore": 0.8958266973495483
+        "sentimentScore": 0.8780490159988403
       },
       {
-        "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-        "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
-        "publisher": "Fox Business",
+        "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+        "url": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9167168140411377
+      },
+      {
+        "title": "Apple\u2019s Siri settlement isn\u2019t the only payout closing soon\u2014here are 6 more big ones you might qualify for",
+        "url": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html",
+        "publisher": "Fortune",
+        "sentiment": "positive",
+        "sentimentScore": 0.928142249584198
+      },
+      {
+        "title": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d",
+        "url": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.8130308389663696
+        "sentimentScore": 0.8004375696182251
       },
       {
-        "title": "Billionaire Cliff Asness\u2019 AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
-        "url": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/",
+        "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+        "url": "https://247wallst.com/investing/2026/12/11/apple-market-cap-hits-5-trillion-could-hold-top-spot-for-years/",
         "publisher": "24/7 Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.9481729865074158
+        "sentimentScore": 0.5273676514625549
       },
       {
-        "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html",
-        "publisher": "Benzinga",
-        "sentiment": "positive",
-        "sentimentScore": 0.49362319707870483
-      },
-      {
-        "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
-        "url": "https://247wallst.com/investing/2026/12/10/prediction-qualcomm-could-become-an-ai-winner-without-winning-the-data-center/",
+        "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+        "url": "https://247wallst.com/investing/2026/12/11/tim-cook-and-seven-insiders-sold-167-5-million-in-apple-stock-amid-growing-industry-fears-cupertino-finally-lost-its-mojo-in-the-ai-race/",
         "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.8570581078529358
+        "sentiment": "neutral",
+        "sentimentScore": 0.9196184873580933
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 2,
+        "positive": 3,
+        "neutral": 4,
         "negative": 3
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.2,
+        "positive": 0.3,
+        "neutral": 0.4,
         "negative": 0.3
       },
       "total": 10

@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-11T22:57:51Z",
+  "asOf": "2026-12-15T00:46:53Z",
   "metrics": {
-    "cumulativeReturn": -0.2392147029619459,
+    "cumulativeReturn": -0.23719254973271842,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.48579432111956555,
+    "annualizedVolatility": 0.4860099880610948,
     "downsideDeviation": 0.35596214115107055,
-    "betaVsBenchmark": 2.097,
-    "lastClose": 349.1700134277344
+    "betaVsBenchmark": 2.069,
+    "lastClose": 362.57000732421875
   },
   "priceSeries": [
-    {
-      "date": "2025-12-12",
-      "close": 458.9599914550781
-    },
     {
       "date": "2025-12-15",
       "close": 475.30999755859375
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-11",
       "close": 349.1700134277344
+    },
+    {
+      "date": "2026-12-14",
+      "close": 362.57000732421875
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Why Tesla Bears Were Right Before The Drop",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-bears-were-drop-221044166.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8662880063056946
-      },
-      {
-        "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/",
-        "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.9248896837234497
-      },
-      {
-        "title": "Tesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?",
-        "url": "https://www.fool.com/investing/2026/12/11/tesla-stock-just-lost-its-upside-can-robotaxis-fill-the-gap/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.5637176036834717
-      },
-      {
-        "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
-        "url": "https://finance.yahoo.com/video/tesla-merger-deal-made-no-211038342.html",
-        "publisher": "Bloomberg",
-        "sentiment": "positive",
-        "sentimentScore": 0.9347726702690125
-      },
-      {
-        "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-faces-robotaxi-squeeze-200241634.html",
-        "publisher": "TipRanks",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9622504711151123
-      },
-      {
-        "title": "Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
-        "url": "https://www.fool.com/investing/2026/12/11/tesla-just-gave-back-its-entire-merger-run-up-but-70-to-85-of-its-valuation-is-still-at-risk/",
-        "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5607376098632812
-      },
-      {
-        "title": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
-        "url": "https://finance.yahoo.com/markets/stocks/article/move-over-humans-waymo-robotaxis-have-95-fewer-injury-claims-than-human-drivers-swiss-re-finds-185955505.html",
+        "title": "Tesla's merger premium is gone. SpaceX has nearly erased its losses.",
+        "url": "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.6627435684204102
+        "sentimentScore": 0.5053057670593262
       },
       {
-        "title": "Tesla Stock Is Having a Terrible Week but Worth Buying at This Level",
-        "url": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6119170188903809
-      },
-      {
-        "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
-        "url": "https://www.fool.com/investing/2026/12/11/spacex-vs-tesla-if-i-could-only-buy-1-elon-musk-artificial-intelligence-ai-stock-in-2027-it-would-be-this-one/",
-        "publisher": "Motley Fool",
+        "title": "Jimmie Johnson has a NASCAR team and investors are lining up",
+        "url": "https://finance.yahoo.com/video/jimmie-johnson-nascar-team-investors-120000738.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9396685361862183
+        "sentimentScore": 0.7720514535903931
       },
       {
-        "title": "Rivian Rises 6% as Stifel Stands by Its $22 Target, Days After the Stock Fell on Its Robotaxi Reveal With Uber",
-        "url": "https://247wallst.com/investing/2026/12/11/rivian-rises-6-as-stifel-stands-by-its-22-target-days-after-the-stock-fell-on-its-robotaxi-reveal-with-uber/",
-        "publisher": "24/7 Wall St.",
+        "title": "Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson",
+        "url": "https://finance.yahoo.com/video/why-nascars-tv-deal-worth-110000400.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9058404564857483
+      },
+      {
+        "title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8112913370132446
+      },
+      {
+        "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "negative",
+        "sentimentScore": 0.8780856132507324
+      },
+      {
+        "title": "Michael Burry Says US Firms \u2018Very Much In Bed\u2019 With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966",
+        "publisher": "Stocktwits",
+        "sentiment": "positive",
+        "sentimentScore": 0.8102902173995972
+      },
+      {
+        "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
+        "publisher": "Motley Fool",
+        "sentiment": "negative",
+        "sentimentScore": 0.8442020416259766
+      },
+      {
+        "title": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
+        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-frames-robotaxi-use-as-cheaper-alternative-to-vehicle-ownership-even-as-tesla-eyes-selling-its-cybercabs/cN5wIM1R96x",
+        "publisher": "Stocktwits",
+        "sentiment": "negative",
+        "sentimentScore": 0.6450642943382263
+      },
+      {
+        "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
+        "url": "https://www.investors.com/news/tesla-model-y-price-rivian-honda-hyundai-elon-musk-electric-vehicle/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
         "sentiment": "neutral",
-        "sentimentScore": 0.6373564600944519
+        "sentimentScore": 0.8900800347328186
+      },
+      {
+        "title": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump",
+        "url": "https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "positive",
+        "sentimentScore": 0.7261881828308105
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 4,
-        "negative": 1
+        "positive": 6,
+        "neutral": 1,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.4,
-        "negative": 0.1
+        "positive": 0.6,
+        "neutral": 0.1,
+        "negative": 0.3
       },
       "total": 10
     }

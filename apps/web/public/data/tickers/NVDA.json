@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-11T22:57:50Z",
+  "asOf": "2026-12-15T00:46:52Z",
   "metrics": {
-    "cumulativeReturn": -0.2713404430000721,
-    "maxDrawdown": -0.47529679026493876,
-    "annualizedVolatility": 0.5353604700825219,
-    "downsideDeviation": 0.33849501550630484,
-    "betaVsBenchmark": 2.444,
-    "lastClose": 127.52999877929688
+    "cumulativeReturn": -0.2987690313996618,
+    "maxDrawdown": -0.4832803882788981,
+    "annualizedVolatility": 0.5361410833184604,
+    "downsideDeviation": 0.3398917411070115,
+    "betaVsBenchmark": 2.446,
+    "lastClose": 123.62000274658203
   },
   "priceSeries": [
-    {
-      "date": "2025-12-12",
-      "close": 175.02000427246094
-    },
     {
       "date": "2025-12-15",
       "close": 176.2899932861328
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-11",
       "close": 127.52999877929688
+    },
+    {
+      "date": "2026-12-14",
+      "close": 123.62000274658203
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Anthropic is winning as cracks emerge in the AI boom",
-        "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
+        "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
+        "url": "https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5674647092819214
-      },
-      {
-        "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
-        "url": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8655334115028381
-      },
-      {
-        "title": "AI leaders are running the 'worst PR campaign I have ever seen,' analyst says",
-        "url": "https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9574995040893555
-      },
-      {
-        "title": "Nvidia stock pops as chip sector attempts to rebound",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8313517570495605
-      },
-      {
-        "title": "Who has more influence: The 'Bank of Nvidia' or the Fed?",
-        "url": "https://finance.yahoo.com/video/who-has-more-influence-the-bank-of-nvidia-or-the-fed-181827150.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9249408841133118
-      },
-      {
-        "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
-        "url": "https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7288967370986938
-      },
-      {
-        "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html",
-        "publisher": "Yahoo Finance",
         "sentiment": "negative",
-        "sentimentScore": 0.9152281880378723
+        "sentimentScore": 0.5375557541847229
       },
       {
-        "title": "Confidence is still key in an uncertain market: Investing 101",
-        "url": "https://finance.yahoo.com/video/confidence-still-key-uncertain-market-160000161.html",
+        "title": "How China's DeepSeek is moving the AI goalposts",
+        "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.7622871398925781
+        "sentimentScore": 0.8905576467514038
       },
       {
-        "title": "2 key reasons AI stocks are getting hammered",
-        "url": "https://finance.yahoo.com/video/2-key-reasons-ai-stocks-are-getting-hammered-152434092.html",
+        "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+        "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8447510600090027
+        "sentiment": "neutral",
+        "sentimentScore": 0.8094802498817444
       },
       {
-        "title": "One Nvidia chart that should terrify investors",
-        "url": "https://finance.yahoo.com/video/one-nvidia-chart-that-should-terrify-investors-152412312.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
+        "url": "https://www.fool.com/investing/2026/12/14/nvidia-trades-at-just-12-times-its-run-rate-earnings-here-s-what-the-market-is-afraid-of/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7808927297592163
+        "sentimentScore": 0.8373612761497498
+      },
+      {
+        "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+        "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8974797129631042
+      },
+      {
+        "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
+        "url": "https://www.fool.com/investing/2026/12/14/got-usd1-000-3-magnificent-artificial-intelligence-ai-stocks-to-buy-and-hold-through-2030/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9161866903305054
+      },
+      {
+        "title": "Where Will XRP Be in 5 Years?",
+        "url": "https://www.fool.com/investing/2026/12/14/where-will-xrp-be-in-5-years/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9411389827728271
+      },
+      {
+        "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+        "url": "https://www.fool.com/investing/2026/12/14/prediction-nxp-semiconductors-will-be-one-of-the-s-and-p-500-s-best-stocks-of-2027-here-s-why-it-s-a-buy-before-the-end-of-the-year/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8608309030532837
+      },
+      {
+        "title": "Tapper questions CEO on his company\u2019s pending sale to Nvidia",
+        "url": "https://www.cnn.com/2026/12/14/business/video/tapper-presses-ceo-on-his-companys-pending-sale-to-nvidia-the-lead-jake-tapper?cid=external-feeds_iluminar_yahoo",
+        "publisher": "CNN Business",
+        "sentiment": "positive",
+        "sentimentScore": 0.9177876710891724
+      },
+      {
+        "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "negative",
+        "sentimentScore": 0.8780856132507324
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 5,
-        "negative": 1
+        "positive": 6,
+        "neutral": 2,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.5,
-        "negative": 0.1
+        "positive": 0.6,
+        "neutral": 0.2,
+        "negative": 0.2
       },
       "total": 10
     }

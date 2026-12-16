@@ -1,13 +1,13 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-16T01:59:06Z",
+  "asOf": "2026-12-16T16:46:57Z",
   "metrics": {
-    "cumulativeReturn": -0.10117762909577677,
+    "cumulativeReturn": -0.10938519756253995,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.3501461504026068,
-    "downsideDeviation": 0.22912520333439057,
-    "betaVsBenchmark": 0.955,
-    "lastClose": 428.19000244140625
+    "annualizedVolatility": 0.3490450557919741,
+    "downsideDeviation": 0.228629192017793,
+    "betaVsBenchmark": 0.956,
+    "lastClose": 424.2799987792969
   },
   "priceSeries": [
     {
@@ -1009,90 +1009,98 @@
     {
       "date": "2026-12-14",
       "close": 428.19000244140625
+    },
+    {
+      "date": "2026-12-15",
+      "close": 422.2799987792969
+    },
+    {
+      "date": "2026-12-16",
+      "close": 424.2799987792969
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-        "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html",
-        "publisher": "Yahoo Finance",
+        "title": "Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html",
+        "publisher": "MT Newswires",
         "sentiment": "neutral",
-        "sentimentScore": 0.9350132346153259
+        "sentimentScore": 0.7615062594413757
       },
       {
-        "title": "Anthony Pompliano Says Government\u2019s Free Money Is Making College, Food, Housing Expensive",
-        "url": "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html",
-        "publisher": "Benzinga",
+        "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
+        "url": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16",
+        "publisher": "Trefis",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9722856283187866
+      },
+      {
+        "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
+        "url": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415",
+        "publisher": "CryptoProwl",
         "sentiment": "positive",
-        "sentimentScore": 0.9143852591514587
+        "sentimentScore": 0.892808198928833
       },
       {
-        "title": "3 AI Stocks With Revenue Growth Up To 35%",
-        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.8667228817939758
-      },
-      {
-        "title": "AI\u2019s Productivity Gain Is \u201cBasically None\u201d After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-        "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23",
+        "title": "Oracle Resold Microsoft\u2019s Returned GPUs at a \u201c12% Premium.\u201d Oracle\u2019s OpenAI Risk Just Got Smaller",
+        "url": "https://www.tikr.com/blog/oracle-resold-microsofts-returned-gpus-at-a-12-premium-oracles-openai-risk-just-got-smaller?ref=yahoofinance&tlnk=yf-261216-vwf9r3cq",
         "publisher": "TIKR",
         "sentiment": "negative",
-        "sentimentScore": 0.5306190252304077
+        "sentimentScore": 0.8407120704650879
       },
       {
-        "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-        "url": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication",
-        "publisher": "BeInCrypto",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9099903106689453
-      },
-      {
-        "title": "This startup's AI agent prompts the user instead of waiting",
-        "url": "https://finance.yahoo.com/video/this-startups-ai-agent-prompts-the-user-instead-of-waiting-221932134.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8835225105285645
-      },
-      {
-        "title": "Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-jumps-on-strong-fiscal-q2-results-and-raised-guidance/",
-        "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.9365801215171814
-      },
-      {
-        "title": "Nvidia stock hits lowest level since May 2025",
-        "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9417243003845215
-      },
-      {
-        "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-        "url": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931",
-        "publisher": "International Business Times",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9690448045730591
-      },
-      {
-        "title": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-moves-1-214502679.html",
+        "title": "Oracle's Q2 Revenues Top Estimates on Cloud Demand: Hold the Stock Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-q2-revenues-top-estimates-154300953.html",
         "publisher": "Zacks",
         "sentiment": "positive",
-        "sentimentScore": 0.9112012386322021
+        "sentimentScore": 0.9042391777038574
+      },
+      {
+        "title": "SPYR\u2019s Ledjr AI Secures Barbados Hotel Contract and Provides Corporate Update Following OTC Markets Approval",
+        "url": "https://investorshub.advfn.com/market-news/article/42020/spyrs-ledjr-ai-secures-barbados-hotel-contract-and-provides-corporate-update-following-otc-markets-approval",
+        "publisher": "InvestorsHub",
+        "sentiment": "positive",
+        "sentimentScore": 0.8462197184562683
+      },
+      {
+        "title": "Company News for Dec 16, 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-16-2026-152700377.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.9172483086585999
+      },
+      {
+        "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+        "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7166155576705933
+      },
+      {
+        "title": "Seagate Technology (STX): Initiating Position on Thesis as Lowest-Cost Solution for AI Data",
+        "url": "https://finance.yahoo.com/technology/articles/seagate-technology-stx-initiating-position-150545861.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "negative",
+        "sentimentScore": 0.8854202032089233
+      },
+      {
+        "title": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-position-trimmed-sizing-150225060.html",
+        "publisher": "Insider Monkey",
+        "sentiment": "negative",
+        "sentimentScore": 0.8702369928359985
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 3,
-        "neutral": 4,
+        "positive": 4,
+        "neutral": 3,
         "negative": 3
       },
       "ratios": {
-        "positive": 0.3,
-        "neutral": 0.4,
+        "positive": 0.4,
+        "neutral": 0.3,
         "negative": 0.3
       },
       "total": 10

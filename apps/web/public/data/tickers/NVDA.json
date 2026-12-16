@@ -1,13 +1,13 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-16T01:59:06Z",
+  "asOf": "2026-12-16T16:46:58Z",
   "metrics": {
-    "cumulativeReturn": -0.30441142303919155,
-    "maxDrawdown": -0.4832803882788981,
-    "annualizedVolatility": 0.5371441742147298,
-    "downsideDeviation": 0.3405735707613854,
-    "betaVsBenchmark": 2.448,
-    "lastClose": 123.62000274658203
+    "cumulativeReturn": -0.3266514599652548,
+    "maxDrawdown": -0.501671967550136,
+    "annualizedVolatility": 0.5361401164023879,
+    "downsideDeviation": 0.34108362175568313,
+    "betaVsBenchmark": 2.447,
+    "lastClose": 119.6675033569336
   },
   "priceSeries": [
     {
@@ -1009,91 +1009,99 @@
     {
       "date": "2026-12-14",
       "close": 123.62000274658203
+    },
+    {
+      "date": "2026-12-15",
+      "close": 119.22000122070312
+    },
+    {
+      "date": "2026-12-16",
+      "close": 119.6675033569336
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Nvidia stock hits lowest level since May 2025",
-        "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9417243003845215
-      },
-      {
-        "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
+        "title": "Stock market today: Dow, S&P 500, Nasdaq waver as tech leads shaky recovery, Nvidia stock wavers",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9718765020370483
+        "sentimentScore": 0.7974505424499512
       },
       {
-        "title": "Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20",
-        "url": "https://finance.yahoo.com/video/investors-weigh-2027-price-targets-nvidia-buy-now--pay-later-chips-tech-leaders-at-g20-184507048.html",
+        "title": "Could the next stage of the AI boom see new leadership step up to the plate?",
+        "url": "https://finance.yahoo.com/video/could-the-next-stage-of-the-ai-boom-see-new-leadership-step-up-to-the-plate-152529523.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8802855610847473
+        "sentimentScore": 0.753115177154541
       },
       {
-        "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "negative",
-        "sentimentScore": 0.6359007358551025
-      },
-      {
-        "title": "Nvidia stopping shipments of approved AI chips to China: Report",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
+        "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+        "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9432268738746643
+        "sentimentScore": 0.7166155576705933
       },
       {
-        "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html",
-        "publisher": "Investing.com",
+        "title": "Nvidia has shed 51% of its market cap in just 49 trading sessions. What now?",
+        "url": "https://finance.yahoo.com/video/nvidia-has-shed-51-of-its-market-cap-in-just-49-trading-sessions-what-now-150708879.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "neutral",
-        "sentimentScore": 0.945389986038208
+        "sentimentScore": 0.808620810508728
       },
       {
-        "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
+        "title": "DOW wipes out gains for 2026, Huang admits to more affairs, Barron's pulls stock pick of Nvidia",
+        "url": "https://finance.yahoo.com/video/dow-wipes-out-gains-for-2026-huang-admits-to-more-affairs-barrons-pulls-stock-pick-of-nvidia-145545725.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7796916365623474
+      },
+      {
+        "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.6586949229240417
+      },
+      {
+        "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
+        "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.8991869688034058
+        "sentimentScore": 0.5747572183609009
       },
       {
-        "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here\u2019s How",
-        "url": "https://www.tikr.com/blog/51-upside-for-coherent-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-p97gvx26",
-        "publisher": "TIKR",
+        "title": "Barron's drops Nvidia Buy call: 'I'd like to see Jensen go'",
+        "url": "https://finance.yahoo.com/video/barrons-drops-nvidia-buy-call-id-like-to-see-jensen-go-143115335.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9271257519721985
+        "sentimentScore": 0.7723295092582703
       },
       {
-        "title": "Market Chatter: US Exports of Computer Equipment to Malaysia Surge Amid AI Boom",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-us-exports-computer-005745599.html",
-        "publisher": "MT Newswires",
-        "sentiment": "negative",
-        "sentimentScore": 0.6388500332832336
+        "title": "Trump at G20: 'Certainly Nvidia hurt the economy'",
+        "url": "https://finance.yahoo.com/video/trump-at-g20-certainly-nvidia-hurt-the-economy-141742003.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9516981244087219
       },
       {
-        "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-        "url": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off",
-        "publisher": "TheStreet",
+        "title": "Jensen Huang admits to more affairs: Where the cracks are forming for Nvidia",
+        "url": "https://finance.yahoo.com/video/jensen-huang-admits-to-more-affairs-where-the-cracks-are-forming-for-nvidia-135240720.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9172783493995667
+        "sentimentScore": 0.8268190026283264
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 3,
+        "positive": 5,
         "neutral": 5,
-        "negative": 2
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.3,
+        "positive": 0.5,
         "neutral": 0.5,
-        "negative": 0.2
+        "negative": 0.0
       },
       "total": 10
     }

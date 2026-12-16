@@ -1,13 +1,13 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-16T01:59:05Z",
+  "asOf": "2026-12-16T16:46:57Z",
   "metrics": {
-    "cumulativeReturn": 0.2114272283356411,
+    "cumulativeReturn": 0.1844434911906756,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.25319192602643237,
-    "downsideDeviation": 0.1742726680044991,
-    "betaVsBenchmark": 0.584,
-    "lastClose": 332.6700134277344
+    "annualizedVolatility": 0.252813893012059,
+    "downsideDeviation": 0.17438352949964284,
+    "betaVsBenchmark": 0.586,
+    "lastClose": 325.260009765625
   },
   "priceSeries": [
     {
@@ -1009,91 +1009,99 @@
     {
       "date": "2026-12-14",
       "close": 332.6700134277344
+    },
+    {
+      "date": "2026-12-15",
+      "close": 327.67999267578125
+    },
+    {
+      "date": "2026-12-16",
+      "close": 325.260009765625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
-        "url": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "negative",
-        "sentimentScore": 0.823783278465271
-      },
-      {
-        "title": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
-        "url": "https://finance.yahoo.com/video/why-the-creators-of-apple-ios-shortcuts-left-to-create-openais-skydive-213336900.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8816945552825928
-      },
-      {
-        "title": "OpenAI's Skydive wows users: Watch the YF demo",
-        "url": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.851187527179718
-      },
-      {
-        "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
-        "url": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html",
-        "publisher": "The Independent",
-        "sentiment": "positive",
-        "sentimentScore": 0.8973110318183899
-      },
-      {
-        "title": "Nvidia stock hits lowest level since May 2025",
-        "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+        "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9417243003845215
+        "sentimentScore": 0.7166155576705933
       },
       {
-        "title": "Here's Why Apple (AAPL) Fell More Than Broader Market",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-apple-aapl-fell-214504432.html",
-        "publisher": "Zacks",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9368241429328918
-      },
-      {
-        "title": "How major US stock indexes fared Tuesday 12/15/2026",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-        "publisher": "Associated Press",
+        "title": "OpenAI's Skydive kicks off a new era of self-driving computers",
+        "url": "https://finance.yahoo.com/technology/article/openais-skydive-kicks-off-a-new-era-of-self-driving-computers-110000872.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.5251133441925049
+        "sentimentScore": 0.652470052242279
       },
       {
-        "title": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-        "url": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/",
-        "publisher": "24/7 Wall St.",
+        "title": "Why Micron Stock Popped Again Today",
+        "url": "https://www.fool.com/investing/2026/12/16/why-micron-stock-popped-again-today/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.4858546555042267
+      },
+      {
+        "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
+        "url": "https://www.investors.com/news/technology/micron-stock-mu-apple-supply-deal-memory-chips/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
         "sentiment": "negative",
-        "sentimentScore": 0.843895673751831
+        "sentimentScore": 0.4820282757282257
       },
       {
-        "title": "iPhone owners have until 21 December to claim share of $250m Siri settlement",
-        "url": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103378.html",
-        "publisher": "The Independent",
+        "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
+        "url": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415",
+        "publisher": "CryptoProwl",
         "sentiment": "positive",
-        "sentimentScore": 0.9507274627685547
+        "sentimentScore": 0.892808198928833
       },
       {
-        "title": "Meta\u2019s Faustian Bargain Is Getting Expensive",
-        "url": "https://www.barrons.com/articles/a-musing-on-metas-mountainous-money-needs-39f64fa4?siteid=yhoof2&yptr=yahoo",
+        "title": "Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment",
+        "url": "https://investorshub.advfn.com/market-news/article/42025/micron-and-apple-expand-memory-partnership-with-8-5-billion-in-financial-commitments-and-virginia-manufacturing-investment",
+        "publisher": "InvestorsHub",
+        "sentiment": "negative",
+        "sentimentScore": 0.9338253140449524
+      },
+      {
+        "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+        "publisher": "Reuters",
+        "sentiment": "negative",
+        "sentimentScore": 0.8967848420143127
+      },
+      {
+        "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
+        "url": "https://beincrypto.com/micron-stock-apple-deal-earnings/?utm_source=yahoo&utm_medium=syndication",
+        "publisher": "BeInCrypto",
+        "sentiment": "negative",
+        "sentimentScore": 0.4791809022426605
+      },
+      {
+        "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7994428277015686
+      },
+      {
+        "title": "Micron, Nvidia, GE Vernova, Caterpillar, Jabil, and More Stocks That Explain Today\u2019s Market",
+        "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
         "publisher": "Barrons.com",
         "sentiment": "positive",
-        "sentimentScore": 0.6944422125816345
+        "sentimentScore": 0.9495655298233032
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
+        "positive": 4,
         "neutral": 2,
-        "negative": 2
+        "negative": 4
       },
       "ratios": {
-        "positive": 0.6,
+        "positive": 0.4,
         "neutral": 0.2,
-        "negative": 0.2
+        "negative": 0.4
       },
       "total": 10
     }

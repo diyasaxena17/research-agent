@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-15T00:46:52Z",
+  "asOf": "2026-12-16T01:59:06Z",
   "metrics": {
-    "cumulativeReturn": -0.09820564458854486,
+    "cumulativeReturn": -0.10117762909577677,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.3494599666560585,
-    "downsideDeviation": 0.2286664937585166,
+    "annualizedVolatility": 0.3501461504026068,
+    "downsideDeviation": 0.22912520333439057,
     "betaVsBenchmark": 0.955,
     "lastClose": 428.19000244140625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-15",
-      "close": 474.82000732421875
-    },
     {
       "date": "2025-12-16",
       "close": 476.3900146484375
@@ -1025,79 +1021,79 @@
         "sentimentScore": 0.9350132346153259
       },
       {
-        "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-        "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8094797730445862
-      },
-      {
-        "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
-        "url": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9145084023475647
-      },
-      {
-        "title": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
-        "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9681994915008545
-      },
-      {
-        "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-        "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8974795937538147
-      },
-      {
-        "title": "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
-        "url": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.623372495174408
-      },
-      {
-        "title": "Stocks to Watch Recap: AstraZeneca, Anthropic, Meta Platforms",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/stocks-to-watch-astrazeneca-anthropic-trump-media-1SKwTnD3TpFxFVZfGSpW?siteid=yhoof2&yptr=yahoo",
-        "publisher": "The Wall Street Journal",
+        "title": "Anthony Pompliano Says Government\u2019s Free Money Is Making College, Food, Housing Expensive",
+        "url": "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html",
+        "publisher": "Benzinga",
         "sentiment": "positive",
-        "sentimentScore": 0.9371124505996704
+        "sentimentScore": 0.9143852591514587
       },
       {
-        "title": "Update: US Equity Indexes Drop as Hacking, Outages Hit Big Tech",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-hacking-214705431.html",
-        "publisher": "MT Newswires",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9690640568733215
+        "title": "3 AI Stocks With Revenue Growth Up To 35%",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.8667228817939758
       },
       {
-        "title": "Hackers breach Etherscan servers using Microsoft flaws",
-        "url": "https://www.thestreet.com/crypto/markets/hackers-breach-etherscan-servers-using-microsoft-flaws",
-        "publisher": "TheStreet",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8643421530723572
+        "title": "AI\u2019s Productivity Gain Is \u201cBasically None\u201d After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+        "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.5306190252304077
       },
       {
-        "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
-        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?siteid=yhoof2&yptr=yahoo",
-        "publisher": "The Wall Street Journal",
+        "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+        "url": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication",
+        "publisher": "BeInCrypto",
         "sentiment": "neutral",
-        "sentimentScore": 0.9288027882575989
+        "sentimentScore": 0.9099903106689453
+      },
+      {
+        "title": "This startup's AI agent prompts the user instead of waiting",
+        "url": "https://finance.yahoo.com/video/this-startups-ai-agent-prompts-the-user-instead-of-waiting-221932134.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8835225105285645
+      },
+      {
+        "title": "Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-jumps-on-strong-fiscal-q2-results-and-raised-guidance/",
+        "publisher": "Motley Fool",
+        "sentiment": "negative",
+        "sentimentScore": 0.9365801215171814
+      },
+      {
+        "title": "Nvidia stock hits lowest level since May 2025",
+        "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9417243003845215
+      },
+      {
+        "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
+        "url": "https://www.ibtimes.com/microsoft-emergency-iis-update-ai-assisted-hacks-3810931",
+        "publisher": "International Business Times",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9690448045730591
+      },
+      {
+        "title": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-moves-1-214502679.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.9112012386322021
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 1,
-        "neutral": 9,
-        "negative": 0
+        "positive": 3,
+        "neutral": 4,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.1,
-        "neutral": 0.9,
-        "negative": 0.0
+        "positive": 0.3,
+        "neutral": 0.4,
+        "negative": 0.3
       },
       "total": 10
     }

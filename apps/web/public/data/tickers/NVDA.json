@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-15T00:46:52Z",
+  "asOf": "2026-12-16T01:59:06Z",
   "metrics": {
-    "cumulativeReturn": -0.2987690313996618,
+    "cumulativeReturn": -0.30441142303919155,
     "maxDrawdown": -0.4832803882788981,
-    "annualizedVolatility": 0.5361410833184604,
-    "downsideDeviation": 0.3398917411070115,
-    "betaVsBenchmark": 2.446,
+    "annualizedVolatility": 0.5371441742147298,
+    "downsideDeviation": 0.3405735707613854,
+    "betaVsBenchmark": 2.448,
     "lastClose": 123.62000274658203
   },
   "priceSeries": [
-    {
-      "date": "2025-12-15",
-      "close": 176.2899932861328
-    },
     {
       "date": "2025-12-16",
       "close": 177.72000122070312
@@ -1018,85 +1014,85 @@
   "news": {
     "headlines": [
       {
-        "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-        "url": "https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html",
+        "title": "Nvidia stock hits lowest level since May 2025",
+        "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
         "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9417243003845215
+      },
+      {
+        "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9718765020370483
+      },
+      {
+        "title": "Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20",
+        "url": "https://finance.yahoo.com/video/investors-weigh-2027-price-targets-nvidia-buy-now--pay-later-chips-tech-leaders-at-g20-184507048.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8802855610847473
+      },
+      {
+        "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "negative",
-        "sentimentScore": 0.5375557541847229
+        "sentimentScore": 0.6359007358551025
       },
       {
-        "title": "How China's DeepSeek is moving the AI goalposts",
-        "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8905576467514038
-      },
-      {
-        "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-        "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.8094802498817444
+        "sentimentScore": 0.9432268738746643
       },
       {
-        "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
-        "url": "https://www.fool.com/investing/2026/12/14/nvidia-trades-at-just-12-times-its-run-rate-earnings-here-s-what-the-market-is-afraid-of/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8373612761497498
-      },
-      {
-        "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-        "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/",
-        "publisher": "24/7 Wall St.",
+        "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html",
+        "publisher": "Investing.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.8974797129631042
+        "sentimentScore": 0.945389986038208
       },
       {
-        "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
-        "url": "https://www.fool.com/investing/2026/12/14/got-usd1-000-3-magnificent-artificial-intelligence-ai-stocks-to-buy-and-hold-through-2030/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9161866903305054
-      },
-      {
-        "title": "Where Will XRP Be in 5 Years?",
-        "url": "https://www.fool.com/investing/2026/12/14/where-will-xrp-be-in-5-years/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9411389827728271
-      },
-      {
-        "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
-        "url": "https://www.fool.com/investing/2026/12/14/prediction-nxp-semiconductors-will-be-one-of-the-s-and-p-500-s-best-stocks-of-2027-here-s-why-it-s-a-buy-before-the-end-of-the-year/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8608309030532837
-      },
-      {
-        "title": "Tapper questions CEO on his company\u2019s pending sale to Nvidia",
-        "url": "https://www.cnn.com/2026/12/14/business/video/tapper-presses-ceo-on-his-companys-pending-sale-to-nvidia-the-lead-jake-tapper?cid=external-feeds_iluminar_yahoo",
-        "publisher": "CNN Business",
-        "sentiment": "positive",
-        "sentimentScore": 0.9177876710891724
-      },
-      {
-        "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
+        "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
         "publisher": "Investor's Business Daily",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8991869688034058
+      },
+      {
+        "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here\u2019s How",
+        "url": "https://www.tikr.com/blog/51-upside-for-coherent-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-p97gvx26",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9271257519721985
+      },
+      {
+        "title": "Market Chatter: US Exports of Computer Equipment to Malaysia Surge Amid AI Boom",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-us-exports-computer-005745599.html",
+        "publisher": "MT Newswires",
         "sentiment": "negative",
-        "sentimentScore": 0.8780856132507324
+        "sentimentScore": 0.6388500332832336
+      },
+      {
+        "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+        "url": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.9172783493995667
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 2,
+        "positive": 3,
+        "neutral": 5,
         "negative": 2
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.2,
+        "positive": 0.3,
+        "neutral": 0.5,
         "negative": 0.2
       },
       "total": 10

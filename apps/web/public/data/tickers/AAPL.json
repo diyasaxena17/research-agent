@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-15T00:46:51Z",
+  "asOf": "2026-12-16T01:59:05Z",
   "metrics": {
-    "cumulativeReturn": 0.21363697495757084,
+    "cumulativeReturn": 0.2114272283356411,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.2526847088148298,
-    "downsideDeviation": 0.1739237734243158,
+    "annualizedVolatility": 0.25319192602643237,
+    "downsideDeviation": 0.1742726680044991,
     "betaVsBenchmark": 0.584,
     "lastClose": 332.6700134277344
   },
   "priceSeries": [
-    {
-      "date": "2025-12-15",
-      "close": 274.1099853515625
-    },
     {
       "date": "2025-12-16",
       "close": 274.6099853515625
@@ -1018,86 +1014,86 @@
   "news": {
     "headlines": [
       {
-        "title": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
-        "url": "https://finance.yahoo.com/markets/stocks/article/apple-ceo-john-ternus-calls-ai-profoundly-important-but-wont-ship-technology-for-technologys-sake-171743414.html",
-        "publisher": "Yahoo Finance",
+        "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+        "url": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "negative",
+        "sentimentScore": 0.823783278465271
+      },
+      {
+        "title": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
+        "url": "https://finance.yahoo.com/video/why-the-creators-of-apple-ios-shortcuts-left-to-create-openais-skydive-213336900.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.7971277236938477
+        "sentimentScore": 0.8816945552825928
       },
       {
-        "title": "Michael Burry Says US Firms \u2018Very Much In Bed\u2019 With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966",
-        "publisher": "Stocktwits",
+        "title": "OpenAI's Skydive wows users: Watch the YF demo",
+        "url": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8102900385856628
+        "sentimentScore": 0.851187527179718
       },
       {
-        "title": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
-        "url": "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today",
-        "publisher": "Kiplinger",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9565747976303101
-      },
-      {
-        "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205456517.html",
-        "publisher": "MT Newswires",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9722819924354553
-      },
-      {
-        "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
-        "url": "https://finance.yahoo.com/technology/ai/articles/apple-delays-controversial-watch-ai-185609251.html",
-        "publisher": "Bloomberg",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7996560335159302
-      },
-      {
-        "title": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
-        "url": "https://www.investors.com/news/apple-stock-iphone-german-north-sea-offshore-wind-100mw/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
+        "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+        "url": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html",
+        "publisher": "The Independent",
         "sentiment": "positive",
-        "sentimentScore": 0.5271211266517639
+        "sentimentScore": 0.8973110318183899
       },
       {
-        "title": "Nvidia Is Vulnerable. The Case for Another 25% Downside.",
-        "url": "https://www.barrons.com/articles/nvidia-stock-ai-technology-chips-593e536e?siteid=yhoof2&yptr=yahoo",
+        "title": "Nvidia stock hits lowest level since May 2025",
+        "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9417243003845215
+      },
+      {
+        "title": "Here's Why Apple (AAPL) Fell More Than Broader Market",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-apple-aapl-fell-214504432.html",
+        "publisher": "Zacks",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9368241429328918
+      },
+      {
+        "title": "How major US stock indexes fared Tuesday 12/15/2026",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+        "publisher": "Associated Press",
+        "sentiment": "positive",
+        "sentimentScore": 0.5251133441925049
+      },
+      {
+        "title": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
+        "url": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.843895673751831
+      },
+      {
+        "title": "iPhone owners have until 21 December to claim share of $250m Siri settlement",
+        "url": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103378.html",
+        "publisher": "The Independent",
+        "sentiment": "positive",
+        "sentimentScore": 0.9507274627685547
+      },
+      {
+        "title": "Meta\u2019s Faustian Bargain Is Getting Expensive",
+        "url": "https://www.barrons.com/articles/a-musing-on-metas-mountainous-money-needs-39f64fa4?siteid=yhoof2&yptr=yahoo",
         "publisher": "Barrons.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8521016836166382
-      },
-      {
-        "title": "Apple\u2019s New Health App Determines How Well We\u2019re Aging. I Gave It a Try.",
-        "url": "https://www.wsj.com/tech/personal-tech/apple-health-app-aging-update-cedb2484?siteid=yhoof2&yptr=yahoo",
-        "publisher": "The Wall Street Journal",
         "sentiment": "positive",
-        "sentimentScore": 0.8619263172149658
-      },
-      {
-        "title": "Apple\u2019s Health App Just Got \u2018Longevity\u2019 Update: What to Know",
-        "url": "https://finance.yahoo.com/video/apple-health-app-just-got-181500712.html",
-        "publisher": "WSJ",
-        "sentiment": "positive",
-        "sentimentScore": 0.9109676480293274
-      },
-      {
-        "title": "Market Chatter: Apple watch import ban case turned down by US Supreme Court, Reuters Reports",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-apple-watch-import-173734486.html",
-        "publisher": "MT Newswires",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7057532072067261
+        "sentimentScore": 0.6944422125816345
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 5,
-        "negative": 0
+        "positive": 6,
+        "neutral": 2,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.5,
-        "negative": 0.0
+        "positive": 0.6,
+        "neutral": 0.2,
+        "negative": 0.2
       },
       "total": 10
     }

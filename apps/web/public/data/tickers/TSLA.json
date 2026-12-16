@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-15T00:46:53Z",
+  "asOf": "2026-12-16T01:59:07Z",
   "metrics": {
-    "cumulativeReturn": -0.23719254973271842,
+    "cumulativeReturn": -0.25987996303104555,
     "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.4860099880610948,
-    "downsideDeviation": 0.35596214115107055,
-    "betaVsBenchmark": 2.069,
+    "annualizedVolatility": 0.4859639345724096,
+    "downsideDeviation": 0.3566762083504698,
+    "betaVsBenchmark": 2.074,
     "lastClose": 362.57000732421875
   },
   "priceSeries": [
-    {
-      "date": "2025-12-15",
-      "close": 475.30999755859375
-    },
     {
       "date": "2025-12-16",
       "close": 489.8800048828125
@@ -1018,74 +1014,74 @@
   "news": {
     "headlines": [
       {
-        "title": "Tesla's merger premium is gone. SpaceX has nearly erased its losses.",
-        "url": "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html",
+        "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
+        "url": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.5053057670593262
-      },
-      {
-        "title": "Jimmie Johnson has a NASCAR team and investors are lining up",
-        "url": "https://finance.yahoo.com/video/jimmie-johnson-nascar-team-investors-120000738.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.7720514535903931
-      },
-      {
-        "title": "Why NASCAR's TV deal is worth more than all of F1's: Jimmie Johnson",
-        "url": "https://finance.yahoo.com/video/why-nascars-tv-deal-worth-110000400.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9058404564857483
-      },
-      {
-        "title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8112913370132446
-      },
-      {
-        "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
         "sentiment": "negative",
-        "sentimentScore": 0.8780856132507324
+        "sentimentScore": 0.43977537751197815
       },
       {
-        "title": "Michael Burry Says US Firms \u2018Very Much In Bed\u2019 With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966",
-        "publisher": "Stocktwits",
-        "sentiment": "positive",
-        "sentimentScore": 0.8102902173995972
+        "title": "Tesla wins EU approval for full self-driving, stock gains",
+        "url": "https://finance.yahoo.com/video/tesla-wins-eu-approval-for-full-self-driving-stock-gains-153649770.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "negative",
+        "sentimentScore": 0.781243622303009
       },
       {
-        "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
+        "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/",
         "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.8442020416259766
-      },
-      {
-        "title": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
-        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-frames-robotaxi-use-as-cheaper-alternative-to-vehicle-ownership-even-as-tesla-eyes-selling-its-cybercabs/cN5wIM1R96x",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.6450642943382263
-      },
-      {
-        "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
-        "url": "https://www.investors.com/news/tesla-model-y-price-rivian-honda-hyundai-elon-musk-electric-vehicle/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8900800347328186
-      },
-      {
-        "title": "Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump",
-        "url": "https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
         "sentiment": "positive",
-        "sentimentScore": 0.7261881828308105
+        "sentimentScore": 0.9403283596038818
+      },
+      {
+        "title": "Musk: Tesla Maintenance Costs Are \u201cAlready Much Lower.\u201d That Makes Cybercab\u2019s Cost-per-Mile Math Easier",
+        "url": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.49049222469329834
+      },
+      {
+        "title": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.8386409878730774
+      },
+      {
+        "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today\u2019s Market",
+        "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.9397109746932983
+      },
+      {
+        "title": "Musk Thanks the EU, Which \u201cVoted Overwhelmingly\u201d to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
+        "url": "https://www.tikr.com/blog/musk-thanks-the-eu-which-voted-overwhelmingly-to-approve-fsd-is-europe-worth-1-billion-a-year-to-tesla?ref=yahoofinance&tlnk=yf-261215-jh27r7h3",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.758260190486908
+      },
+      {
+        "title": "Carl Icahn Is His Own Company\u2019s Worst Enemy in Moody\u2019s Downgrade",
+        "url": "https://www.barrons.com/articles/carl-icahn-moodys-downgrade-stock-debt-05c2b974?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6006764769554138
+      },
+      {
+        "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+        "url": "https://www.fool.com/investing/2026/12/15/is-tesla-stock-a-smart-buy-after-its-failed-spacex-merger/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8319657444953918
+      },
+      {
+        "title": "Tesla\u2019s Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
+        "url": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?siteid=yhoof2&yptr=yahoo",
+        "publisher": "The Wall Street Journal",
+        "sentiment": "positive",
+        "sentimentScore": 0.7607107162475586
       }
     ],
     "sentimentSummary": {

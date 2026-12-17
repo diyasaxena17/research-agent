@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-16T16:46:58Z",
+  "asOf": "2026-12-17T12:31:11Z",
   "metrics": {
-    "cumulativeReturn": -0.25869191549568826,
-    "maxDrawdown": -0.39103453018952694,
-    "annualizedVolatility": 0.484194246079828,
-    "downsideDeviation": 0.3553489548454946,
-    "betaVsBenchmark": 2.048,
-    "lastClose": 363.1520080566406
+    "cumulativeReturn": -0.2219321363688851,
+    "maxDrawdown": -0.38960161926179715,
+    "annualizedVolatility": 0.48298072711673096,
+    "downsideDeviation": 0.3530035433676508,
+    "betaVsBenchmark": 2.03,
+    "lastClose": 363.55999755859375
   },
   "priceSeries": [
-    {
-      "date": "2025-12-16",
-      "close": 489.8800048828125
-    },
     {
       "date": "2025-12-17",
       "close": 467.260009765625
@@ -1016,91 +1012,91 @@
     },
     {
       "date": "2026-12-16",
-      "close": 363.1520080566406
+      "close": 363.55999755859375
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
-        "url": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html",
+        "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "negative",
+        "sentimentScore": 0.4784608483314514
+      },
+      {
+        "title": "Latest News In Energy Transition - Solar Innovations Power Europe's Major Infrastructure Projects",
+        "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-solar-113701603.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8764829635620117
+      },
+      {
+        "title": "Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027?",
+        "url": "https://www.fool.com/investing/2026/12/17/bill-gates-vs-elon-musk-is-microsoft-or-tesla-the-better-stock-to-own-in-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8965343236923218
+      },
+      {
+        "title": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
+        "url": "https://www.fool.com/investing/2026/12/17/spacex-is-reportedly-building-an-ai-chip-with-broadcom-elon-musk-says-that-s-not-true-is-broadcom-stock-a-buy/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9037598967552185
+      },
+      {
+        "title": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A \u2018Dumb Idea\u2019 \u2014 And The BYD Bet He Never Mentioned",
+        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-recalls-berkshire-legend-charlie-munger-calling-tesla-dumb-idea-and-the-byd-bet-he-never-mentioned/cNdca1vRacC",
+        "publisher": "Stocktwits",
+        "sentiment": "positive",
+        "sentimentScore": 0.735106885433197
+      },
+      {
+        "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+        "url": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9653146266937256
+      },
+      {
+        "title": "Coinbase takes on Wall Street with stock perpetuals",
+        "url": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8823464512825012
+        "sentimentScore": 0.8747661709785461
       },
       {
-        "title": "Tesla applies for driverless testing permit in California",
-        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html",
-        "publisher": "Investing.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.9057593941688538
-      },
-      {
-        "title": "Tesla Won Europe's Vote. A Million Subscribers Could Lift Free Cash By A Third. Buy At $366?",
-        "url": "https://www.trefis.com/stock/tsla/articles/635127/tesla-won-europe-s-vote-a-million-subscribers-could-lift-free-cash-by-a-third-buy-at-366/2026-12-16",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.6742862462997437
-      },
-      {
-        "title": "TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk\u2019s Terafab.",
-        "url": "https://www.barrons.com/articles/tsmc-stock-texas-chip-terafab-elon-musk-13fc223e?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.8896060585975647
-      },
-      {
-        "title": "Will Bill Ford Come Back As Ford CEO?",
-        "url": "https://247wallst.com/investing/2026/12/16/will-bill-ford-come-back-as-ford-ceo/",
+        "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+        "url": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9178516864776611
+        "sentimentScore": 0.8636155724525452
       },
       {
-        "title": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
-        "url": "https://www.investors.com/news/tesla-elon-musk-optimus-cybercab-robotaxi-ai/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "neutral",
-        "sentimentScore": 0.873540997505188
-      },
-      {
-        "title": "Musk Says FSD Is \u201cProbably Approved in the UK\u201d by Early March. Tesla\u2019s Software Revenue Could Get a New Market",
-        "url": "https://www.tikr.com/blog/musk-says-fsd-is-probably-approved-in-the-uk-by-early-march-teslas-software-revenue-could-get-a-new-market?ref=yahoofinance&tlnk=yf-261216-8cjchq26",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.8792792558670044
-      },
-      {
-        "title": "Company News for Dec 16, 2026",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-16-2026-152700377.html",
-        "publisher": "Zacks",
+        "title": "Jim Cramer Is \u2018Delighted\u2019 for SpaceX Holders That the Tesla Deal Died",
+        "url": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9172483086585999
+        "sentimentScore": 0.555993378162384
       },
       {
-        "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
-        "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7166155576705933
-      },
-      {
-        "title": "Elon Musk says Charlie Munger listed \u2018all the ways Tesla would fail,\u2019 and he agreed with one grim warning",
-        "url": "https://www.thestreet.com/investing/elon-musk-says-charlie-munger-listed-all-the-ways-tesla-would-fail-and-he-agreed-with-one-grim-warning",
-        "publisher": "TheStreet",
+        "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
+        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html",
+        "publisher": "Benzinga",
         "sentiment": "positive",
-        "sentimentScore": 0.8833395838737488
+        "sentimentScore": 0.8801907896995544
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 2,
+        "positive": 8,
+        "neutral": 1,
         "negative": 1
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.2,
+        "positive": 0.8,
+        "neutral": 0.1,
         "negative": 0.1
       },
       "total": 10

@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-16T16:46:57Z",
+  "asOf": "2026-12-17T12:31:09Z",
   "metrics": {
-    "cumulativeReturn": 0.1844434911906756,
+    "cumulativeReturn": 0.20133170881263562,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.252813893012059,
-    "downsideDeviation": 0.17438352949964284,
-    "betaVsBenchmark": 0.586,
-    "lastClose": 325.260009765625
+    "annualizedVolatility": 0.25298339732598174,
+    "downsideDeviation": 0.1743137435667057,
+    "betaVsBenchmark": 0.582,
+    "lastClose": 326.57000732421875
   },
   "priceSeries": [
-    {
-      "date": "2025-12-16",
-      "close": 274.6099853515625
-    },
     {
       "date": "2025-12-17",
       "close": 271.8399963378906
@@ -1016,80 +1012,80 @@
     },
     {
       "date": "2026-12-16",
-      "close": 325.260009765625
+      "close": 326.57000732421875
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
-        "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
+        "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
+        "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.7166155576705933
+        "sentimentScore": 0.9575808048248291
       },
       {
-        "title": "OpenAI's Skydive kicks off a new era of self-driving computers",
-        "url": "https://finance.yahoo.com/technology/article/openais-skydive-kicks-off-a-new-era-of-self-driving-computers-110000872.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.652470052242279
-      },
-      {
-        "title": "Why Micron Stock Popped Again Today",
-        "url": "https://www.fool.com/investing/2026/12/16/why-micron-stock-popped-again-today/",
+        "title": "Micron's Wild Ride Tests the Case for Buying High",
+        "url": "https://www.fool.com/investing/2026/12/17/micron-s-wild-ride-tests-the-case-for-buying-high/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.4858546555042267
+        "sentimentScore": 0.5597065091133118
       },
       {
-        "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
-        "url": "https://www.investors.com/news/technology/micron-stock-mu-apple-supply-deal-memory-chips/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
+        "title": "Meta Makes Bold AI Move Beyond Its Advertising Empire",
+        "url": "https://finance.yahoo.com/technology/ai/articles/meta-makes-bold-ai-move-112530008.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "negative",
-        "sentimentScore": 0.4820282757282257
+        "sentimentScore": 0.7473624348640442
       },
       {
-        "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-        "url": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415",
-        "publisher": "CryptoProwl",
+        "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "negative",
+        "sentimentScore": 0.7680648565292358
+      },
+      {
+        "title": "Google's new agent may cannibalize its business. But it has a good reason not to care.",
+        "url": "https://finance.yahoo.com/technology/article/googles-new-agent-may-cannibalize-its-business-but-it-has-a-good-reason-not-to-care-110000263.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.892808198928833
+        "sentimentScore": 0.5885316133499146
       },
       {
-        "title": "Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment",
-        "url": "https://investorshub.advfn.com/market-news/article/42025/micron-and-apple-expand-memory-partnership-with-8-5-billion-in-financial-commitments-and-virginia-manufacturing-investment",
+        "title": "Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day",
+        "url": "https://247wallst.com/investing/2026/12/17/apple-just-sent-micron-up-8-the-day-before-earnings-the-last-5-times-the-stock-rose-into-a-report-it-fell-the-next-day/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9603156447410583
+      },
+      {
+        "title": "US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
+        "url": "https://investorshub.advfn.com/market-news/article/42037/us-stock-futures-advance-as-ai-investment-announcements-support-technology-shares-ahead-of-micron-earnings-dow-jones-sp-nasdaq-wall-street",
         "publisher": "InvestorsHub",
         "sentiment": "negative",
-        "sentimentScore": 0.9338253140449524
+        "sentimentScore": 0.5347987413406372
       },
       {
-        "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-        "publisher": "Reuters",
-        "sentiment": "negative",
-        "sentimentScore": 0.8967848420143127
-      },
-      {
-        "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
-        "url": "https://beincrypto.com/micron-stock-apple-deal-earnings/?utm_source=yahoo&utm_medium=syndication",
-        "publisher": "BeInCrypto",
-        "sentiment": "negative",
-        "sentimentScore": 0.4791809022426605
-      },
-      {
-        "title": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7994428277015686
-      },
-      {
-        "title": "Micron, Nvidia, GE Vernova, Caterpillar, Jabil, and More Stocks That Explain Today\u2019s Market",
-        "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
+        "title": "Wednesday Markets Review: Tech Gets Deal Support",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/wednesday-markets-review-tech-gets-deal-support-KCoK42ZHdoJAYTDwtVmR?siteid=yhoof2&yptr=yahoo",
+        "publisher": "The Wall Street Journal",
         "sentiment": "positive",
-        "sentimentScore": 0.9495655298233032
+        "sentimentScore": 0.5326951742172241
+      },
+      {
+        "title": "Here's What I Think of Apple Stock for 2027",
+        "url": "https://www.fool.com/investing/2026/12/17/here-s-what-i-think-of-apple-stock-for-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9493430852890015
+      },
+      {
+        "title": "Tech firms resume market gains on fresh AI-linked investor optimism",
+        "url": "https://www.euronews.com/2026/12/17/tech-firms-resume-market-gains-on-fresh-ai-linked-investor-optimism",
+        "publisher": "Euronews",
+        "sentiment": "negative",
+        "sentimentScore": 0.8365041017532349
       }
     ],
     "sentimentSummary": {

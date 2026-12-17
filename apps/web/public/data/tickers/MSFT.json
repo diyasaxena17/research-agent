@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-16T16:46:57Z",
+  "asOf": "2026-12-17T12:31:10Z",
   "metrics": {
-    "cumulativeReturn": -0.10938519756253995,
+    "cumulativeReturn": -0.11305970579751945,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.3490450557919741,
-    "downsideDeviation": 0.228629192017793,
+    "annualizedVolatility": 0.34970945410286486,
+    "downsideDeviation": 0.22908528725375146,
     "betaVsBenchmark": 0.956,
-    "lastClose": 424.2799987792969
+    "lastClose": 422.2900085449219
   },
   "priceSeries": [
-    {
-      "date": "2025-12-16",
-      "close": 476.3900146484375
-    },
     {
       "date": "2025-12-17",
       "close": 476.1199951171875
@@ -1016,92 +1012,92 @@
     },
     {
       "date": "2026-12-16",
-      "close": 424.2799987792969
+      "close": 422.2900085449219
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html",
+        "title": "What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To",
+        "url": "https://247wallst.com/investing/2026/12/17/what-amazon-and-microsoft-signing-the-white-house-superintelligence-accord-commits-them-to/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9160588979721069
+      },
+      {
+        "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
+        "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.4893941879272461
+      },
+      {
+        "title": "Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027?",
+        "url": "https://www.fool.com/investing/2026/12/17/bill-gates-vs-elon-musk-is-microsoft-or-tesla-the-better-stock-to-own-in-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8965343832969666
+      },
+      {
+        "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst\u2019s Top Stock Picks",
+        "url": "https://www.barrons.com/articles/broadcom-cisco-microsoft-ai-chip-stock-picks-bc5415e9?siteid=yhoof2&yptr=yahoo",
+        "publisher": "Barrons.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.92827308177948
+      },
+      {
+        "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+        "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-nvda-mu-in-focus-ai-capex-growth-to-slow-substantially-next-year-morningstar-says/cNdcBM2Racz",
+        "publisher": "Stocktwits",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9475903511047363
+      },
+      {
+        "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-spacex-anthropic-among-ai-081936961.html",
         "publisher": "MT Newswires",
         "sentiment": "neutral",
-        "sentimentScore": 0.7615062594413757
+        "sentimentScore": 0.9308950304985046
       },
       {
-        "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
-        "url": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16",
-        "publisher": "Trefis",
+        "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.7133914828300476
+      },
+      {
+        "title": "Elon Musk Denies SpaceX-Broadcom Chip Report \u2014 Cathie Wood\u2019s ARK Picks SpaceX Over Microsoft In AI Race",
+        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-denies-spacex-broadcom-chip-report-cathie-wood-ark-spacex-over-microsoft-ai-race/cNdc7RyRact",
+        "publisher": "Stocktwits",
+        "sentiment": "positive",
+        "sentimentScore": 0.8912638425827026
+      },
+      {
+        "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+        "url": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/",
+        "publisher": "Motley Fool",
         "sentiment": "neutral",
-        "sentimentScore": 0.9722856283187866
+        "sentimentScore": 0.965314507484436
       },
       {
-        "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-        "url": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415",
-        "publisher": "CryptoProwl",
+        "title": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
+        "url": "https://finance.yahoo.com/technology/ai/articles/could-intel-intc-gain-ai-051250179.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.892808198928833
-      },
-      {
-        "title": "Oracle Resold Microsoft\u2019s Returned GPUs at a \u201c12% Premium.\u201d Oracle\u2019s OpenAI Risk Just Got Smaller",
-        "url": "https://www.tikr.com/blog/oracle-resold-microsofts-returned-gpus-at-a-12-premium-oracles-openai-risk-just-got-smaller?ref=yahoofinance&tlnk=yf-261216-vwf9r3cq",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.8407120704650879
-      },
-      {
-        "title": "Oracle's Q2 Revenues Top Estimates on Cloud Demand: Hold the Stock Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-q2-revenues-top-estimates-154300953.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.9042391777038574
-      },
-      {
-        "title": "SPYR\u2019s Ledjr AI Secures Barbados Hotel Contract and Provides Corporate Update Following OTC Markets Approval",
-        "url": "https://investorshub.advfn.com/market-news/article/42020/spyrs-ledjr-ai-secures-barbados-hotel-contract-and-provides-corporate-update-following-otc-markets-approval",
-        "publisher": "InvestorsHub",
-        "sentiment": "positive",
-        "sentimentScore": 0.8462197184562683
-      },
-      {
-        "title": "Company News for Dec 16, 2026",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-16-2026-152700377.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.9172483086585999
-      },
-      {
-        "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
-        "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7166155576705933
-      },
-      {
-        "title": "Seagate Technology (STX): Initiating Position on Thesis as Lowest-Cost Solution for AI Data",
-        "url": "https://finance.yahoo.com/technology/articles/seagate-technology-stx-initiating-position-150545861.html",
-        "publisher": "Insider Monkey",
-        "sentiment": "negative",
-        "sentimentScore": 0.8854202032089233
-      },
-      {
-        "title": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-position-trimmed-sizing-150225060.html",
-        "publisher": "Insider Monkey",
-        "sentiment": "negative",
-        "sentimentScore": 0.8702369928359985
+        "sentimentScore": 0.8977352380752563
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
+        "positive": 6,
         "neutral": 3,
-        "negative": 3
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.4,
+        "positive": 0.6,
         "neutral": 0.3,
-        "negative": 0.3
+        "negative": 0.1
       },
       "total": 10
     }

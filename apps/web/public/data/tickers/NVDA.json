@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-16T16:46:58Z",
+  "asOf": "2026-12-17T12:31:10Z",
   "metrics": {
-    "cumulativeReturn": -0.3266514599652548,
+    "cumulativeReturn": -0.27881129625259005,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5361401164023879,
-    "downsideDeviation": 0.34108362175568313,
-    "betaVsBenchmark": 2.447,
-    "lastClose": 119.6675033569336
+    "annualizedVolatility": 0.5370390403758916,
+    "downsideDeviation": 0.3396120310534046,
+    "betaVsBenchmark": 2.449,
+    "lastClose": 123.27999877929688
   },
   "priceSeries": [
-    {
-      "date": "2025-12-16",
-      "close": 177.72000122070312
-    },
     {
       "date": "2025-12-17",
       "close": 170.94000244140625
@@ -1016,92 +1012,92 @@
     },
     {
       "date": "2026-12-16",
-      "close": 119.6675033569336
+      "close": 123.27999877929688
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq waver as tech leads shaky recovery, Nvidia stock wavers",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
+        "title": "Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate",
+        "url": "https://finance.yahoo.com/markets/article/lutnick-to-tout-augmented-and-enhanced-export-controls-in-opening-remarks-to-the-senate-122659946.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "negative",
+        "sentimentScore": 0.8776260018348694
+      },
+      {
+        "title": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
+        "url": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.7974505424499512
+        "sentimentScore": 0.7994499802589417
       },
       {
-        "title": "Could the next stage of the AI boom see new leadership step up to the plate?",
-        "url": "https://finance.yahoo.com/video/could-the-next-stage-of-the-ai-boom-see-new-leadership-step-up-to-the-plate-152529523.html",
+        "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
+        "url": "https://finance.yahoo.com/video/why-wall-street-cant-fund-120000478.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.753115177154541
+        "sentimentScore": 0.87311190366745
       },
       {
-        "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
-        "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html",
+        "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "negative",
+        "sentimentScore": 0.768064558506012
+      },
+      {
+        "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
+        "url": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-anti-110000618.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9359968900680542
+      },
+      {
+        "title": "Nvidia stock got cut in half \u2014 and the bond market saw it coming: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.7166155576705933
+        "sentimentScore": 0.5738469362258911
       },
       {
-        "title": "Nvidia has shed 51% of its market cap in just 49 trading sessions. What now?",
-        "url": "https://finance.yahoo.com/video/nvidia-has-shed-51-of-its-market-cap-in-just-49-trading-sessions-what-now-150708879.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.808620810508728
-      },
-      {
-        "title": "DOW wipes out gains for 2026, Huang admits to more affairs, Barron's pulls stock pick of Nvidia",
-        "url": "https://finance.yahoo.com/video/dow-wipes-out-gains-for-2026-huang-admits-to-more-affairs-barrons-pulls-stock-pick-of-nvidia-145545725.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.7796916365623474
-      },
-      {
-        "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.6586949229240417
-      },
-      {
-        "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
-        "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+        "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+        "url": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.5747572183609009
+        "sentimentScore": 0.6862345337867737
       },
       {
-        "title": "Barron's drops Nvidia Buy call: 'I'd like to see Jensen go'",
-        "url": "https://finance.yahoo.com/video/barrons-drops-nvidia-buy-call-id-like-to-see-jensen-go-143115335.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+        "url": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.7723295092582703
+        "sentimentScore": 0.5288748145103455
       },
       {
-        "title": "Trump at G20: 'Certainly Nvidia hurt the economy'",
-        "url": "https://finance.yahoo.com/video/trump-at-g20-certainly-nvidia-hurt-the-economy-141742003.html",
+        "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+        "url": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "neutral",
-        "sentimentScore": 0.9516981244087219
+        "sentimentScore": 0.6469385623931885
       },
       {
-        "title": "Jensen Huang admits to more affairs: Where the cracks are forming for Nvidia",
-        "url": "https://finance.yahoo.com/video/jensen-huang-admits-to-more-affairs-where-the-cracks-are-forming-for-nvidia-135240720.html",
+        "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
+        "url": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8268190026283264
+        "sentimentScore": 0.9065874218940735
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 5,
-        "negative": 0
+        "positive": 4,
+        "neutral": 4,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.5,
-        "negative": 0.0
+        "positive": 0.4,
+        "neutral": 0.4,
+        "negative": 0.2
       },
       "total": 10
     }

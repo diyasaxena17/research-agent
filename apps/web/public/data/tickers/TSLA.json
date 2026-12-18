@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-17T12:31:11Z",
+  "asOf": "2026-12-18T12:05:55Z",
   "metrics": {
-    "cumulativeReturn": -0.2219321363688851,
+    "cumulativeReturn": -0.22206590690815897,
     "maxDrawdown": -0.38960161926179715,
-    "annualizedVolatility": 0.48298072711673096,
+    "annualizedVolatility": 0.48296771065714,
     "downsideDeviation": 0.3530035433676508,
-    "betaVsBenchmark": 2.03,
-    "lastClose": 363.55999755859375
+    "betaVsBenchmark": 1.982,
+    "lastClose": 376.0299987792969
   },
   "priceSeries": [
-    {
-      "date": "2025-12-17",
-      "close": 467.260009765625
-    },
     {
       "date": "2025-12-18",
       "close": 483.3699951171875
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-16",
       "close": 363.55999755859375
+    },
+    {
+      "date": "2026-12-17",
+      "close": 376.0299987792969
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "negative",
-        "sentimentScore": 0.4784608483314514
-      },
-      {
-        "title": "Latest News In Energy Transition - Solar Innovations Power Europe's Major Infrastructure Projects",
-        "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-solar-113701603.html",
+        "title": "Should Uber (UBER) Stock Worry About Cheaper Robotaxis And New Legal Risks?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-worry-cheaper-110847391.html",
         "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8764829635620117
+        "sentimentScore": 0.6670567393302917
       },
       {
-        "title": "Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027?",
-        "url": "https://www.fool.com/investing/2026/12/17/bill-gates-vs-elon-musk-is-microsoft-or-tesla-the-better-stock-to-own-in-2027/",
-        "publisher": "Motley Fool",
+        "title": "Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer",
+        "url": "https://www.trefis.com/stock/tsla/articles/636172/congress-just-voted-to-ban-chinese-cars-tesla-has-21-billion-riding-on-china-s-answer/2026-12-18",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8965343236923218
+        "sentimentScore": 0.8701532483100891
       },
       {
-        "title": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
-        "url": "https://www.fool.com/investing/2026/12/17/spacex-is-reportedly-building-an-ai-chip-with-broadcom-elon-musk-says-that-s-not-true-is-broadcom-stock-a-buy/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9037598967552185
+        "title": "Electric Vehicles Today - Charging Networks Drive Future Growth in Clean Transportation",
+        "url": "https://finance.yahoo.com/energy/articles/electric-vehicles-today-charging-networks-104753001.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.6511838436126709
       },
       {
-        "title": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A \u2018Dumb Idea\u2019 \u2014 And The BYD Bet He Never Mentioned",
-        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-recalls-berkshire-legend-charlie-munger-calling-tesla-dumb-idea-and-the-byd-bet-he-never-mentioned/cNdca1vRacC",
-        "publisher": "Stocktwits",
-        "sentiment": "positive",
-        "sentimentScore": 0.735106885433197
-      },
-      {
-        "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
-        "url": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9653146266937256
-      },
-      {
-        "title": "Coinbase takes on Wall Street with stock perpetuals",
-        "url": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8747661709785461
-      },
-      {
-        "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
-        "url": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8636155724525452
-      },
-      {
-        "title": "Jim Cramer Is \u2018Delighted\u2019 for SpaceX Holders That the Tesla Deal Died",
-        "url": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.555993378162384
-      },
-      {
-        "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html",
+        "title": "Eric Trump Likens His Approach to Elon Musk\u2019s, Shrugs Off American Bitcoin\u2019s Nearly $1 Billion Wipeout",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/eric-trump-likens-approach-elon-104506900.html",
         "publisher": "Benzinga",
         "sentiment": "positive",
-        "sentimentScore": 0.8801907896995544
+        "sentimentScore": 0.7979787588119507
+      },
+      {
+        "title": "South Korea to introduce tax credits supporting the domestic EV industry",
+        "url": "https://www.just-auto.com/news/south-korea-to-introduce-tax-credits-supporting-the-domestic-ev-industry/",
+        "publisher": "Just Auto",
+        "sentiment": "negative",
+        "sentimentScore": 0.6618555784225464
+      },
+      {
+        "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
+        "url": "https://www.fool.com/investing/2026/12/18/tesla-robotaxi-fleet-passed-1500-cars-how-many-needs-justify-stock-price/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9329295754432678
+      },
+      {
+        "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+        "url": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8596072196960449
+      },
+      {
+        "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+        "url": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8441548347473145
+      },
+      {
+        "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+        "url": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9695499539375305
+      },
+      {
+        "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.9381324648857117
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
+        "positive": 7,
         "neutral": 1,
-        "negative": 1
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.8,
+        "positive": 0.7,
         "neutral": 0.1,
-        "negative": 0.1
+        "negative": 0.2
       },
       "total": 10
     }

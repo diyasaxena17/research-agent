@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-17T12:31:10Z",
+  "asOf": "2026-12-18T12:05:54Z",
   "metrics": {
-    "cumulativeReturn": -0.11305970579751945,
+    "cumulativeReturn": -0.09252447986030943,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.34970945410286486,
+    "annualizedVolatility": 0.3516432366427978,
     "downsideDeviation": 0.22908528725375146,
-    "betaVsBenchmark": 0.956,
-    "lastClose": 422.2900085449219
+    "betaVsBenchmark": 0.965,
+    "lastClose": 439.20001220703125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-17",
-      "close": 476.1199951171875
-    },
     {
       "date": "2025-12-18",
       "close": 483.9800109863281
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-16",
       "close": 422.2900085449219
+    },
+    {
+      "date": "2026-12-17",
+      "close": 439.20001220703125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To",
-        "url": "https://247wallst.com/investing/2026/12/17/what-amazon-and-microsoft-signing-the-white-house-superintelligence-accord-commits-them-to/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9160588979721069
-      },
-      {
-        "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
-        "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.4893941879272461
-      },
-      {
-        "title": "Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027?",
-        "url": "https://www.fool.com/investing/2026/12/17/bill-gates-vs-elon-musk-is-microsoft-or-tesla-the-better-stock-to-own-in-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8965343832969666
-      },
-      {
-        "title": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst\u2019s Top Stock Picks",
-        "url": "https://www.barrons.com/articles/broadcom-cisco-microsoft-ai-chip-stock-picks-bc5415e9?siteid=yhoof2&yptr=yahoo",
-        "publisher": "Barrons.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.92827308177948
-      },
-      {
-        "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
-        "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-nvda-mu-in-focus-ai-capex-growth-to-slow-substantially-next-year-morningstar-says/cNdcBM2Racz",
-        "publisher": "Stocktwits",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9475903511047363
-      },
-      {
-        "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
-        "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-spacex-anthropic-among-ai-081936961.html",
-        "publisher": "MT Newswires",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9308950304985046
-      },
-      {
-        "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
-        "publisher": "Simply Wall St.",
+        "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "negative",
-        "sentimentScore": 0.7133914828300476
+        "sentimentScore": 0.9097663760185242
       },
       {
-        "title": "Elon Musk Denies SpaceX-Broadcom Chip Report \u2014 Cathie Wood\u2019s ARK Picks SpaceX Over Microsoft In AI Race",
-        "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-denies-spacex-broadcom-chip-report-cathie-wood-ark-spacex-over-microsoft-ai-race/cNdc7RyRact",
-        "publisher": "Stocktwits",
+        "title": "MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
+        "url": "https://www.trefis.com/stock/msft/articles/636217/msft-stock-in-2027-is-a-rebound-to-625-realistic/2026-12-18",
+        "publisher": "Trefis",
+        "sentiment": "negative",
+        "sentimentScore": 0.5965986847877502
+      },
+      {
+        "title": "FERC Clears the Gas Pipeline for Oracle\u2019s Project Jupiter. That\u2019s One Fewer Delay for Oracle\u2019s AI Build",
+        "url": "https://www.tikr.com/blog/ferc-clears-the-gas-pipeline-for-oracles-project-jupiter-thats-one-fewer-delay-for-oracles-ai-build?ref=yahoofinance&tlnk=yf-261218-394pm3qx",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.8912638425827026
+        "sentimentScore": 0.900958240032196
       },
       {
-        "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
-        "url": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/",
+        "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+        "url": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/",
         "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.965314507484436
+        "sentiment": "positive",
+        "sentimentScore": 0.8589327931404114
       },
       {
-        "title": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/could-intel-intc-gain-ai-051250179.html",
+        "title": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here\u2019s How",
+        "url": "https://www.tikr.com/blog/48-upside-for-microsoft-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-qxr78rgp",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9202196002006531
+      },
+      {
+        "title": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/claude-hr-ai-could-game-051413865.html",
         "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8977352380752563
+        "sentimentScore": 0.9236013889312744
+      },
+      {
+        "title": "Businesses have a costly reason to take AI automation seriously",
+        "url": "https://www.thestreet.com/technology/businesses-have-a-costly-reason-to-take-ai-automation-seriously",
+        "publisher": "TheStreet",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5405426621437073
+      },
+      {
+        "title": "OpenAI \u201cOwes About $750 Billion\u201d in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+        "url": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9337818622589111
+      },
+      {
+        "title": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-fair-231725926.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9729802012443542
+      },
+      {
+        "title": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
+        "url": "https://www.thestreet.com/crypto/markets/raydium-executive-says-pairing-meme-coins-with-tokenized-stocks-brought-wall-street-to-traders-without-brokerage-accounts",
+        "publisher": "TheStreet",
+        "sentiment": "negative",
+        "sentimentScore": 0.6858575344085693
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 3,
-        "negative": 1
+        "positive": 5,
+        "neutral": 2,
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.3,
-        "negative": 0.1
+        "positive": 0.5,
+        "neutral": 0.2,
+        "negative": 0.3
       },
       "total": 10
     }

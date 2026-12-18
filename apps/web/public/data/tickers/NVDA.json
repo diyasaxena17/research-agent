@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-17T12:31:10Z",
+  "asOf": "2026-12-18T12:05:55Z",
   "metrics": {
-    "cumulativeReturn": -0.27881129625259005,
+    "cumulativeReturn": -0.2088549169901368,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5370390403758916,
+    "annualizedVolatility": 0.5496827743051694,
     "downsideDeviation": 0.3396120310534046,
-    "betaVsBenchmark": 2.449,
-    "lastClose": 123.27999877929688
+    "betaVsBenchmark": 2.499,
+    "lastClose": 137.77000427246094
   },
   "priceSeries": [
-    {
-      "date": "2025-12-17",
-      "close": 170.94000244140625
-    },
     {
       "date": "2025-12-18",
       "close": 174.13999938964844
@@ -1013,79 +1009,83 @@
     {
       "date": "2026-12-16",
       "close": 123.27999877929688
+    },
+    {
+      "date": "2026-12-17",
+      "close": 137.77000427246094
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate",
-        "url": "https://finance.yahoo.com/markets/article/lutnick-to-tout-augmented-and-enhanced-export-controls-in-opening-remarks-to-the-senate-122659946.html",
+        "title": "The stock market just staged a monster rally. Don't believe the hype",
+        "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
         "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.4885253310203552
+      },
+      {
+        "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+        "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.8662897944450378
+      },
+      {
+        "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+        "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.7635069489479065
+      },
+      {
+        "title": "The AI trade is back as funding fears ease",
+        "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6445053815841675
+      },
+      {
+        "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
+        "publisher": "Investor's Business Daily",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9634761214256287
+      },
+      {
+        "title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
+        "url": "https://www.fool.com/investing/2026/12/18/could-your-nvidia-investment-double-by-the-end-of-2027-here-s-what-wall-street-thinks/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9126200079917908
+      },
+      {
+        "title": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114438493.html",
+        "publisher": "MT Newswires",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8661266565322876
+      },
+      {
+        "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
+        "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
+        "publisher": "Euronews",
         "sentiment": "negative",
-        "sentimentScore": 0.8776260018348694
+        "sentimentScore": 0.44757574796676636
       },
       {
-        "title": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
-        "url": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7994499802589417
-      },
-      {
-        "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
-        "url": "https://finance.yahoo.com/video/why-wall-street-cant-fund-120000478.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.87311190366745
+        "sentimentScore": 0.905484139919281
       },
       {
-        "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-        "publisher": "Yahoo Finance",
+        "title": "Latest News In AI Chips - Boosting Vehicle AI Performance With Cerence And NVIDIA Technology",
+        "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.768064558506012
-      },
-      {
-        "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
-        "url": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-anti-110000618.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9359968900680542
-      },
-      {
-        "title": "Nvidia stock got cut in half \u2014 and the bond market saw it coming: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5738469362258911
-      },
-      {
-        "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-        "url": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6862345337867737
-      },
-      {
-        "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
-        "url": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.5288748145103455
-      },
-      {
-        "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
-        "url": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6469385623931885
-      },
-      {
-        "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
-        "url": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9065874218940735
+        "sentimentScore": 0.9441956281661987
       }
     ],
     "sentimentSummary": {

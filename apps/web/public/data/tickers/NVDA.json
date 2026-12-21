@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-18T12:05:55Z",
+  "asOf": "2026-12-21T14:27:12Z",
   "metrics": {
-    "cumulativeReturn": -0.2088549169901368,
+    "cumulativeReturn": -0.21973591394781766,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5496827743051694,
+    "annualizedVolatility": 0.5488244729127846,
     "downsideDeviation": 0.3396120310534046,
-    "betaVsBenchmark": 2.499,
-    "lastClose": 137.77000427246094
+    "betaVsBenchmark": 2.492,
+    "lastClose": 141.22000122070312
   },
   "priceSeries": [
-    {
-      "date": "2025-12-18",
-      "close": 174.13999938964844
-    },
     {
       "date": "2025-12-19",
       "close": 180.99000549316406
@@ -1013,90 +1009,94 @@
     {
       "date": "2026-12-17",
       "close": 137.77000427246094
+    },
+    {
+      "date": "2026-12-18",
+      "close": 141.22000122070312
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "The stock market just staged a monster rally. Don't believe the hype",
-        "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
+        "title": "Senate passes bill tightening chip export controls: What to know",
+        "url": "https://finance.yahoo.com/video/senate-passes-bill-tightening-chip-export-controls-what-to-know-141744559.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.9043956398963928
+      },
+      {
+        "title": "Futures rise as Nvidia and Alphabet fuel Tech rally",
+        "url": "https://finance.yahoo.com/video/futures-rise-as-nvidia-and-alphabet-fuel-tech-rally-135543929.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "negative",
+        "sentimentScore": 0.7133553624153137
+      },
+      {
+        "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.8472591042518616
+      },
+      {
+        "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
+        "url": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.4885253310203552
+        "sentimentScore": 0.9386817216873169
       },
       {
-        "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-        "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Export controls are the new hottest issue in AI: What to watch this week",
+        "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.8662897944450378
+        "sentimentScore": 0.9230054616928101
       },
       {
-        "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-        "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.7635069489479065
+        "sentimentScore": 0.8384871482849121
       },
       {
-        "title": "The AI trade is back as funding fears ease",
-        "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6445053815841675
-      },
-      {
-        "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
-        "publisher": "Investor's Business Daily",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9634761214256287
-      },
-      {
-        "title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
-        "url": "https://www.fool.com/investing/2026/12/18/could-your-nvidia-investment-double-by-the-end-of-2027-here-s-what-wall-street-thinks/",
-        "publisher": "Motley Fool",
+        "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
+        "url": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9126200079917908
+        "sentimentScore": 0.933064877986908
       },
       {
-        "title": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114438493.html",
-        "publisher": "MT Newswires",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8661266565322876
-      },
-      {
-        "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
-        "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
-        "publisher": "Euronews",
+        "title": "Senate passes chip export control legislation, sends package to House",
+        "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "negative",
-        "sentimentScore": 0.44757574796676636
+        "sentimentScore": 0.5809262990951538
       },
       {
-        "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/",
-        "publisher": "Motley Fool",
+        "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+        "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8349512219429016
+      },
+      {
+        "title": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-48-9-141627784.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "positive",
-        "sentimentScore": 0.905484139919281
-      },
-      {
-        "title": "Latest News In AI Chips - Boosting Vehicle AI Performance With Cerence And NVIDIA Technology",
-        "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-boosting-113733129.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9441956281661987
+        "sentimentScore": 0.9248719215393066
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 4,
+        "positive": 6,
+        "neutral": 2,
         "negative": 2
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.4,
+        "positive": 0.6,
+        "neutral": 0.2,
         "negative": 0.2
       },
       "total": 10

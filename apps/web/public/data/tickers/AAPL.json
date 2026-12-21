@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-18T12:05:53Z",
+  "asOf": "2026-12-21T14:27:12Z",
   "metrics": {
-    "cumulativeReturn": 0.2077225762804904,
+    "cumulativeReturn": 0.23418713484593856,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.2530490066308312,
+    "annualizedVolatility": 0.25441349769009597,
     "downsideDeviation": 0.1743137435667057,
-    "betaVsBenchmark": 0.565,
-    "lastClose": 328.7300109863281
+    "betaVsBenchmark": 0.574,
+    "lastClose": 337.760009765625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-18",
-      "close": 272.19000244140625
-    },
     {
       "date": "2025-12-19",
       "close": 273.6700134277344
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-17",
       "close": 328.7300109863281
+    },
+    {
+      "date": "2026-12-18",
+      "close": 337.760009765625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Forget Sandisk. Micron Has Apple in Its Corner.",
-        "url": "https://247wallst.com/investing/2026/12/18/forget-sandisk-micron-has-apple-in-its-corner/",
+        "title": "Micron Made More Than Apple and Google Last Quarter, and It Wasn\u2019t Even Close",
+        "url": "https://247wallst.com/investing/2026/12/21/micron-made-more-than-apple-and-google-last-quarter-and-it-wasnt-even-close/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.7561485171318054
+        "sentimentScore": 0.8328907489776611
       },
       {
-        "title": "The stock market just staged a monster rally. Don't believe the hype",
-        "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
+        "title": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+        "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.5183647871017456
+      },
+      {
+        "title": "Google\u2019s Cloud Business Could Change How Investors Value Alphabet",
+        "url": "https://247wallst.com/investing/2026/12/21/googles-cloud-business-could-change-how-investors-value-alphabet/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8168854117393494
+      },
+      {
+        "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.4885253310203552
+        "sentiment": "positive",
+        "sentimentScore": 0.8472591042518616
       },
       {
-        "title": "AI Rebound Lifts Asian Stock Markets",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/ai-rebound-lifts-asian-stock-104854526.html",
-        "publisher": "MT Newswires",
-        "sentiment": "neutral",
-        "sentimentScore": 0.47544339299201965
+        "title": "Yorkville Ives picks five tech stocks for 2027",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103898/yorkville-ives-picks-five-tech-stocks-for-2027-1103898.html",
+        "publisher": "Proactive",
+        "sentiment": "positive",
+        "sentimentScore": 0.9140879511833191
       },
       {
-        "title": "Qualcomm Is the Real Loser in Apple\u2019s $8.5 Billion Micron Deal \u201cFor Its Own 5G Modems\u201d",
-        "url": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.926146388053894
+        "title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement",
+        "url": "https://www.independent.co.uk/tech/apple-lawsuit-iphone-settlement-claim-form-b3106204.html",
+        "publisher": "The Independent",
+        "sentiment": "positive",
+        "sentimentScore": 0.9266496300697327
       },
       {
-        "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks",
-        "url": "https://www.fool.com/investing/2026/12/18/warren-buffett-successor-greg-abel-set-to-enter-2027-with-47-berkshire-hathaway-portfolio-in-3-stocks/",
+        "title": "Stock markets firmer on AI recovery",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+        "publisher": "AFP",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6578444242477417
+      },
+      {
+        "title": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
+        "url": "https://247wallst.com/videos/early-netflix-investor-believes-this-9-healthcare-stock-could-10x/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.5608875751495361
+      },
+      {
+        "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
+        "url": "https://www.fool.com/investing/2026/12/21/predict-taiwan-semiconductor-tsmc-stock-price-at-end-2027/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9455657005310059
+        "sentimentScore": 0.9439001679420471
       },
       {
-        "title": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
-        "url": "https://uk.finance.yahoo.com/news/bank-led-coalition-backs-cma-092500943.html",
-        "publisher": "Sky News",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6808763742446899
-      },
-      {
-        "title": "\u201cThree Earnings Seasons of Amazing Earnings\u201d Went Unrewarded, per Mike Santoli. Micron\u2019s Beat Tonight May Not Be Enough",
-        "url": "https://www.tikr.com/blog/three-earnings-seasons-of-amazing-earnings-went-unrewarded-per-mike-santoli-microns-beat-tonight-may-not-be-enough?ref=yahoofinance&tlnk=yf-261218-359f3p88",
-        "publisher": "TIKR",
+        "title": "Apple Stock in 10 Years: Here's the Price I Think It Reaches",
+        "url": "https://www.fool.com/investing/2026/12/21/apple-stock-in-10-years-here-s-the-price-i-think-it-reaches/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7535067200660706
-      },
-      {
-        "title": "Micron stock falls despite handily topping estimates amid high expectations",
-        "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8755455613136292
-      },
-      {
-        "title": "Oracle, Micron Results Boost AI Sentiment \u2014 Nvidia Still Under Scanner As More CEO Affairs Come To Light",
-        "url": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-boost-ai-sentiment-nvidia-still-under-scanner-as-more-ceo-affairs-come-to-light/cNdd17kRaPq",
-        "publisher": "Stocktwits",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7411271333694458
-      },
-      {
-        "title": "Apple Emerged As The Unexpected Big Tech Winner \u2014 It Now Has Big Plans For 2027",
-        "url": "https://stocktwits.com/news-articles/markets/equity/apple-emerged-as-the-unexpected-big-tech-winner-it-now-has-big-plans-for-2027/cNdd0W6RaPY",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.7544953227043152
+        "sentimentScore": 0.9259825348854065
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 3,
-        "neutral": 6,
-        "negative": 1
+        "positive": 9,
+        "neutral": 1,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.3,
-        "neutral": 0.6,
-        "negative": 0.1
+        "positive": 0.9,
+        "neutral": 0.1,
+        "negative": 0.0
       },
       "total": 10
     }

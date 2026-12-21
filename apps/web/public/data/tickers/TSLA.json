@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-18T12:05:55Z",
+  "asOf": "2026-12-21T14:27:13Z",
   "metrics": {
-    "cumulativeReturn": -0.22206590690815897,
+    "cumulativeReturn": -0.18260603367765604,
     "maxDrawdown": -0.38960161926179715,
-    "annualizedVolatility": 0.48296771065714,
-    "downsideDeviation": 0.3530035433676508,
-    "betaVsBenchmark": 1.982,
-    "lastClose": 376.0299987792969
+    "annualizedVolatility": 0.4852053306343425,
+    "downsideDeviation": 0.35297476789781124,
+    "betaVsBenchmark": 1.996,
+    "lastClose": 393.3299865722656
   },
   "priceSeries": [
-    {
-      "date": "2025-12-18",
-      "close": 483.3699951171875
-    },
     {
       "date": "2025-12-19",
       "close": 481.20001220703125
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-17",
       "close": 376.0299987792969
+    },
+    {
+      "date": "2026-12-18",
+      "close": 393.3299865722656
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Should Uber (UBER) Stock Worry About Cheaper Robotaxis And New Legal Risks?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-worry-cheaper-110847391.html",
-        "publisher": "Simply Wall St.",
+        "title": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+        "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.6670567393302917
+        "sentimentScore": 0.5183659195899963
       },
       {
-        "title": "Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer",
-        "url": "https://www.trefis.com/stock/tsla/articles/636172/congress-just-voted-to-ban-chinese-cars-tesla-has-21-billion-riding-on-china-s-answer/2026-12-18",
+        "title": "Wall St set to open higher as megacaps, AI stocks fuel year-end rally hopes",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+        "publisher": "Reuters",
+        "sentiment": "negative",
+        "sentimentScore": 0.8465018272399902
+      },
+      {
+        "title": "What Must Be True To Buy Tesla Stock Now?",
+        "url": "https://www.trefis.com/stock/tsla/articles/637036/what-must-be-true-to-buy-tesla-stock-now/2026-12-21",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8701532483100891
+        "sentimentScore": 0.9315264225006104
       },
       {
-        "title": "Electric Vehicles Today - Charging Networks Drive Future Growth in Clean Transportation",
-        "url": "https://finance.yahoo.com/energy/articles/electric-vehicles-today-charging-networks-104753001.html",
+        "title": "Elon Musk spent an entire lunch telling Charlie Munger why BYD would fail. That same day, Munger doubled his bet",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-spent-entire-lunch-120000774.html",
+        "publisher": "Moneywise",
+        "sentiment": "positive",
+        "sentimentScore": 0.7251375317573547
+      },
+      {
+        "title": "Why Did Rivian Stock Jump?",
+        "url": "https://www.trefis.com/stock/rivn/articles/637150/why-did-rivian-stock-jump/2026-12-21",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.827477216720581
+      },
+      {
+        "title": "Ride-Hailing Goes \u201cFrom 1% of Rides to 30%\u201d in 10 to 15 Years, per Jason Calacanis. That\u2019s Great News for Uber",
+        "url": "https://www.tikr.com/blog/ride-hailing-goes-from-1-of-rides-to-30-in-10-to-15-years-per-jason-calacanis-thats-great-news-for-uber?ref=yahoofinance&tlnk=yf-261221-qpm3j7cf",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.576903760433197
+      },
+      {
+        "title": "\u2018Bull Markets Die From Too Much Supply,\u2019 Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
+        "url": "https://247wallst.com/investing/2026/12/21/bull-markets-die-from-too-much-supply-jim-cramer-warned-anthropic-joins-the-nasdaq-100-today-with-about-1-billion-more-shares-free-to-sell-by-feb-2/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8387051224708557
+      },
+      {
+        "title": "Electric Vehicles Update - Australia's Charging Infrastructure Poised for Major Expansion",
+        "url": "https://finance.yahoo.com/energy/articles/electric-vehicles-australias-charging-infrastructure-103930893.html",
         "publisher": "Simply Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.6511838436126709
+        "sentimentScore": 0.9159178137779236
       },
       {
-        "title": "Eric Trump Likens His Approach to Elon Musk\u2019s, Shrugs Off American Bitcoin\u2019s Nearly $1 Billion Wipeout",
-        "url": "https://finance.yahoo.com/markets/crypto/articles/eric-trump-likens-approach-elon-104506900.html",
-        "publisher": "Benzinga",
+        "title": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
+        "url": "https://247wallst.com/videos/early-netflix-investor-believes-this-9-healthcare-stock-could-10x/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.7979787588119507
+        "sentimentScore": 0.5608880519866943
       },
       {
-        "title": "South Korea to introduce tax credits supporting the domestic EV industry",
-        "url": "https://www.just-auto.com/news/south-korea-to-introduce-tax-credits-supporting-the-domestic-ev-industry/",
-        "publisher": "Just Auto",
-        "sentiment": "negative",
-        "sentimentScore": 0.6618555784225464
-      },
-      {
-        "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
-        "url": "https://www.fool.com/investing/2026/12/18/tesla-robotaxi-fleet-passed-1500-cars-how-many-needs-justify-stock-price/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9329295754432678
-      },
-      {
-        "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
-        "url": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8596072196960449
-      },
-      {
-        "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
-        "url": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8441548347473145
-      },
-      {
-        "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
-        "url": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/",
-        "publisher": "Motley Fool",
+        "title": "Retail Therapy \u2014 Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
+        "url": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-karmax-tesla-funko-rally-petco-stellantis-lennar-stocks-lead-the-declines/cNdQc8QRa3i",
+        "publisher": "Stocktwits",
         "sentiment": "neutral",
-        "sentimentScore": 0.9695499539375305
-      },
-      {
-        "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
-        "url": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional",
-        "publisher": "TheStreet",
-        "sentiment": "positive",
-        "sentimentScore": 0.9381324648857117
+        "sentimentScore": 0.9591397047042847
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
+        "positive": 6,
         "neutral": 1,
-        "negative": 2
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.7,
+        "positive": 0.6,
         "neutral": 0.1,
-        "negative": 0.2
+        "negative": 0.3
       },
       "total": 10
     }

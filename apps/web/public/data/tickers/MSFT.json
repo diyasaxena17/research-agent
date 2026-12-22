@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-21T14:27:12Z",
+  "asOf": "2026-12-22T13:36:32Z",
   "metrics": {
-    "cumulativeReturn": -0.06949707482314316,
+    "cumulativeReturn": -0.05394704886934487,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.3528761066437731,
-    "downsideDeviation": 0.2290852872537515,
-    "betaVsBenchmark": 0.974,
-    "lastClose": 452.1499938964844
+    "annualizedVolatility": 0.3531769618280574,
+    "downsideDeviation": 0.22907596947063216,
+    "betaVsBenchmark": 0.978,
+    "lastClose": 458.760009765625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-19",
-      "close": 485.9200134277344
-    },
     {
       "date": "2025-12-22",
       "close": 484.9200134277344
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-18",
       "close": 452.1499938964844
+    },
+    {
+      "date": "2026-12-21",
+      "close": 458.760009765625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html",
+        "title": "Big Tech's AI spending kept growing this year: Chart",
+        "url": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8472591042518616
+        "sentiment": "negative",
+        "sentimentScore": 0.6221985816955566
       },
       {
-        "title": "Microsoft (MSFT) Backs UK Grid Fees For Data Centres",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-backs-uk-grid-140801163.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.5069396495819092
-      },
-      {
-        "title": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
-        "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/",
+        "title": "Palo Alto, Okta and Fortinet Stocks Are All on Pace for Their Best Years Ever",
+        "url": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/",
         "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.5183647871017456
+        "sentiment": "negative",
+        "sentimentScore": 0.9096342325210571
       },
       {
-        "title": "Forget Microsoft: Cloudflare Has More to Lose From OpenAI\u2019s Tougher Lenders",
-        "url": "https://www.tikr.com/blog/forget-microsoft-cloudflare-has-more-to-lose-from-openais-tougher-lenders?ref=yahoofinance&tlnk=yf-261221-j3jwgf5v",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8186343908309937
-      },
-      {
-        "title": "Can Oracle Stock Hit $170?",
-        "url": "https://www.trefis.com/stock/orcl/articles/637057/can-oracle-stock-hit-170/2026-12-21",
+        "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+        "url": "https://www.trefis.com/stock/aapl/articles/637434/why-apple-stock-beat-nvidia-and-microsoft-and-what-comes-next/2026-12-22",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8953527212142944
+        "sentimentScore": 0.8864212036132812
       },
       {
-        "title": "Microsoft Backs OpenAI and Anthropic as Nadella Warns AI Could Cost Everyone More for Cybersecurity",
-        "url": "https://247wallst.com/investing/2026/12/21/microsoft-backs-openai-and-anthropic-as-nadella-warns-ai-could-cost-everyone-more-for-cybersecurity/",
+        "title": "Nvidia Stock: Bargain or Governance Trap?",
+        "url": "https://www.trefis.com/stock/nvda/articles/637441/nvidia-stock-bargain-or-governance-trap/2026-12-22",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.6792977452278137
+      },
+      {
+        "title": "Latest News In Cloud AI - Golden Sun Boosts AI Growth With $30M Investment",
+        "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-cloud-ai-golden-123743910.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9485166072845459
+      },
+      {
+        "title": "Oracle Is Up 28% in About a Week. Can It Get Back to $170?",
+        "url": "https://247wallst.com/investing/2026/12/22/oracle-is-up-28-in-about-a-week-can-it-get-back-to-170/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.7740198969841003
+      },
+      {
+        "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
+        "url": "https://247wallst.com/investing/2026/12/22/microsoft-investors-lost-10-in-a-month-one-analyst-predicts-a-57-surge-from-here/",
         "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.9442866444587708
+        "sentimentScore": 0.8133857250213623
       },
       {
-        "title": "Every Big AI Lab but OpenAI Is \u201cNow Public,\u201d per Elad Gil. OpenAI\u2019s Tougher Lenders Are Microsoft\u2019s Problem",
-        "url": "https://www.tikr.com/blog/every-big-ai-lab-but-openai-is-now-public-per-elad-gil-openais-tougher-lenders-are-microsofts-problem?ref=yahoofinance&tlnk=yf-261221-rq6582hg",
+        "title": "GitHub Runs \u201cOver 20 Frontier Models.\u201d Microsoft\u2019s Developer Business Doesn\u2019t Need OpenAI to Win",
+        "url": "https://www.tikr.com/blog/github-runs-over-20-frontier-models-microsofts-developer-business-doesnt-need-openai-to-win?ref=yahoofinance&tlnk=yf-261222-c5mxmj9j",
         "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.509890615940094
+        "sentimentScore": 0.7888671159744263
       },
       {
-        "title": "Should Wealthy Seniors Lose Some Social Security? Scott Galloway Says It Could Save Up to $300 Billion",
-        "url": "https://finance.yahoo.com/economy/policy/articles/wealthy-seniors-lose-social-security-130007493.html",
-        "publisher": "Benzinga",
-        "sentiment": "positive",
-        "sentimentScore": 0.645028293132782
+        "title": "Anthropic blocks AI research on Claude, but not for itself",
+        "url": "https://finance.yahoo.com/video/anthropic-blocks-ai-research-claude-120000396.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8142632246017456
       },
       {
-        "title": "Amazon\u2019s Retail Business Could Be Hiding a Much More Valuable Stock Story",
-        "url": "https://247wallst.com/investing/2026/12/21/amazons-retail-business-could-be-hiding-a-much-more-valuable-stock-story/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.6013813018798828
-      },
-      {
-        "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
-        "url": "https://finance.yahoo.com/energy/articles/ai-giants-rushing-recruit-energy-113013544.html",
-        "publisher": "Bloomberg",
-        "sentiment": "negative",
-        "sentimentScore": 0.5962550044059753
+        "title": "7 Big Funds Bought Akamai. It\u2019s 28% Below Its High. Bargain or Trap?",
+        "url": "https://www.tikr.com/blog/7-big-funds-bought-akamai-its-34-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261222-v4xvj87f",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6634672284126282
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 2,
-        "negative": 1
+        "positive": 3,
+        "neutral": 3,
+        "negative": 4
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.2,
-        "negative": 0.1
+        "positive": 0.3,
+        "neutral": 0.3,
+        "negative": 0.4
       },
       "total": 10
     }

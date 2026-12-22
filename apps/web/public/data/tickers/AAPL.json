@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-21T14:27:12Z",
+  "asOf": "2026-12-22T13:36:31Z",
   "metrics": {
-    "cumulativeReturn": 0.23418713484593856,
+    "cumulativeReturn": 0.2621692741812416,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.25441349769009597,
-    "downsideDeviation": 0.1743137435667057,
-    "betaVsBenchmark": 0.574,
-    "lastClose": 337.760009765625
+    "annualizedVolatility": 0.25444414884236527,
+    "downsideDeviation": 0.17403208241588802,
+    "betaVsBenchmark": 0.579,
+    "lastClose": 342.010009765625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-19",
-      "close": 273.6700134277344
-    },
     {
       "date": "2025-12-22",
       "close": 270.9700012207031
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-18",
       "close": 337.760009765625
+    },
+    {
+      "date": "2026-12-21",
+      "close": 342.010009765625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Micron Made More Than Apple and Google Last Quarter, and It Wasn\u2019t Even Close",
-        "url": "https://247wallst.com/investing/2026/12/21/micron-made-more-than-apple-and-google-last-quarter-and-it-wasnt-even-close/",
-        "publisher": "24/7 Wall St.",
+        "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+        "url": "https://www.trefis.com/stock/aapl/articles/637434/why-apple-stock-beat-nvidia-and-microsoft-and-what-comes-next/2026-12-22",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8328907489776611
+        "sentimentScore": 0.8864212036132812
       },
       {
-        "title": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
-        "url": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.5183647871017456
+        "title": "Latest News In Cloud AI - Golden Sun Boosts AI Growth With $30M Investment",
+        "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-cloud-ai-golden-123743910.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9485165476799011
       },
       {
-        "title": "Google\u2019s Cloud Business Could Change How Investors Value Alphabet",
-        "url": "https://247wallst.com/investing/2026/12/21/googles-cloud-business-could-change-how-investors-value-alphabet/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8168854117393494
-      },
-      {
-        "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8472591042518616
-      },
-      {
-        "title": "Yorkville Ives picks five tech stocks for 2027",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103898/yorkville-ives-picks-five-tech-stocks-for-2027-1103898.html",
-        "publisher": "Proactive",
-        "sentiment": "positive",
-        "sentimentScore": 0.9140879511833191
-      },
-      {
-        "title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement",
-        "url": "https://www.independent.co.uk/tech/apple-lawsuit-iphone-settlement-claim-form-b3106204.html",
-        "publisher": "The Independent",
-        "sentiment": "positive",
-        "sentimentScore": 0.9266496300697327
-      },
-      {
-        "title": "Stock markets firmer on AI recovery",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
-        "publisher": "AFP",
+        "title": "Could Dell Stock Fall 40% Again?",
+        "url": "https://www.trefis.com/stock/dell/articles/637516/could-dell-stock-fall-40-again/2026-12-22",
+        "publisher": "Trefis",
         "sentiment": "neutral",
-        "sentimentScore": 0.6578444242477417
+        "sentimentScore": 0.938373863697052
       },
       {
-        "title": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
-        "url": "https://247wallst.com/videos/early-netflix-investor-believes-this-9-healthcare-stock-could-10x/",
-        "publisher": "24/7 Wall St.",
+        "title": "\u201cNobody Really Is Buying\u201d Vision Pro, per Mark Gurman. Apple\u2019s Wearables Line Needs Its Next Hit From Glasses",
+        "url": "https://www.tikr.com/blog/nobody-really-is-buying-vision-pro-per-mark-gurman-apples-wearables-line-needs-its-next-hit-from-glasses?ref=yahoofinance&tlnk=yf-261222-5f47jgfv",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.5608875751495361
+        "sentimentScore": 0.8525505661964417
       },
       {
-        "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/21/predict-taiwan-semiconductor-tsmc-stock-price-at-end-2027/",
+        "title": "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
+        "url": "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22",
+        "publisher": "Trefis",
+        "sentiment": "negative",
+        "sentimentScore": 0.5832131505012512
+      },
+      {
+        "title": "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
+        "url": "https://www.fool.com/investing/2026/12/22/1-magnificent-seven-stock-to-buy-confidently-in-2027-and-2-to-avoid/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9439001679420471
+        "sentimentScore": 0.9178692698478699
       },
       {
-        "title": "Apple Stock in 10 Years: Here's the Price I Think It Reaches",
-        "url": "https://www.fool.com/investing/2026/12/21/apple-stock-in-10-years-here-s-the-price-i-think-it-reaches/",
+        "title": "Should You Buy the Best-Performing Magnificent Seven Stock of 2026?",
+        "url": "https://www.fool.com/investing/2026/12/22/should-you-buy-the-best-performing-magnificent-seven-stock-of-2026/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9259825348854065
+        "sentimentScore": 0.9108839631080627
+      },
+      {
+        "title": "Trump Signals the US-China Trade Deal Expiring Jan. 10 Could Be Extended. That Lifts a Risk Off Alibaba and PDD",
+        "url": "https://www.tikr.com/blog/trump-signals-the-us-china-trade-deal-expiring-jan-10-could-be-extended-that-lifts-a-risk-off-alibaba-and-pdd?ref=yahoofinance&tlnk=yf-261222-38gf334q",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.5197655558586121
+      },
+      {
+        "title": "Trump: \u201cYou Do Business in India, There\u2019s No More Tariffs.\u201d What About Apple\u2019s iPhones?",
+        "url": "https://www.tikr.com/blog/trump-you-do-business-in-india-theres-no-more-tariffs-what-about-apples-iphones?ref=yahoofinance&tlnk=yf-261222-p4p9rqxh",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9363768696784973
+      },
+      {
+        "title": "Michael Burry Vs. Steve Eisman \u2014 The \u2018Big Short\u2019 Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R",
+        "publisher": "Stocktwits",
+        "sentiment": "positive",
+        "sentimentScore": 0.8255918622016907
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 9,
+        "positive": 6,
         "neutral": 1,
-        "negative": 0
+        "negative": 3
       },
       "ratios": {
-        "positive": 0.9,
+        "positive": 0.6,
         "neutral": 0.1,
-        "negative": 0.0
+        "negative": 0.3
       },
       "total": 10
     }

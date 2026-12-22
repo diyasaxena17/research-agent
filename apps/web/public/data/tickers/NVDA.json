@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-21T14:27:12Z",
+  "asOf": "2026-12-22T13:36:33Z",
   "metrics": {
-    "cumulativeReturn": -0.21973591394781766,
+    "cumulativeReturn": -0.23000707408383303,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5488244729127846,
+    "annualizedVolatility": 0.5486103130361132,
     "downsideDeviation": 0.3396120310534046,
-    "betaVsBenchmark": 2.492,
-    "lastClose": 141.22000122070312
+    "betaVsBenchmark": 2.489,
+    "lastClose": 141.44000244140625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-19",
-      "close": 180.99000549316406
-    },
     {
       "date": "2025-12-22",
       "close": 183.69000244140625
@@ -1013,90 +1009,94 @@
     {
       "date": "2026-12-18",
       "close": 141.22000122070312
+    },
+    {
+      "date": "2026-12-21",
+      "close": 141.44000244140625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Senate passes bill tightening chip export controls: What to know",
-        "url": "https://finance.yahoo.com/video/senate-passes-bill-tightening-chip-export-controls-what-to-know-141744559.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9043956398963928
-      },
-      {
-        "title": "Futures rise as Nvidia and Alphabet fuel Tech rally",
-        "url": "https://finance.yahoo.com/video/futures-rise-as-nvidia-and-alphabet-fuel-tech-rally-135543929.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "negative",
-        "sentimentScore": 0.7133553624153137
-      },
-      {
-        "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8472591042518616
-      },
-      {
-        "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
-        "url": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html",
+        "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
         "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9386817216873169
+        "sentimentScore": 0.9606773853302002
       },
       {
-        "title": "Export controls are the new hottest issue in AI: What to watch this week",
-        "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9230054616928101
-      },
-      {
-        "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8384871482849121
-      },
-      {
-        "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
-        "url": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.933064877986908
-      },
-      {
-        "title": "Senate passes chip export control legislation, sends package to House",
-        "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+        "title": "AI backlash is going mainstream \u2014 and things are actually getting done",
+        "url": "https://finance.yahoo.com/technology/article/ai-backlash-is-going-mainstream--and-things-are-actually-getting-done-110000610.html",
         "publisher": "Yahoo Finance",
         "sentiment": "negative",
-        "sentimentScore": 0.5809262990951538
+        "sentimentScore": 0.6669292449951172
       },
       {
-        "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-        "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
+        "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8349512219429016
+        "sentiment": "positive",
+        "sentimentScore": 0.383078008890152
       },
       {
-        "title": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-48-9-141627784.html",
-        "publisher": "GuruFocus.com",
+        "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
+        "url": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9248719215393066
+        "sentimentScore": 0.7915629148483276
+      },
+      {
+        "title": "\"The Economist\" Just Proclaimed the Death of Bitcoin. Once Again, Reports of Bitcoin's Death Have Been Greatly Exaggerated.",
+        "url": "https://www.fool.com/investing/2026/12/22/the-economist-just-proclaimed-the-death-of-bitcoin-once-again-reports-of-bitcoin-s-death-have-been-greatly-exaggerated/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.5084742307662964
+      },
+      {
+        "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+        "url": "https://www.trefis.com/stock/aapl/articles/637434/why-apple-stock-beat-nvidia-and-microsoft-and-what-comes-next/2026-12-22",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.8864212036132812
+      },
+      {
+        "title": "3 AI Beneficiaries With Big Buyback Plans and Something to Prove",
+        "url": "https://www.marketbeat.com/articles/3-ai-beneficiaries-with-big-buyback-plans-and-something-to-prove/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "publisher": "MarketBeat",
+        "sentiment": "positive",
+        "sentimentScore": 0.7255679368972778
+      },
+      {
+        "title": "Alibaba Group Holding (BABA) Commits To More Than 2 Million AI Chips",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-group-holding-baba-commits-130930541.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.5785031318664551
+      },
+      {
+        "title": "Nvidia, Amazon and Anthropic Are All Hiring Their Own Energy Traders Now",
+        "url": "https://247wallst.com/investing/2026/12/22/nvidia-amazon-and-anthropic-are-all-hiring-their-own-energy-traders-now/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9267482161521912
+      },
+      {
+        "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
+        "url": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "negative",
+        "sentimentScore": 0.7010359764099121
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 2,
+        "positive": 7,
+        "neutral": 1,
         "negative": 2
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.2,
+        "positive": 0.7,
+        "neutral": 0.1,
         "negative": 0.2
       },
       "total": 10

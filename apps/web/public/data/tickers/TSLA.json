@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-22T13:36:33Z",
+  "asOf": "2026-12-23T13:13:23Z",
   "metrics": {
-    "cumulativeReturn": -0.19886235806404173,
-    "maxDrawdown": -0.38960161926179715,
-    "annualizedVolatility": 0.48495563019766974,
-    "downsideDeviation": 0.3530043378055534,
-    "betaVsBenchmark": 1.992,
+    "cumulativeReturn": -0.19363207324822151,
+    "maxDrawdown": -0.385616589455107,
+    "annualizedVolatility": 0.48589370710527224,
+    "downsideDeviation": 0.3536522791495609,
+    "betaVsBenchmark": 1.995,
     "lastClose": 391.5400085449219
   },
   "priceSeries": [
-    {
-      "date": "2025-12-22",
-      "close": 488.7300109863281
-    },
     {
       "date": "2025-12-23",
       "close": 485.55999755859375
@@ -1018,86 +1014,86 @@
   "news": {
     "headlines": [
       {
-        "title": "Tesla: 3 wild events that defined an eventful 2026",
-        "url": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html",
+        "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+        "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9230164289474487
+        "sentimentScore": 0.3864665925502777
       },
       {
-        "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
-        "url": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "negative",
-        "sentimentScore": 0.7010359764099121
-      },
-      {
-        "title": "Uber Keeps Sliding: Why Rosenblatt Still Sees 57% Upside",
-        "url": "https://www.tikr.com/blog/uber-keeps-sliding-why-rosenblatt-still-sees-57-upside?ref=yahoofinance&tlnk=yf-261222-8mcg4c6x",
-        "publisher": "TIKR",
+        "title": "Tesla Has Never Delivered 500,000 Cars in a Quarter. Is That About to Change?",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64399707/tesla-q4-deliveries-500000?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+        "publisher": "Benzinga Prediction Markets",
         "sentiment": "positive",
-        "sentimentScore": 0.7081304788589478
+        "sentimentScore": 0.8924484252929688
       },
       {
-        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 7.",
-        "url": "https://www.fool.com/investing/2026/12/22/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-7/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8819467425346375
-      },
-      {
-        "title": "Rivian Soars 16% in a Week as Goldman Sachs Sees Global Auto Profits Up 20% in 2027",
-        "url": "https://www.tikr.com/blog/rivian-soars-16-in-a-week-as-goldman-sachs-sees-global-auto-profits-up-20-in-2027?ref=yahoofinance&tlnk=yf-261222-v4q4jx44",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.9496908783912659
-      },
-      {
-        "title": "This Week In Energy Transition - Eranovum Expands Renewable EV Charging Across Europe",
-        "url": "https://finance.yahoo.com/energy/articles/week-energy-transition-eranovum-expands-113703022.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.7376527190208435
-      },
-      {
-        "title": "Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22%",
-        "url": "https://www.trefis.com/stock/ant/articles/637284/anthropic-erased-its-index-jump-then-closed-down-4-spacex-fell-22-in-its-first-nasdaq-100/2026-12-22",
-        "publisher": "Trefis",
+        "title": "Bad News For Tesla Stock Investors",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bad-news-tesla-stock-investors-125902091.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.9661381840705872
+        "sentimentScore": 0.8722060322761536
       },
       {
-        "title": "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
-        "url": "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22",
-        "publisher": "Trefis",
+        "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
+        "publisher": "Investing.com",
         "sentiment": "negative",
-        "sentimentScore": 0.5832131505012512
+        "sentimentScore": 0.7863879799842834
       },
       {
-        "title": "We need to think about an economy without car-making",
-        "url": "https://financialpost.com/opinion/fp-comment/we-need-think-about-economy-without-car-making/",
-        "publisher": "Financial Post",
+        "title": "Cramer Wants SpaceX Stock in His Charitable Trust: \u201cFind a Way to Get This Thing In\u201d",
+        "url": "https://247wallst.com/investing/2026/12/23/cramer-wants-spacex-stock-in-his-charitable-trust-find-a-way-to-get-this-thing-in/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8875176906585693
+        "sentimentScore": 0.8734844923019409
       },
       {
-        "title": "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
-        "url": "https://www.fool.com/investing/2026/12/22/1-magnificent-seven-stock-to-buy-confidently-in-2027-and-2-to-avoid/",
-        "publisher": "Motley Fool",
+        "title": "Electric Vehicles Update - AI Technologies Driving Innovations in Autonomous Driving and Robotics",
+        "url": "https://finance.yahoo.com/technology/ai/articles/electric-vehicles-ai-technologies-driving-123729382.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9178692698478699
+        "sentimentScore": 0.8197498321533203
+      },
+      {
+        "title": "Why Tesla Wants a German Robotics Supplier, and What Investors Still Don\u2019t Know",
+        "url": "https://247wallst.com/investing/2026/12/23/why-tesla-wants-a-german-robotics-supplier-and-what-investors-still-dont-know/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9022001028060913
+      },
+      {
+        "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Xerox, SpaceX to Open Higher",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113539674.html",
+        "publisher": "MT Newswires",
+        "sentiment": "negative",
+        "sentimentScore": 0.6410233378410339
+      },
+      {
+        "title": "Tesla Halts Cybercab Service Following Texas Crash",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-following-texas-111902045.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8998951315879822
+      },
+      {
+        "title": "The Zacks Analyst Blog Highlights Tesla, J&J XPeng and Li Auto",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-072600547.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.9141305088996887
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 1,
-        "negative": 4
+        "positive": 6,
+        "neutral": 2,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.1,
-        "negative": 0.4
+        "positive": 0.6,
+        "neutral": 0.2,
+        "negative": 0.2
       },
       "total": 10
     }

@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-22T13:36:33Z",
+  "asOf": "2026-12-23T13:13:22Z",
   "metrics": {
-    "cumulativeReturn": -0.23000707408383303,
+    "cumulativeReturn": -0.2524708132625413,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5486103130361132,
-    "downsideDeviation": 0.3396120310534046,
-    "betaVsBenchmark": 2.489,
+    "annualizedVolatility": 0.5488496342318322,
+    "downsideDeviation": 0.3402932996037971,
+    "betaVsBenchmark": 2.486,
     "lastClose": 141.44000244140625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-22",
-      "close": 183.69000244140625
-    },
     {
       "date": "2025-12-23",
       "close": 189.2100067138672
@@ -1018,74 +1014,74 @@
   "news": {
     "headlines": [
       {
-        "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+        "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
+        "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9606773853302002
+        "sentiment": "positive",
+        "sentimentScore": 0.9327554106712341
       },
       {
-        "title": "AI backlash is going mainstream \u2014 and things are actually getting done",
-        "url": "https://finance.yahoo.com/technology/article/ai-backlash-is-going-mainstream--and-things-are-actually-getting-done-110000610.html",
+        "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+        "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
         "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.9293972849845886
+      },
+      {
+        "title": "Wall Street weighs the fallout from new AI chip restrictions",
+        "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "positive",
+        "sentimentScore": 0.5159446597099304
+      },
+      {
+        "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch",
+        "url": "https://finance.yahoo.com/technology/article/dan-ives-sees-anthropic-stock-hitting-200-but-theres-a-catch-130948764.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.7340951561927795
+      },
+      {
+        "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
+        "publisher": "Investing.com",
         "sentiment": "negative",
-        "sentimentScore": 0.6669292449951172
+        "sentimentScore": 0.7863879799842834
       },
       {
-        "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.383078008890152
-      },
-      {
-        "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
-        "url": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.7915629148483276
-      },
-      {
-        "title": "\"The Economist\" Just Proclaimed the Death of Bitcoin. Once Again, Reports of Bitcoin's Death Have Been Greatly Exaggerated.",
-        "url": "https://www.fool.com/investing/2026/12/22/the-economist-just-proclaimed-the-death-of-bitcoin-once-again-reports-of-bitcoin-s-death-have-been-greatly-exaggerated/",
+        "title": "The Hidden Risk in Owning an S&P 500 ETF Right Now",
+        "url": "https://www.fool.com/investing/2026/12/23/the-hidden-risk-in-owning-an-sp-500-etf-right-now/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.5084742307662964
+        "sentimentScore": 0.9089457988739014
       },
       {
-        "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
-        "url": "https://www.trefis.com/stock/aapl/articles/637434/why-apple-stock-beat-nvidia-and-microsoft-and-what-comes-next/2026-12-22",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.8864212036132812
-      },
-      {
-        "title": "3 AI Beneficiaries With Big Buyback Plans and Something to Prove",
-        "url": "https://www.marketbeat.com/articles/3-ai-beneficiaries-with-big-buyback-plans-and-something-to-prove/?utm_source=yahoofinance&utm_medium=yahoofinance",
-        "publisher": "MarketBeat",
-        "sentiment": "positive",
-        "sentimentScore": 0.7255679368972778
-      },
-      {
-        "title": "Alibaba Group Holding (BABA) Commits To More Than 2 Million AI Chips",
-        "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-group-holding-baba-commits-130930541.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.5785031318664551
-      },
-      {
-        "title": "Nvidia, Amazon and Anthropic Are All Hiring Their Own Energy Traders Now",
-        "url": "https://247wallst.com/investing/2026/12/22/nvidia-amazon-and-anthropic-are-all-hiring-their-own-energy-traders-now/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9267482161521912
-      },
-      {
-        "title": "The stock market's Santa Claus rally could finally return after 3 years of coal",
-        "url": "https://finance.yahoo.com/markets/article/the-stock-markets-santa-claus-rally-could-finally-return-after-3-years-of-coal-130650670.html",
-        "publisher": "Yahoo Finance",
+        "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-spacex-reportedly-draw-closer-to-250-b-chip-deal-spcx-nvda-stocks-gain-premarket/cNdKNu3RaeK",
+        "publisher": "Stocktwits",
         "sentiment": "negative",
-        "sentimentScore": 0.7010359764099121
+        "sentimentScore": 0.9224908947944641
+      },
+      {
+        "title": "Taiwan Semiconductor is Down 25% Over 3 Months: Here\u2019s Why This Wall Street Team Predicts 190% Gains From Here",
+        "url": "https://247wallst.com/investing/2026/12/23/taiwan-semiconductor-is-down-25-over-3-months-heres-why-this-wall-street-team-predicts-190-gains-from-here/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9577582478523254
+      },
+      {
+        "title": "This AI Crypto Token Is Up 1,700% This Year. But Is It a Buy?",
+        "url": "https://www.fool.com/investing/2026/12/23/this-ai-crypto-token-is-up-1-700-this-year-but-is-it-a-buy/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.7725802659988403
+      },
+      {
+        "title": "The 1 Consumer Stock I'd Buy With $250 Even If the Market Fell 10% Tomorrow",
+        "url": "https://www.fool.com/investing/2026/12/23/1-consumer-stock-id-buy-with-250-even-if-market-fell-10-tomorrow/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.5670247077941895
       }
     ],
     "sentimentSummary": {

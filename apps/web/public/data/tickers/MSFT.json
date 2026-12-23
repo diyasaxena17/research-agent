@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-22T13:36:32Z",
+  "asOf": "2026-12-23T13:13:22Z",
   "metrics": {
-    "cumulativeReturn": -0.05394704886934487,
+    "cumulativeReturn": -0.05769743449878495,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.3531769618280574,
-    "downsideDeviation": 0.22907596947063216,
+    "annualizedVolatility": 0.35386570348723223,
+    "downsideDeviation": 0.22953550046300292,
     "betaVsBenchmark": 0.978,
     "lastClose": 458.760009765625
   },
   "priceSeries": [
-    {
-      "date": "2025-12-22",
-      "close": 484.9200134277344
-    },
     {
       "date": "2025-12-23",
       "close": 486.8500061035156
@@ -1018,86 +1014,86 @@
   "news": {
     "headlines": [
       {
-        "title": "Big Tech's AI spending kept growing this year: Chart",
-        "url": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html",
-        "publisher": "Yahoo Finance",
+        "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
+        "publisher": "Investing.com",
         "sentiment": "negative",
-        "sentimentScore": 0.6221985816955566
+        "sentimentScore": 0.7863881587982178
       },
       {
-        "title": "Palo Alto, Okta and Fortinet Stocks Are All on Pace for Their Best Years Ever",
-        "url": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9096342325210571
+        "title": "Microsoft CEO warns AI\u2019s advances risk a \u2018permanent tax\u2019 on businesses as they try to keep up with cybersecurity threats",
+        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-ai-advances-123000642.html",
+        "publisher": "Moneywise",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9194602966308594
       },
       {
-        "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
-        "url": "https://www.trefis.com/stock/aapl/articles/637434/why-apple-stock-beat-nvidia-and-microsoft-and-what-comes-next/2026-12-22",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.8864212036132812
-      },
-      {
-        "title": "Nvidia Stock: Bargain or Governance Trap?",
-        "url": "https://www.trefis.com/stock/nvda/articles/637441/nvidia-stock-bargain-or-governance-trap/2026-12-22",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.6792977452278137
-      },
-      {
-        "title": "Latest News In Cloud AI - Golden Sun Boosts AI Growth With $30M Investment",
-        "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-cloud-ai-golden-123743910.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9485166072845459
-      },
-      {
-        "title": "Oracle Is Up 28% in About a Week. Can It Get Back to $170?",
-        "url": "https://247wallst.com/investing/2026/12/22/oracle-is-up-28-in-about-a-week-can-it-get-back-to-170/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.7740198969841003
-      },
-      {
-        "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
-        "url": "https://247wallst.com/investing/2026/12/22/microsoft-investors-lost-10-in-a-month-one-analyst-predicts-a-57-surge-from-here/",
+        "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math",
+        "url": "https://247wallst.com/investing/2026/12/23/intel-is-down-22-from-highs-why-2027-changes-the-math/",
         "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.8133857250213623
+        "sentimentScore": 0.9671590924263
       },
       {
-        "title": "GitHub Runs \u201cOver 20 Frontier Models.\u201d Microsoft\u2019s Developer Business Doesn\u2019t Need OpenAI to Win",
-        "url": "https://www.tikr.com/blog/github-runs-over-20-frontier-models-microsofts-developer-business-doesnt-need-openai-to-win?ref=yahoofinance&tlnk=yf-261222-c5mxmj9j",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.7888671159744263
-      },
-      {
-        "title": "Anthropic blocks AI research on Claude, but not for itself",
-        "url": "https://finance.yahoo.com/video/anthropic-blocks-ai-research-claude-120000396.html",
+        "title": "Wild new AI tricks, and why labs lock the best models away",
+        "url": "https://finance.yahoo.com/video/wild-ai-tricks-why-labs-120000373.html",
         "publisher": "Yahoo Finance Video",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8142632246017456
+        "sentiment": "positive",
+        "sentimentScore": 0.9228039383888245
       },
       {
-        "title": "7 Big Funds Bought Akamai. It\u2019s 28% Below Its High. Bargain or Trap?",
-        "url": "https://www.tikr.com/blog/7-big-funds-bought-akamai-its-34-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261222-v4xvj87f",
+        "title": "How Much Tax Does a 65-Year-Old Couple Owe Converting $250,000 of Microsoft Shares to a Roth Before December 31? About $37,300, and Only the Last $3,200 Is Taxed at 24%",
+        "url": "https://247wallst.com/personal-finance/2026/12/23/how-much-tax-does-a-65-year-old-couple-owe-converting-250000-of-microsoft-shares-to-a-roth-before-december-31-about-37300-and-only-the-last-3200-is-taxed-at-24/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9156785607337952
+      },
+      {
+        "title": "Dan Ives Names 5 Favorite Tech Stocks for 2027",
+        "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-names-5-favorite-111825875.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.9010300636291504
+      },
+      {
+        "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+        "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.9293972849845886
+      },
+      {
+        "title": "Microsoft\u2019s Copilot Seat Growth Slowed to About 15% Last Quarter. It \u201cHas Halted,\u201d per Dan Nathan. Can AI Payback Survive?",
+        "url": "https://www.tikr.com/blog/microsofts-copilot-seat-growth-slowed-to-about-15-last-quarter-it-has-halted-per-dan-nathan-can-ai-payback-survive?ref=yahoofinance&tlnk=yf-261223-rw5v7crm",
         "publisher": "TIKR",
         "sentiment": "neutral",
-        "sentimentScore": 0.6634672284126282
+        "sentimentScore": 0.7656413912773132
+      },
+      {
+        "title": "AI Investment Is Worth \u201cClose to a Percentage Point\u201d of US GDP Growth. Slowing It Hurts Nvidia and the Economy",
+        "url": "https://www.tikr.com/blog/ai-investment-is-worth-close-to-a-percentage-point-of-us-gdp-growth-slowing-it-hurts-nvidia-and-the-economy?ref=yahoofinance&tlnk=yf-261223-ch26g3qr",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9616328477859497
+      },
+      {
+        "title": "Two Thirds of Companies Build AI Agents, but \u201cOnly 10 Percent Have Deployed\u201d Widely, Sterner Says. Microsoft Can Sell",
+        "url": "https://www.tikr.com/blog/two-thirds-of-companies-build-ai-agents-but-only-10-percent-have-deployed-widely-sterner-says-microsoft-can-sell?ref=yahoofinance&tlnk=yf-261223-vvwjmcjg",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9144129753112793
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 3,
-        "neutral": 3,
-        "negative": 4
+        "positive": 5,
+        "neutral": 4,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.3,
-        "neutral": 0.3,
-        "negative": 0.4
+        "positive": 0.5,
+        "neutral": 0.4,
+        "negative": 0.1
       },
       "total": 10
     }

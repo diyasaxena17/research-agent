@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-23T13:13:22Z",
+  "asOf": "2026-12-24T13:23:15Z",
   "metrics": {
-    "cumulativeReturn": 0.2557278167134507,
+    "cumulativeReturn": 0.2506117224682536,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.2549234880734047,
-    "downsideDeviation": 0.17438119426608223,
-    "betaVsBenchmark": 0.579,
-    "lastClose": 342.010009765625
+    "annualizedVolatility": 0.25439091297352473,
+    "downsideDeviation": 0.17403755150164818,
+    "betaVsBenchmark": 0.578,
+    "lastClose": 342.42999267578125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-23",
-      "close": 272.3599853515625
-    },
     {
       "date": "2025-12-24",
       "close": 273.80999755859375
@@ -1009,91 +1005,99 @@
     {
       "date": "2026-12-21",
       "close": 342.010009765625
+    },
+    {
+      "date": "2026-12-22",
+      "close": 341.5400085449219
+    },
+    {
+      "date": "2026-12-23",
+      "close": 342.42999267578125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
-        "publisher": "Investing.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.7863881587982178
+        "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+        "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.69446861743927
       },
       {
-        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2.",
-        "url": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-2/",
+        "title": "What Is Driving Dell Stock's Wild Year?",
+        "url": "https://www.trefis.com/stock/dell/articles/638249/what-is-driving-dell-stock-s-wild-year/2026-12-24",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.8459948897361755
+      },
+      {
+        "title": "Circle Is Betting $300 Million on Moving Wall Street Onchain",
+        "url": "https://thewolfden.substack.com/p/circle-is-betting-300-million-on",
+        "publisher": "The Wolf Den",
+        "sentiment": "positive",
+        "sentimentScore": 0.842211127281189
+      },
+      {
+        "title": "\u2018I bought a \u00a31,000 MacBook from Amazon but all I got was an A4 notepad\u2019",
+        "url": "https://uk.finance.yahoo.com/news/bought-1-000-macbook-amazon-120000064.html",
+        "publisher": "The Telegraph",
+        "sentiment": "positive",
+        "sentimentScore": 0.925000011920929
+      },
+      {
+        "title": "Apple tipped to become first $6 trillion company by late August",
+        "url": "https://www.proactiveinvestors.com/companies/news/1104076/apple-tipped-to-become-first-6-trillion-company-by-late-august-1104076.html",
+        "publisher": "Proactive",
+        "sentiment": "positive",
+        "sentimentScore": 0.710544228553772
+      },
+      {
+        "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors.",
+        "url": "https://www.fool.com/investing/2026/12/24/nearly-45-of-the-vanguard-information-technology-etf-sits-in-just-3-stocks-here-s-what-that-means-for-investors/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8638771176338196
+        "sentimentScore": 0.9454337954521179
       },
       {
-        "title": "Dan Ives Names 5 Favorite Tech Stocks for 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-names-5-favorite-111825875.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.9010300636291504
-      },
-      {
-        "title": "Prediction: A $10,000 Investment in Apple Made Now Will Be Worth This Much by 2030",
-        "url": "https://www.fool.com/investing/2026/12/23/prediction-a-usd10-000-investment-in-apple-made-now-will-be-worth-this-much-by-2030/",
-        "publisher": "Motley Fool",
+        "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
+        "url": "https://www.proactiveinvestors.com/companies/news/1104075/yorkville-ives-maintains-outperform-rating-on-alphabet-with-400-target-as-cloud-and-tpus-drive-growth-1104075.html",
+        "publisher": "Proactive",
         "sentiment": "negative",
-        "sentimentScore": 0.5181542038917542
+        "sentimentScore": 0.937527060508728
       },
       {
-        "title": "California Voters Made Its 12.3% Top Rate Permanent. A 64-Year-Old Moving to Reno With $2 Million of Apple Stock Sells the Week After the Move, Not the Week Before",
-        "url": "https://247wallst.com/personal-finance/2026/12/23/california-voters-made-its-12-3-top-rate-permanent-a-64-year-old-moving-to-reno-with-2-million-of-apple-stock-sells-the-week-after-the-move-not-the-week-before/",
-        "publisher": "24/7 Wall St.",
+        "title": "Warren Buffett's Successor, Greg Abel, Is Entering 2027 With 56% of Berkshire Hathaway's $343 Billion Portfolio in 4 Proven Winners",
+        "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-successor-greg-abel-entering-2027-with-56-berkshire-hathaway-343-billion-portfolio-4-proven-winners/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7554242014884949
+        "sentimentScore": 0.9479683637619019
       },
       {
-        "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK",
+        "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
+        "url": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8881937265396118
+      },
+      {
+        "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A \u2018Toll Collector\u2019 On The \u2018AI Highway\u2019, Sees 17% Upside",
+        "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-fourth-year--gains-yorkville-ives-bulis-apple-siri-ai-iphone/cNdkS59Ra70",
         "publisher": "Stocktwits",
-        "sentiment": "positive",
-        "sentimentScore": 0.8715344667434692
-      },
-      {
-        "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
-        "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9043103456497192
-      },
-      {
-        "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9039728045463562
-      },
-      {
-        "title": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-fully-valued-ai-001312696.html",
-        "publisher": "Simply Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.9155682921409607
-      },
-      {
-        "title": "5 Most Valuable Companies in the World Right Now",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
-        "publisher": "Insider Monkey",
-        "sentiment": "positive",
-        "sentimentScore": 0.8108118176460266
+        "sentimentScore": 0.9376883506774902
       }
     ],
     "sentimentSummary": {
       "counts": {
         "positive": 7,
-        "neutral": 0,
-        "negative": 3
+        "neutral": 1,
+        "negative": 2
       },
       "ratios": {
         "positive": 0.7,
-        "neutral": 0.0,
-        "negative": 0.3
+        "neutral": 0.1,
+        "negative": 0.2
       },
       "total": 10
     }

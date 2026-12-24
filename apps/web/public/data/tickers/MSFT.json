@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-23T13:13:22Z",
+  "asOf": "2026-12-24T13:23:16Z",
   "metrics": {
-    "cumulativeReturn": -0.05769743449878495,
+    "cumulativeReturn": -0.0569853657322521,
     "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.35386570348723223,
-    "downsideDeviation": 0.22953550046300292,
-    "betaVsBenchmark": 0.978,
-    "lastClose": 458.760009765625
+    "annualizedVolatility": 0.35315777666948867,
+    "downsideDeviation": 0.22907596947063216,
+    "betaVsBenchmark": 0.976,
+    "lastClose": 460.2099914550781
   },
   "priceSeries": [
-    {
-      "date": "2025-12-23",
-      "close": 486.8500061035156
-    },
     {
       "date": "2025-12-24",
       "close": 488.0199890136719
@@ -1009,90 +1005,98 @@
     {
       "date": "2026-12-21",
       "close": 458.760009765625
+    },
+    {
+      "date": "2026-12-22",
+      "close": 458.9100036621094
+    },
+    {
+      "date": "2026-12-23",
+      "close": 460.2099914550781
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Anthropic climbs premarket; Chevron, ExxonMobil tick lower",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-premarket-chevron-exxonmobil-125621638.html",
-        "publisher": "Investing.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.7863881587982178
-      },
-      {
-        "title": "Microsoft CEO warns AI\u2019s advances risk a \u2018permanent tax\u2019 on businesses as they try to keep up with cybersecurity threats",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-ai-advances-123000642.html",
-        "publisher": "Moneywise",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9194602966308594
-      },
-      {
-        "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math",
-        "url": "https://247wallst.com/investing/2026/12/23/intel-is-down-22-from-highs-why-2027-changes-the-math/",
+        "title": "Meta\u2019s 10-Year Run Has Been Massive. Can AI Keep It Going?",
+        "url": "https://247wallst.com/investing/2026/12/24/metas-10-year-run-has-been-massive-can-ai-keep-it-going/",
         "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9671590924263
+        "sentiment": "positive",
+        "sentimentScore": 0.9011921286582947
       },
       {
-        "title": "Wild new AI tricks, and why labs lock the best models away",
-        "url": "https://finance.yahoo.com/video/wild-ai-tricks-why-labs-120000373.html",
+        "title": "Meta Stock Is Having Its Best December Since 2013",
+        "url": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.8906187415122986
+      },
+      {
+        "title": "The 10 biggest AI moments of 2026, ranked",
+        "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9228039383888245
+        "sentimentScore": 0.8951660394668579
       },
       {
-        "title": "How Much Tax Does a 65-Year-Old Couple Owe Converting $250,000 of Microsoft Shares to a Roth Before December 31? About $37,300, and Only the Last $3,200 Is Taxed at 24%",
-        "url": "https://247wallst.com/personal-finance/2026/12/23/how-much-tax-does-a-65-year-old-couple-owe-converting-250000-of-microsoft-shares-to-a-roth-before-december-31-about-37300-and-only-the-last-3200-is-taxed-at-24/",
+        "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors.",
+        "url": "https://www.fool.com/investing/2026/12/24/nearly-45-of-the-vanguard-information-technology-etf-sits-in-just-3-stocks-here-s-what-that-means-for-investors/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9454337954521179
+      },
+      {
+        "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
+        "url": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8881938457489014
+      },
+      {
+        "title": "Market Chatter: Amazon Declines to Release $45 Million Film About OpenAI Following Growing Business Ties",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-declines-release-100248606.html",
+        "publisher": "MT Newswires",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9595373868942261
+      },
+      {
+        "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
+        "url": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html",
+        "publisher": "MT Newswires",
+        "sentiment": "positive",
+        "sentimentScore": 0.854167640209198
+      },
+      {
+        "title": "Fidelity becomes latest UK firm hit by data breach as customers warned of scam risk",
+        "url": "https://www.independent.co.uk/tech/fidelity-customer-information-stolen-uk-data-breach-b3107700.html",
+        "publisher": "The Independent",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9601407051086426
+      },
+      {
+        "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
+        "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9156785607337952
+        "sentimentScore": 0.901188313961029
       },
       {
-        "title": "Dan Ives Names 5 Favorite Tech Stocks for 2027",
-        "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-names-5-favorite-111825875.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.9010300636291504
-      },
-      {
-        "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
-        "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9293972849845886
-      },
-      {
-        "title": "Microsoft\u2019s Copilot Seat Growth Slowed to About 15% Last Quarter. It \u201cHas Halted,\u201d per Dan Nathan. Can AI Payback Survive?",
-        "url": "https://www.tikr.com/blog/microsofts-copilot-seat-growth-slowed-to-about-15-last-quarter-it-has-halted-per-dan-nathan-can-ai-payback-survive?ref=yahoofinance&tlnk=yf-261223-rw5v7crm",
-        "publisher": "TIKR",
+        "title": "ChatGPT faces backlash over a change to its $20 subscription",
+        "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription",
+        "publisher": "TheStreet",
         "sentiment": "neutral",
-        "sentimentScore": 0.7656413912773132
-      },
-      {
-        "title": "AI Investment Is Worth \u201cClose to a Percentage Point\u201d of US GDP Growth. Slowing It Hurts Nvidia and the Economy",
-        "url": "https://www.tikr.com/blog/ai-investment-is-worth-close-to-a-percentage-point-of-us-gdp-growth-slowing-it-hurts-nvidia-and-the-economy?ref=yahoofinance&tlnk=yf-261223-ch26g3qr",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9616328477859497
-      },
-      {
-        "title": "Two Thirds of Companies Build AI Agents, but \u201cOnly 10 Percent Have Deployed\u201d Widely, Sterner Says. Microsoft Can Sell",
-        "url": "https://www.tikr.com/blog/two-thirds-of-companies-build-ai-agents-but-only-10-percent-have-deployed-widely-sterner-says-microsoft-can-sell?ref=yahoofinance&tlnk=yf-261223-vvwjmcjg",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.9144129753112793
+        "sentimentScore": 0.9577664732933044
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 4,
+        "positive": 6,
+        "neutral": 3,
         "negative": 1
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.4,
+        "positive": 0.6,
+        "neutral": 0.3,
         "negative": 0.1
       },
       "total": 10

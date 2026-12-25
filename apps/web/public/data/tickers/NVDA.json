@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-24T13:23:16Z",
+  "asOf": "2026-12-25T13:10:57Z",
   "metrics": {
-    "cumulativeReturn": -0.2534330252747711,
+    "cumulativeReturn": -0.25560277783161334,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5514373200446478,
+    "annualizedVolatility": 0.5513871269015295,
     "downsideDeviation": 0.34272670679440376,
-    "betaVsBenchmark": 2.5,
-    "lastClose": 140.80999755859375
+    "betaVsBenchmark": 2.497,
+    "lastClose": 141.8300018310547
   },
   "priceSeries": [
-    {
-      "date": "2025-12-24",
-      "close": 188.61000061035156
-    },
     {
       "date": "2025-12-26",
       "close": 190.52999877929688
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-23",
       "close": 140.80999755859375
+    },
+    {
+      "date": "2026-12-24",
+      "close": 141.8300018310547
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-        "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-        "publisher": "Yahoo Finance",
+        "title": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now",
+        "url": "https://www.marketbeat.com/articles/the-biggest-ai-opportunity-since-2023-may-be-in-healthcare-3-stocks-to-watch-now/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "publisher": "MarketBeat",
+        "sentiment": "positive",
+        "sentimentScore": 0.7860084772109985
+      },
+      {
+        "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
+        "url": "https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.69446861743927
+        "sentimentScore": 0.9632294178009033
       },
       {
-        "title": "The 10 biggest AI moments of 2026, ranked",
-        "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8951660394668579
-      },
-      {
-        "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-        "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9036118388175964
-      },
-      {
-        "title": "Can Ford Stock Reach an 8% Profit Margin by 2029?",
-        "url": "https://www.fool.com/investing/2026/12/24/can-ford-stock-reach-an-8-profit-margin-by-2029/",
+        "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+        "url": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/",
         "publisher": "Motley Fool",
         "sentiment": "negative",
-        "sentimentScore": 0.8722921013832092
+        "sentimentScore": 0.9220394492149353
       },
       {
-        "title": "Meta Stock Is Having Its Best December Since 2013",
-        "url": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.8906187415122986
-      },
-      {
-        "title": "China Curbs Are \u201cEconomically Irrelevant for Nvidia at Worst,\u201d per Gavin Baker. It Will Sell Every Rubin It Can Make",
-        "url": "https://www.tikr.com/blog/china-curbs-are-economically-irrelevant-for-nvidia-at-worst-per-gavin-baker-it-will-sell-every-rubin-it-can-make?ref=yahoofinance&tlnk=yf-261224-4543jp4j",
-        "publisher": "TIKR",
+        "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
+        "url": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7987449765205383
+        "sentimentScore": 0.6420291662216187
       },
       {
-        "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-        "url": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf",
+        "title": "If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today",
+        "url": "https://www.fool.com/investing/2026/12/25/if-you-d-invested-usd1-000-in-carnival-stock-at-its-2020-low-here-s-what-you-d-have-today/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9141372442245483
+      },
+      {
+        "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
+        "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
         "publisher": "TIKR",
         "sentiment": "neutral",
-        "sentimentScore": 0.9365597367286682
+        "sentimentScore": 0.9569597840309143
       },
       {
-        "title": "\u2018What can I say, I got had\u2019: Jim Cramer admits he was duped by Jensen Huang, says the move now is to \u2018get out of Nvidia\u2019",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/got-had-jim-cramer-admits-130000323.html",
-        "publisher": "Moneywise",
-        "sentiment": "positive",
-        "sentimentScore": 0.8753051161766052
-      },
-      {
-        "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html",
-        "publisher": "Insider Monkey",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5509088635444641
-      },
-      {
-        "title": "Brad Gerstner Is Buying Nvidia and CoreWeave: \u201cToo Cheap to Ignore\u201d",
-        "url": "https://247wallst.com/investing/2026/12/24/brad-gerstner-is-buying-nvidia-and-coreweave-too-cheap-to-ignore/",
+        "title": "\u201cI\u2019m Going to Sign It\u201d: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+        "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9199643731117249
+        "sentimentScore": 0.8034144043922424
+      },
+      {
+        "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
+        "url": "https://www.ibtimes.com/musk-bezos-billionaire-wealth-gains-2026-3811222",
+        "publisher": "International Business Times",
+        "sentiment": "positive",
+        "sentimentScore": 0.9354370832443237
+      },
+      {
+        "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
+        "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.8420941233634949
+      },
+      {
+        "title": "AI\u2019s Build-Out Reaches \u201cat Least 60% of the S&P 500,\u201d per Steve Eisman. Index Holders Own the AI Trade Regardless",
+        "url": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.8904513120651245
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
-        "neutral": 3,
-        "negative": 2
+        "positive": 7,
+        "neutral": 2,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.5,
-        "neutral": 0.3,
-        "negative": 0.2
+        "positive": 0.7,
+        "neutral": 0.2,
+        "negative": 0.1
       },
       "total": 10
     }

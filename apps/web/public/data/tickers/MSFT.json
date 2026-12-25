@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-24T13:23:16Z",
+  "asOf": "2026-12-25T13:10:56Z",
   "metrics": {
-    "cumulativeReturn": -0.0569853657322521,
-    "maxDrawdown": -0.277017346594012,
-    "annualizedVolatility": 0.35315777666948867,
-    "downsideDeviation": 0.22907596947063216,
-    "betaVsBenchmark": 0.976,
-    "lastClose": 460.2099914550781
+    "cumulativeReturn": -0.04322237998318157,
+    "maxDrawdown": -0.2765578053473936,
+    "annualizedVolatility": 0.3534343724317211,
+    "downsideDeviation": 0.2290750817155439,
+    "betaVsBenchmark": 0.978,
+    "lastClose": 466.6300048828125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-24",
-      "close": 488.0199890136719
-    },
     {
       "date": "2025-12-26",
       "close": 487.7099914550781
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-23",
       "close": 460.2099914550781
+    },
+    {
+      "date": "2026-12-24",
+      "close": 466.6300048828125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Meta\u2019s 10-Year Run Has Been Massive. Can AI Keep It Going?",
-        "url": "https://247wallst.com/investing/2026/12/24/metas-10-year-run-has-been-massive-can-ai-keep-it-going/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9011921286582947
-      },
-      {
-        "title": "Meta Stock Is Having Its Best December Since 2013",
-        "url": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/",
-        "publisher": "24/7 Wall St.",
+        "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+        "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "negative",
-        "sentimentScore": 0.8906187415122986
+        "sentimentScore": 0.6969039440155029
       },
       {
-        "title": "The 10 biggest AI moments of 2026, ranked",
-        "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
+        "url": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.8951660394668579
+        "sentimentScore": 0.7380459308624268
       },
       {
-        "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors.",
-        "url": "https://www.fool.com/investing/2026/12/24/nearly-45-of-the-vanguard-information-technology-etf-sits-in-just-3-stocks-here-s-what-that-means-for-investors/",
+        "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+        "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203",
+        "publisher": "International Business Times",
+        "sentiment": "positive",
+        "sentimentScore": 0.8257574439048767
+      },
+      {
+        "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
+        "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9569597840309143
+      },
+      {
+        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+        "publisher": "International Business Times",
+        "sentiment": "negative",
+        "sentimentScore": 0.6806233525276184
+      },
+      {
+        "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only \u201c2 to 5 Months,\u201d per Hugging Face\u2019s CEO",
+        "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5660479664802551
+      },
+      {
+        "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+        "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9454337954521179
+        "sentimentScore": 0.938041627407074
       },
       {
-        "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-        "url": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.8881938457489014
-      },
-      {
-        "title": "Market Chatter: Amazon Declines to Release $45 Million Film About OpenAI Following Growing Business Ties",
-        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-declines-release-100248606.html",
-        "publisher": "MT Newswires",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9595373868942261
-      },
-      {
-        "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
-        "url": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html",
-        "publisher": "MT Newswires",
-        "sentiment": "positive",
-        "sentimentScore": 0.854167640209198
-      },
-      {
-        "title": "Fidelity becomes latest UK firm hit by data breach as customers warned of scam risk",
-        "url": "https://www.independent.co.uk/tech/fidelity-customer-information-stolen-uk-data-breach-b3107700.html",
-        "publisher": "The Independent",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9601407051086426
-      },
-      {
-        "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked",
-        "url": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/",
+        "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
+        "url": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.901188313961029
+        "sentimentScore": 0.8025546073913574
       },
       {
-        "title": "ChatGPT faces backlash over a change to its $20 subscription",
-        "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription",
-        "publisher": "TheStreet",
+        "title": "Michael Burry: Oracle Did Something That \u201cCould Be Catastrophically Stupid.\u201d Its OpenAI-Heavy Backlog Is the Problem",
+        "url": "https://www.tikr.com/blog/michael-burry-oracle-did-something-that-could-be-catastrophically-stupid-its-openai-heavy-backlog-is-the-problem?ref=yahoofinance&tlnk=yf-261225-jwxf93c3",
+        "publisher": "TIKR",
         "sentiment": "neutral",
-        "sentimentScore": 0.9577664732933044
+        "sentimentScore": 0.6538437604904175
+      },
+      {
+        "title": "Bull of the Day: Marvell Technology (MRVL)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.7475860714912415
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
+        "positive": 5,
         "neutral": 3,
-        "negative": 1
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.6,
+        "positive": 0.5,
         "neutral": 0.3,
-        "negative": 0.1
+        "negative": 0.2
       },
       "total": 10
     }

@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-24T13:23:17Z",
+  "asOf": "2026-12-25T13:10:57Z",
   "metrics": {
-    "cumulativeReturn": -0.18825711996671357,
-    "maxDrawdown": -0.3854140686539893,
-    "annualizedVolatility": 0.4849484159632936,
-    "downsideDeviation": 0.35294411080898846,
-    "betaVsBenchmark": 1.991,
-    "lastClose": 394.0199890136719
+    "cumulativeReturn": -0.1718681222419126,
+    "maxDrawdown": -0.37220899894457826,
+    "annualizedVolatility": 0.48450161688636817,
+    "downsideDeviation": 0.3523140534371603,
+    "betaVsBenchmark": 1.986,
+    "lastClose": 393.5199890136719
   },
   "priceSeries": [
-    {
-      "date": "2025-12-24",
-      "close": 485.3999938964844
-    },
     {
       "date": "2025-12-26",
       "close": 475.19000244140625
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-23",
       "close": 394.0199890136719
+    },
+    {
+      "date": "2026-12-24",
+      "close": 393.5199890136719
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Tesla delivers its first Cybercab to a private owner",
-        "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.8187545537948608
-      },
-      {
-        "title": "Prediction: Tesla Stock Finishes 2027 Near This Level",
-        "url": "https://www.fool.com/investing/2026/12/24/prediction-tesla-stock-finishes-2027-near-this-level/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.60635906457901
-      },
-      {
-        "title": "Tesla Has Registered 2,862 Robotaxis in Texas, Sawyer Merritt Says. Lucid\u2019s Uber Program Has More Than 100",
-        "url": "https://www.tikr.com/blog/tesla-has-registered-2862-robotaxis-in-texas-sawyer-merritt-says-lucids-uber-program-has-more-than-100?ref=yahoofinance&tlnk=yf-261224-j363j59v",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.8629959225654602
-      },
-      {
-        "title": "Energy Transition Update - AI Drives Innovation In Automobiles And Robotics",
-        "url": "https://finance.yahoo.com/technology/ai/articles/energy-transition-ai-drives-innovation-113707096.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8187975287437439
-      },
-      {
-        "title": "Elon Musk Neuralink Begins Critical Human Trial With First Brain-Computer Implant",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-neuralink-begins-critical-113622556.html",
-        "publisher": "GuruFocus.com",
+        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+        "publisher": "International Business Times",
         "sentiment": "negative",
-        "sentimentScore": 0.534221351146698
+        "sentimentScore": 0.6806233525276184
       },
       {
-        "title": "Robots That Save \u201ca Week in Getting a Data Center Out\u201d May Beat Household Bots. Is Tesla\u2019s Optimus Aimed Wrong?",
-        "url": "https://www.tikr.com/blog/robots-that-save-a-week-in-getting-a-data-center-out-may-beat-household-bots-is-teslas-optimus-aimed-wrong?ref=yahoofinance&tlnk=yf-261224-2gc9x8v3",
+        "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+        "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
         "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.6697190403938293
+        "sentimentScore": 0.7188337445259094
       },
       {
-        "title": "Cybercabs Are \u201cQuickly Becoming My Daily Driver,\u201d Says Uber Co-Founder Travis Kalanick. That\u2019s a Warning for Uber",
-        "url": "https://www.tikr.com/blog/cybercabs-are-quickly-becoming-my-daily-driver-says-uber-co-founder-travis-kalanick-thats-a-warning-for-uber?ref=yahoofinance&tlnk=yf-261224-2vxw6v69",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.8842023611068726
-      },
-      {
-        "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
-        "url": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z",
-        "publisher": "Stocktwits",
-        "sentiment": "positive",
-        "sentimentScore": 0.6533161401748657
-      },
-      {
-        "title": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
-        "url": "https://www.fool.com/investing/2026/12/23/rivian-reports-fourth-quarter-deliveries-in-early-january-heres-the-number-that-would-change-my-mind-about-the-stock/",
+        "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+        "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9221356511116028
+        "sentimentScore": 0.938041627407074
       },
       {
-        "title": "Elon Musk May be Pulling the Plug on Tesla\u2019s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-may-pulling-plug-033006064.html",
+        "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+        "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+        "publisher": "Motley Fool",
+        "sentiment": "negative",
+        "sentimentScore": 0.8610081672668457
+      },
+      {
+        "title": "Uber founder sends Elon Musk a rare message",
+        "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
+        "publisher": "TheStreet",
+        "sentiment": "positive",
+        "sentimentScore": 0.703993022441864
+      },
+      {
+        "title": "Tesla Plans Thousands of New Jobs in Germany\u2019s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+        "url": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html",
         "publisher": "Benzinga",
+        "sentiment": "positive",
+        "sentimentScore": 0.6251053810119629
+      },
+      {
+        "title": "Musk Thinks Cybercab Could Hit \u201c200 Miles per Gallon Equivalent.\u201d That Widens Tesla\u2019s Robotaxi Cost Edge",
+        "url": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv",
+        "publisher": "TIKR",
         "sentiment": "negative",
-        "sentimentScore": 0.9190657138824463
+        "sentimentScore": 0.7949651479721069
+      },
+      {
+        "title": "Musk: \u201c200 Miles per Gallon Equivalent Might Be Possible\u201d for Cybercab. So Where Does That Leave Lucid?",
+        "url": "https://www.tikr.com/blog/musk-200-miles-per-gallon-equivalent-might-be-possible-for-cybercab-so-where-does-that-leave-lucid?ref=yahoofinance&tlnk=yf-261224-gqv2h28m",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.9080623984336853
+      },
+      {
+        "title": "\u2018We Could See Deal Talks Resume After the New Year,\u2019 Says The Future Fund\u2019s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+        "url": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9506624937057495
+      },
+      {
+        "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
+        "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.7492228746414185
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
+        "positive": 6,
         "neutral": 0,
-        "negative": 2
+        "negative": 4
       },
       "ratios": {
-        "positive": 0.8,
+        "positive": 0.6,
         "neutral": 0.0,
-        "negative": 0.2
+        "negative": 0.4
       },
       "total": 10
     }

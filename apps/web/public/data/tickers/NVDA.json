@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-25T13:10:57Z",
+  "asOf": "2026-12-28T15:44:42Z",
   "metrics": {
-    "cumulativeReturn": -0.25560277783161334,
+    "cumulativeReturn": -0.2588726266470567,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5513871269015295,
-    "downsideDeviation": 0.34272670679440376,
+    "annualizedVolatility": 0.5514960418391124,
+    "downsideDeviation": 0.3429090830428375,
     "betaVsBenchmark": 2.497,
-    "lastClose": 141.8300018310547
+    "lastClose": 139.4949951171875
   },
   "priceSeries": [
-    {
-      "date": "2025-12-26",
-      "close": 190.52999877929688
-    },
     {
       "date": "2025-12-29",
       "close": 188.22000122070312
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-24",
       "close": 141.8300018310547
+    },
+    {
+      "date": "2026-12-28",
+      "close": 139.4949951171875
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now",
-        "url": "https://www.marketbeat.com/articles/the-biggest-ai-opportunity-since-2023-may-be-in-healthcare-3-stocks-to-watch-now/?utm_source=yahoofinance&utm_medium=yahoofinance",
-        "publisher": "MarketBeat",
-        "sentiment": "positive",
-        "sentimentScore": 0.7860084772109985
-      },
-      {
-        "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
-        "url": "https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/",
-        "publisher": "24/7 Wall St.",
+        "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+        "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9632294178009033
+        "sentimentScore": 0.9426023960113525
       },
       {
-        "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
-        "url": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.9220394492149353
-      },
-      {
-        "title": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
-        "url": "https://www.fool.com/investing/2026/12/25/1-unstoppable-cryptocurrency-to-buy-before-it-soars-even-higher/",
-        "publisher": "Motley Fool",
+        "title": "2027 expectations in markets, AI, and healthcare",
+        "url": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.6420291662216187
+        "sentimentScore": 0.8298884630203247
       },
       {
-        "title": "If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today",
-        "url": "https://www.fool.com/investing/2026/12/25/if-you-d-invested-usd1-000-in-carnival-stock-at-its-2020-low-here-s-what-you-d-have-today/",
-        "publisher": "Motley Fool",
+        "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
+        "url": "https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9141372442245483
+        "sentimentScore": 0.7878021597862244
       },
       {
-        "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
-        "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
-        "publisher": "TIKR",
+        "title": "Michael Burry Sends Stark Warning on Netflix Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-stark-warning-153357963.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.9569597840309143
+        "sentimentScore": 0.7770160436630249
       },
       {
-        "title": "\u201cI\u2019m Going to Sign It\u201d: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
-        "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/",
+        "title": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+        "publisher": "Reuters",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9366952180862427
+      },
+      {
+        "title": "BC-Most Active Stocks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026811.html",
+        "publisher": "Associated Press",
+        "sentiment": "positive",
+        "sentimentScore": 0.877628743648529
+      },
+      {
+        "title": "Disney cuts health coverage for some employee spouses starting in 2027",
+        "url": "https://finance.yahoo.com/video/disney-cuts-health-coverage-for-some-employee-spouses-starting-in-2027-152459166.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9218493700027466
+      },
+      {
+        "title": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity.",
+        "url": "https://www.fool.com/investing/2026/12/28/history-says-the-market-could-face-turmoil-in-2027-2-strategies-that-can-turn-adversity-into-opportunity/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.7570414543151855
+      },
+      {
+        "title": "How Much Nvidia Stock Is Too Much?",
+        "url": "https://www.trefis.com/stock/nvda/articles/638194/how-much-nvidia-stock-is-too-much-the-133-000-risk/2026-12-28",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.6237545609474182
+      },
+      {
+        "title": "Stock Of The Year: Apple",
+        "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8034144043922424
-      },
-      {
-        "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
-        "url": "https://www.ibtimes.com/musk-bezos-billionaire-wealth-gains-2026-3811222",
-        "publisher": "International Business Times",
-        "sentiment": "positive",
-        "sentimentScore": 0.9354370832443237
-      },
-      {
-        "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
-        "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.8420941233634949
-      },
-      {
-        "title": "AI\u2019s Build-Out Reaches \u201cat Least 60% of the S&P 500,\u201d per Steve Eisman. Index Holders Own the AI Trade Regardless",
-        "url": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.8904513120651245
+        "sentimentScore": 0.9000712037086487
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 2,
-        "negative": 1
+        "positive": 6,
+        "neutral": 4,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.2,
-        "negative": 0.1
+        "positive": 0.6,
+        "neutral": 0.4,
+        "negative": 0.0
       },
       "total": 10
     }

@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-25T13:10:55Z",
+  "asOf": "2026-12-28T15:44:40Z",
   "metrics": {
-    "cumulativeReturn": 0.2643380436892515,
+    "cumulativeReturn": 0.25540612367020676,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.25451893532314723,
-    "downsideDeviation": 0.17403105809587852,
-    "betaVsBenchmark": 0.579,
-    "lastClose": 345.6700134277344
+    "annualizedVolatility": 0.25461098106026636,
+    "downsideDeviation": 0.17412701491866253,
+    "betaVsBenchmark": 0.58,
+    "lastClose": 343.67999267578125
   },
   "priceSeries": [
-    {
-      "date": "2025-12-26",
-      "close": 273.3999938964844
-    },
     {
       "date": "2025-12-29",
       "close": 273.760009765625
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-24",
       "close": 345.6700134277344
+    },
+    {
+      "date": "2026-12-28",
+      "close": 343.67999267578125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-        "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.6969039440155029
-      },
-      {
-        "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
-        "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc",
-        "publisher": "TIKR",
+        "title": "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
+        "url": "https://finance.yahoo.com/video/lamborghini-sells-10-000-cars-110000294.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8420941829681396
+        "sentimentScore": 0.9083186388015747
       },
       {
-        "title": "Apple Could \u201cBecome the Kings of Local AI,\u201d Says Hugging Face\u2019s CEO. That\u2019s Why It Can Skip the Capex Race",
-        "url": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799",
-        "publisher": "TIKR",
+        "title": "Stock Of The Year: Apple",
+        "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9260111451148987
+        "sentimentScore": 0.9000712037086487
       },
       {
-        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-        "publisher": "International Business Times",
-        "sentiment": "negative",
-        "sentimentScore": 0.6806233525276184
-      },
-      {
-        "title": "Michael Burry Is Now Short Costco and Apple. Wall Street\u2019s Safest Stocks Have a Valuation Problem",
-        "url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
-        "publisher": "TIKR",
+        "title": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here\u2019s Why",
+        "url": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.4863043427467346
+        "sentimentScore": 0.9109159111976624
       },
       {
-        "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-        "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
-        "publisher": "Motley Fool",
+        "title": "Micron Just Landed Apple\u2014Why 2027 Earnings Power Still Re-Rates It",
+        "url": "https://247wallst.com/investing/2026/12/28/micron-just-landed-apple-why-2027-earnings-power-still-re-rates-it/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.938041627407074
+        "sentimentScore": 0.7996882200241089
       },
       {
-        "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
-        "url": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/",
-        "publisher": "Motley Fool",
+        "title": "IRA Deadline: Sell Apple Stock Or Move The Shares?",
+        "url": "https://www.trefis.com/stock/aapl/articles/638579/your-ira-must-pay-78-431-sell-apple-stock-or-move-it/2026-12-28",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.49659255146980286
+        "sentimentScore": 0.9138358235359192
       },
       {
-        "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-        "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.6273433566093445
-      },
-      {
-        "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-        "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/",
-        "publisher": "Motley Fool",
+        "title": "For Apple Stock, Memory Costs Matter More Than Demand",
+        "url": "https://www.trefis.com/stock/aapl/articles/639057/for-apple-stock-memory-costs-matter-more-than-demand/2026-12-28",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8861640691757202
+        "sentimentScore": 0.9127331376075745
       },
       {
-        "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html",
-        "publisher": "Simply Wall St.",
+        "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
+        "url": "https://www.trefis.com/stock/qcom/articles/638985/qualcomm-owners-should-worry-more-about-phones-than-apple/2026-12-28",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.915137529373169
+        "sentimentScore": 0.8945916891098022
+      },
+      {
+        "title": "Selling Old Apple Can Cost More Than It Protects",
+        "url": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.6659903526306152
+      },
+      {
+        "title": "In 2027, we'll become bot bosses",
+        "url": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.9196268320083618
+      },
+      {
+        "title": "He Gets His Best Ideas on His Bike, and at 65 One Is That a Man Who Rides 100 Miles a Week Can Skip Medicare Part B. A Driver\u2019s Open Car Door Proves Him Wrong",
+        "url": "https://247wallst.com/personal-finance/2026/12/28/he-gets-his-best-ideas-on-his-bike-and-at-65-one-of-them-is-that-a-man-who-rides-100-miles-a-week-can-skip-medicare-part-b-a-drivers-open-car-door-proves-him-wrong/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.867107093334198
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
+        "positive": 10,
         "neutral": 0,
-        "negative": 3
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.7,
+        "positive": 1.0,
         "neutral": 0.0,
-        "negative": 0.3
+        "negative": 0.0
       },
       "total": 10
     }

@@ -1,19 +1,15 @@
 {
   "ticker": "MSFT",
-  "asOf": "2026-12-25T13:10:56Z",
+  "asOf": "2026-12-28T15:44:41Z",
   "metrics": {
-    "cumulativeReturn": -0.04322237998318157,
-    "maxDrawdown": -0.2765578053473936,
-    "annualizedVolatility": 0.3534343724317211,
-    "downsideDeviation": 0.2290750817155439,
+    "cumulativeReturn": -0.04699243350773652,
+    "maxDrawdown": -0.27621650401956466,
+    "annualizedVolatility": 0.35347130026571794,
+    "downsideDeviation": 0.22913080890881518,
     "betaVsBenchmark": 0.978,
-    "lastClose": 466.6300048828125
+    "lastClose": 464.2099914550781
   },
   "priceSeries": [
-    {
-      "date": "2025-12-26",
-      "close": 487.7099914550781
-    },
     {
       "date": "2025-12-29",
       "close": 487.1000061035156
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-24",
       "close": 466.6300048828125
+    },
+    {
+      "date": "2026-12-28",
+      "close": 464.2099914550781
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-        "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.6969039440155029
-      },
-      {
-        "title": "6% of Households Pay for AI, PNC Says. That\u2019s \u201cDoubling Every 11 Months.\u201d Alphabet and Microsoft Have Room to Sell",
-        "url": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.7380459308624268
-      },
-      {
-        "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-        "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203",
-        "publisher": "International Business Times",
-        "sentiment": "positive",
-        "sentimentScore": 0.8257574439048767
-      },
-      {
-        "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
-        "url": "https://www.tikr.com/blog/opinion-openai-may-have-to-accept-the-valuation-of-700-billion-instead-of-1-25-trillion-microsofts-stake-shrinks-with-it?ref=yahoofinance&tlnk=yf-261225-2p3q2vrc",
-        "publisher": "TIKR",
+        "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
+        "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.9569597840309143
+        "sentimentScore": 0.7964170575141907
       },
       {
-        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-        "publisher": "International Business Times",
-        "sentiment": "negative",
-        "sentimentScore": 0.6806233525276184
-      },
-      {
-        "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only \u201c2 to 5 Months,\u201d per Hugging Face\u2019s CEO",
-        "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5660479664802551
-      },
-      {
-        "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-        "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
-        "publisher": "Motley Fool",
+        "title": "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+        "url": "https://finance.yahoo.com/video/openais-ai-agents-held-virtual-120000007.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.938041627407074
+        "sentimentScore": 0.9182743430137634
       },
       {
-        "title": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
-        "url": "https://247wallst.com/personal-finance/2026/12/25/3-ways-a-78-year-old-can-cut-the-risk-in-800000-of-microsoft-bought-in-1996-without-selling-it-and-handing-the-kids-a-tax-bill-the-step-up-would-have-erased/",
+        "title": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+        "publisher": "Reuters",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9366952180862427
+      },
+      {
+        "title": "Meta Spends $104 Billion. Would Halving It Help?",
+        "url": "https://www.trefis.com/stock/meta/articles/638626/meta-spends-104-billion-a-year-on-buildings-and-machines-would-halving-that-lift-the-stock/2026-12-28",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.8286758661270142
+      },
+      {
+        "title": "Stock Of The Year: Apple",
+        "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8025546073913574
+        "sentimentScore": 0.9000712037086487
       },
       {
-        "title": "Michael Burry: Oracle Did Something That \u201cCould Be Catastrophically Stupid.\u201d Its OpenAI-Heavy Backlog Is the Problem",
-        "url": "https://www.tikr.com/blog/michael-burry-oracle-did-something-that-could-be-catastrophically-stupid-its-openai-heavy-backlog-is-the-problem?ref=yahoofinance&tlnk=yf-261225-jwxf93c3",
-        "publisher": "TIKR",
+        "title": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here\u2019s Why",
+        "url": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9109159111976624
+      },
+      {
+        "title": "Do You Already Own $42,000 Of Nvidia And Anthropic?",
+        "url": "https://www.trefis.com/stock/ant/articles/638670/you-may-already-own-42-000-of-nvidia-and-anthropic-add-more/2026-12-28",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9443539977073669
+      },
+      {
+        "title": "Hacks and outages push investors to price in companies\u2019 tech dependence",
+        "url": "https://finance.yahoo.com/technology/articles/hacks-outages-push-investors-price-145039261.html",
+        "publisher": "Investing.com",
         "sentiment": "neutral",
-        "sentimentScore": 0.6538437604904175
+        "sentimentScore": 0.7021333575248718
       },
       {
-        "title": "Bull of the Day: Marvell Technology (MRVL)",
-        "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html",
+        "title": "Inflation Could Fall To Near 2%. Buy Long Bonds?",
+        "url": "https://www.trefis.com/stock/tip/articles/638129/inflation-could-drop-below-2-by-may-2027-should-you-buy-long-bonds/2026-12-28",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.5061843991279602
+      },
+      {
+        "title": "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-vs-alibaba-ai-cloud-142300812.html",
         "publisher": "Zacks",
         "sentiment": "positive",
-        "sentimentScore": 0.7475860714912415
+        "sentimentScore": 0.8532611131668091
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 5,
+        "positive": 7,
         "neutral": 3,
-        "negative": 2
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.5,
+        "positive": 0.7,
         "neutral": 0.3,
-        "negative": 0.2
+        "negative": 0.0
       },
       "total": 10
     }

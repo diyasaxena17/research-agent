@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-25T13:10:57Z",
+  "asOf": "2026-12-28T15:44:42Z",
   "metrics": {
-    "cumulativeReturn": -0.1718681222419126,
-    "maxDrawdown": -0.37220899894457826,
-    "annualizedVolatility": 0.48450161688636817,
-    "downsideDeviation": 0.3523140534371603,
+    "cumulativeReturn": -0.169328201656623,
+    "maxDrawdown": -0.3509703293513441,
+    "annualizedVolatility": 0.48430971427550895,
+    "downsideDeviation": 0.3520487874050309,
     "betaVsBenchmark": 1.986,
-    "lastClose": 393.5199890136719
+    "lastClose": 381.80999755859375
   },
   "priceSeries": [
-    {
-      "date": "2025-12-26",
-      "close": 475.19000244140625
-    },
     {
       "date": "2025-12-29",
       "close": 459.6400146484375
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-24",
       "close": 393.5199890136719
+    },
+    {
+      "date": "2026-12-28",
+      "close": 381.80999755859375
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-        "publisher": "International Business Times",
+        "title": "Uber Fell 25.6% in 2026 While Operating Profit Rose 30%. Are Robotaxis Already Priced In?",
+        "url": "https://www.tikr.com/blog/uber-fell-25-6-in-2026-while-operating-profit-rose-30-are-robotaxis-already-priced-in?ref=yahoofinance&tlnk=yf-261228-2rpq9pm4",
+        "publisher": "TIKR",
         "sentiment": "negative",
-        "sentimentScore": 0.6806233525276184
+        "sentimentScore": 0.47307929396629333
       },
       {
-        "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
-        "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
+        "title": "Michael Burry Puts Uber in His \u201cFat Pitches\u201d Zone. AI Robotaxis Don\u2019t Scare Him",
+        "url": "https://www.tikr.com/blog/michael-burry-puts-uber-in-his-fat-pitches-zone-ai-robotaxis-dont-scare-him?ref=yahoofinance&tlnk=yf-261228-cmg8v4c4",
         "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.7188337445259094
+        "sentimentScore": 0.9123691916465759
       },
       {
-        "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-        "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
-        "publisher": "Motley Fool",
+        "title": "If Stocks Gain $1 Trillion, Poorer Homes Get $66",
+        "url": "https://www.trefis.com/stock/spy/articles/638198/if-stocks-gain-1-trillion-half-of-america-gets-66-a-home/2026-12-28",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.938041627407074
+        "sentimentScore": 0.8498189449310303
       },
       {
-        "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-        "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
-        "publisher": "Motley Fool",
-        "sentiment": "negative",
-        "sentimentScore": 0.8610081672668457
+        "title": "Europe's EV Market Heating Up: 4 Automakers to Watch in 2027",
+        "url": "https://finance.yahoo.com/energy/articles/europes-ev-market-heating-4-124300347.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.5812894105911255
       },
       {
-        "title": "Uber founder sends Elon Musk a rare message",
-        "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
+        "title": "Wall Street Expects About 479,600 Tesla Deliveries. Here\u2019s What It Would Take for a Record Year",
+        "url": "https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.934392511844635
+      },
+      {
+        "title": "Elon Musk\u2019s Optimus has a 50,000-robot problem",
+        "url": "https://www.thestreet.com/technology/elon-musk-optimus-has-50000-humanoid-robot-problem-china",
         "publisher": "TheStreet",
         "sentiment": "positive",
-        "sentimentScore": 0.703993022441864
+        "sentimentScore": 0.9365392327308655
       },
       {
-        "title": "Tesla Plans Thousands of New Jobs in Germany\u2019s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
-        "url": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html",
-        "publisher": "Benzinga",
-        "sentiment": "positive",
-        "sentimentScore": 0.6251053810119629
-      },
-      {
-        "title": "Musk Thinks Cybercab Could Hit \u201c200 Miles per Gallon Equivalent.\u201d That Widens Tesla\u2019s Robotaxi Cost Edge",
-        "url": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.7949651479721069
-      },
-      {
-        "title": "Musk: \u201c200 Miles per Gallon Equivalent Might Be Possible\u201d for Cybercab. So Where Does That Leave Lucid?",
-        "url": "https://www.tikr.com/blog/musk-200-miles-per-gallon-equivalent-might-be-possible-for-cybercab-so-where-does-that-leave-lucid?ref=yahoofinance&tlnk=yf-261224-gqv2h28m",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.9080623984336853
-      },
-      {
-        "title": "\u2018We Could See Deal Talks Resume After the New Year,\u2019 Says The Future Fund\u2019s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
-        "url": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9506624937057495
-      },
-      {
-        "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
-        "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html",
+        "title": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/claude-ai-predicts-55-chance-115337335.html",
         "publisher": "GuruFocus.com",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8846433162689209
+      },
+      {
+        "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+        "url": "https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7492228746414185
+        "sentimentScore": 0.938241720199585
+      },
+      {
+        "title": "Tilson Flips to Cybercab Bull. Uber Has a Problem: Austin Cybercab Fares Fell 28% in a Day",
+        "url": "https://www.tikr.com/blog/tilson-flips-to-cybercab-bull-uber-has-a-problem-austin-cybercab-fares-fell-28-in-a-day?ref=yahoofinance&tlnk=yf-261228-35f527qg",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9615350961685181
+      },
+      {
+        "title": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
+        "url": "https://www.fool.com/investing/2026/12/28/alphabet-stock-is-headed-for-a-losing-year-history-says-what-happens-to-magnificent-seven-stocks-after-one/",
+        "publisher": "Motley Fool",
+        "sentiment": "neutral",
+        "sentimentScore": 0.7675187587738037
       }
     ],
     "sentimentSummary": {
       "counts": {
         "positive": 6,
-        "neutral": 0,
-        "negative": 4
+        "neutral": 3,
+        "negative": 1
       },
       "ratios": {
         "positive": 0.6,
-        "neutral": 0.0,
-        "negative": 0.4
+        "neutral": 0.3,
+        "negative": 0.1
       },
       "total": 10
     }

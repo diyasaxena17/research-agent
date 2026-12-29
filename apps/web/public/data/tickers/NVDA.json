@@ -1,13 +1,13 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-28T15:44:42Z",
+  "asOf": "2026-12-29T14:39:59Z",
   "metrics": {
-    "cumulativeReturn": -0.2588726266470567,
+    "cumulativeReturn": -0.24561680707530475,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5514960418391124,
-    "downsideDeviation": 0.3429090830428375,
-    "betaVsBenchmark": 2.497,
-    "lastClose": 139.4949951171875
+    "annualizedVolatility": 0.550163938028696,
+    "downsideDeviation": 0.34182750408987456,
+    "betaVsBenchmark": 2.496,
+    "lastClose": 141.99000549316406
   },
   "priceSeries": [
     {
@@ -1012,91 +1012,95 @@
     },
     {
       "date": "2026-12-28",
-      "close": 139.4949951171875
+      "close": 141.85000610351562
+    },
+    {
+      "date": "2026-12-29",
+      "close": 141.99000549316406
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
-        "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+        "title": "Some of the wildest stuff tech CEOs said in 2026",
+        "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
         "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9426023960113525
+        "sentiment": "positive",
+        "sentimentScore": 0.8798707723617554
       },
       {
-        "title": "2027 expectations in markets, AI, and healthcare",
-        "url": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html",
+        "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+        "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.9004253149032593
+      },
+      {
+        "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+        "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8298884630203247
+        "sentimentScore": 0.8761290311813354
       },
       {
-        "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
-        "url": "https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.7878021597862244
-      },
-      {
-        "title": "Michael Burry Sends Stark Warning on Netflix Stock",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-stark-warning-153357963.html",
+        "title": "NVDA: Jensen Huang Gifts a Massive 933,000 Nvidia Shares",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html",
         "publisher": "GuruFocus.com",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7770160436630249
-      },
-      {
-        "title": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
-        "publisher": "Reuters",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9366952180862427
-      },
-      {
-        "title": "BC-Most Active Stocks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026811.html",
-        "publisher": "Associated Press",
         "sentiment": "positive",
-        "sentimentScore": 0.877628743648529
+        "sentimentScore": 0.8455130457878113
       },
       {
-        "title": "Disney cuts health coverage for some employee spouses starting in 2027",
-        "url": "https://finance.yahoo.com/video/disney-cuts-health-coverage-for-some-employee-spouses-starting-in-2027-152459166.html",
-        "publisher": "Yahoo Finance Video",
+        "title": "TSMC Stock Is Having Its Worst Quarter Since 2002, Worse Than 2008",
+        "url": "https://247wallst.com/investing/2026/12/29/tsmc-stock-is-having-its-worst-quarter-since-2002-worse-than-2008/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "neutral",
-        "sentimentScore": 0.9218493700027466
+        "sentimentScore": 0.9749940633773804
       },
       {
-        "title": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity.",
-        "url": "https://www.fool.com/investing/2026/12/28/history-says-the-market-could-face-turmoil-in-2027-2-strategies-that-can-turn-adversity-into-opportunity/",
+        "title": "Is AMD Stock a Buy for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/29/is-amd-stock-a-buy-for-2027/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.7570414543151855
+        "sentimentScore": 0.9252585768699646
       },
       {
-        "title": "How Much Nvidia Stock Is Too Much?",
-        "url": "https://www.trefis.com/stock/nvda/articles/638194/how-much-nvidia-stock-is-too-much-the-133-000-risk/2026-12-28",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.6237545609474182
-      },
-      {
-        "title": "Stock Of The Year: Apple",
-        "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+        "url": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9000712037086487
+        "sentimentScore": 0.9288241863250732
+      },
+      {
+        "title": "\u2018At Least Four Neocloud Acquisitions Next Year,\u2019 Says SemiAnalysis\u2019 Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer?",
+        "url": "https://247wallst.com/investing/2026/12/29/at-least-four-neocloud-acquisitions-next-year-says-semianalysis-abhilash-jain-iren-has-plunged-63-this-year-is-it-a-target-or-a-buyer/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.554970920085907
+      },
+      {
+        "title": "Jefferies: SpaceX Adding 37% of New US Data Center Capacity. \u201cWhere the AI Trade Goes Next Year Hinges on SpaceX\u201d",
+        "url": "https://www.tikr.com/blog/jefferies-spacex-adding-37-of-new-us-data-center-capacity-where-the-ai-trade-goes-next-year-hinges-on-spacex?ref=yahoofinance&tlnk=yf-261229-3gp282x9",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.538502037525177
+      },
+      {
+        "title": "Opinion: Nvidia Will Be \u201cthe Top Performing\u201d Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
+        "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.8302915096282959
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 4,
+        "positive": 9,
+        "neutral": 1,
         "negative": 0
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.4,
+        "positive": 0.9,
+        "neutral": 0.1,
         "negative": 0.0
       },
       "total": 10

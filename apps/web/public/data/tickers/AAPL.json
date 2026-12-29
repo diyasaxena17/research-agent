@@ -1,13 +1,13 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-28T15:44:40Z",
+  "asOf": "2026-12-29T14:39:57Z",
   "metrics": {
-    "cumulativeReturn": 0.25540612367020676,
+    "cumulativeReturn": 0.25854795370817096,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.25461098106026636,
-    "downsideDeviation": 0.17412701491866253,
+    "annualizedVolatility": 0.25409810109660824,
+    "downsideDeviation": 0.1737722576257153,
     "betaVsBenchmark": 0.58,
-    "lastClose": 343.67999267578125
+    "lastClose": 344.54010009765625
   },
   "priceSeries": [
     {
@@ -1012,92 +1012,96 @@
     },
     {
       "date": "2026-12-28",
-      "close": 343.67999267578125
+      "close": 343.760009765625
+    },
+    {
+      "date": "2026-12-29",
+      "close": 344.54010009765625
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
-        "url": "https://finance.yahoo.com/video/lamborghini-sells-10-000-cars-110000294.html",
-        "publisher": "Yahoo Finance Video",
-        "sentiment": "positive",
-        "sentimentScore": 0.9083186388015747
+        "title": "\u2018A Qualified Fourth Supplier Gives Buyers Real Leverage,\u2019 Says Counterpoint\u2019s Neil Shah. Micron Has Tumbled 8% in a Week. Here\u2019s What It Means for a 65-Year-Old With $200,000 in MU",
+        "url": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8487833142280579
       },
       {
-        "title": "Stock Of The Year: Apple",
-        "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+        "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
+        "url": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9000712037086487
+        "sentimentScore": 0.7132006883621216
       },
       {
-        "title": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here\u2019s Why",
-        "url": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/",
-        "publisher": "24/7 Wall St.",
+        "title": "Plot Twist: Trump\u2019s Pentagon Drops China\u2019s CXMT From Its Blacklist. Micron Falls, but CXMT\u2019s HBM Trails by a Generation",
+        "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.806980311870575
+      },
+      {
+        "title": "Opinion: Nvidia Will Be \u201cthe Top Performing\u201d Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
+        "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r",
+        "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.9109159111976624
+        "sentimentScore": 0.8302915096282959
       },
       {
-        "title": "Micron Just Landed Apple\u2014Why 2027 Earnings Power Still Re-Rates It",
-        "url": "https://247wallst.com/investing/2026/12/28/micron-just-landed-apple-why-2027-earnings-power-still-re-rates-it/",
-        "publisher": "24/7 Wall St.",
+        "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html",
+        "publisher": "Investing.com",
         "sentiment": "positive",
-        "sentimentScore": 0.7996882200241089
+        "sentimentScore": 0.38369911909103394
       },
       {
-        "title": "IRA Deadline: Sell Apple Stock Or Move The Shares?",
-        "url": "https://www.trefis.com/stock/aapl/articles/638579/your-ira-must-pay-78-431-sell-apple-stock-or-move-it/2026-12-28",
+        "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.9394899606704712
+      },
+      {
+        "title": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron\u2019s Phone Pullback Looks Timely",
+        "url": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5488119125366211
+      },
+      {
+        "title": "Apple Stock At $344: What If China Hits Back?",
+        "url": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.9138358235359192
+        "sentimentScore": 0.5492957830429077
       },
       {
-        "title": "For Apple Stock, Memory Costs Matter More Than Demand",
-        "url": "https://www.trefis.com/stock/aapl/articles/639057/for-apple-stock-memory-costs-matter-more-than-demand/2026-12-28",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.9127331376075745
+        "title": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9492528438568115
       },
       {
-        "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
-        "url": "https://www.trefis.com/stock/qcom/articles/638985/qualcomm-owners-should-worry-more-about-phones-than-apple/2026-12-28",
-        "publisher": "Trefis",
+        "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
+        "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html",
+        "publisher": "GuruFocus.com",
         "sentiment": "positive",
-        "sentimentScore": 0.8945916891098022
-      },
-      {
-        "title": "Selling Old Apple Can Cost More Than It Protects",
-        "url": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.6659903526306152
-      },
-      {
-        "title": "In 2027, we'll become bot bosses",
-        "url": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9196268320083618
-      },
-      {
-        "title": "He Gets His Best Ideas on His Bike, and at 65 One Is That a Man Who Rides 100 Miles a Week Can Skip Medicare Part B. A Driver\u2019s Open Car Door Proves Him Wrong",
-        "url": "https://247wallst.com/personal-finance/2026/12/28/he-gets-his-best-ideas-on-his-bike-and-at-65-one-of-them-is-that-a-man-who-rides-100-miles-a-week-can-skip-medicare-part-b-a-drivers-open-car-door-proves-him-wrong/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.867107093334198
+        "sentimentScore": 0.48797672986984253
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 10,
-        "neutral": 0,
-        "negative": 0
+        "positive": 6,
+        "neutral": 3,
+        "negative": 1
       },
       "ratios": {
-        "positive": 1.0,
-        "neutral": 0.0,
-        "negative": 0.0
+        "positive": 0.6,
+        "neutral": 0.3,
+        "negative": 0.1
       },
       "total": 10
     }

@@ -1,13 +1,13 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-28T15:44:42Z",
+  "asOf": "2026-12-29T14:39:59Z",
   "metrics": {
-    "cumulativeReturn": -0.169328201656623,
+    "cumulativeReturn": -0.15705769763457567,
     "maxDrawdown": -0.3509703293513441,
-    "annualizedVolatility": 0.48430971427550895,
-    "downsideDeviation": 0.3520487874050309,
-    "betaVsBenchmark": 1.986,
-    "lastClose": 381.80999755859375
+    "annualizedVolatility": 0.48284051106481,
+    "downsideDeviation": 0.3506265188786106,
+    "betaVsBenchmark": 1.983,
+    "lastClose": 387.45001220703125
   },
   "priceSeries": [
     {
@@ -1012,92 +1012,96 @@
     },
     {
       "date": "2026-12-28",
-      "close": 381.80999755859375
+      "close": 385.8299865722656
+    },
+    {
+      "date": "2026-12-29",
+      "close": 387.45001220703125
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Uber Fell 25.6% in 2026 While Operating Profit Rose 30%. Are Robotaxis Already Priced In?",
-        "url": "https://www.tikr.com/blog/uber-fell-25-6-in-2026-while-operating-profit-rose-30-are-robotaxis-already-priced-in?ref=yahoofinance&tlnk=yf-261228-2rpq9pm4",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.47307929396629333
-      },
-      {
-        "title": "Michael Burry Puts Uber in His \u201cFat Pitches\u201d Zone. AI Robotaxis Don\u2019t Scare Him",
-        "url": "https://www.tikr.com/blog/michael-burry-puts-uber-in-his-fat-pitches-zone-ai-robotaxis-dont-scare-him?ref=yahoofinance&tlnk=yf-261228-cmg8v4c4",
-        "publisher": "TIKR",
+        "title": "Some of the wildest stuff tech CEOs said in 2026",
+        "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9123691916465759
+        "sentimentScore": 0.8798707723617554
       },
       {
-        "title": "If Stocks Gain $1 Trillion, Poorer Homes Get $66",
-        "url": "https://www.trefis.com/stock/spy/articles/638198/if-stocks-gain-1-trillion-half-of-america-gets-66-a-home/2026-12-28",
+        "title": "US dramatically expands Tesla door handle investigation to include all 5 models",
+        "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.6953286528587341
+      },
+      {
+        "title": "Tesla, SpaceX Will Likely \u2018Come Back To The Table\u2019 Within 3 To 6 Months, Says ARK\u2019s Chief Futurist",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-will-likely-come-back-to-the-table-within-3-to-6-months-says-ark-s-chief-futurist/cNdwH6NRaOA",
+        "publisher": "Stocktwits",
+        "sentiment": "positive",
+        "sentimentScore": 0.7419196367263794
+      },
+      {
+        "title": "Sector Update: Consumer Stocks Decline Pre-Bell Tuesday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-pre-140618434.html",
+        "publisher": "MT Newswires",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9687054753303528
+      },
+      {
+        "title": "The Dates That Matter Most For Tesla Stock",
+        "url": "https://www.trefis.com/stock/tsla/articles/639831/the-dates-that-matter-most-for-tesla-stock/2026-12-29",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8498189449310303
+        "sentimentScore": 0.9304956197738647
       },
       {
-        "title": "Europe's EV Market Heating Up: 4 Automakers to Watch in 2027",
-        "url": "https://finance.yahoo.com/energy/articles/europes-ev-market-heating-4-124300347.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.5812894105911255
-      },
-      {
-        "title": "Wall Street Expects About 479,600 Tesla Deliveries. Here\u2019s What It Would Take for a Record Year",
-        "url": "https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.934392511844635
-      },
-      {
-        "title": "Elon Musk\u2019s Optimus has a 50,000-robot problem",
-        "url": "https://www.thestreet.com/technology/elon-musk-optimus-has-50000-humanoid-robot-problem-china",
-        "publisher": "TheStreet",
-        "sentiment": "positive",
-        "sentimentScore": 0.9365392327308655
-      },
-      {
-        "title": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/claude-ai-predicts-55-chance-115337335.html",
-        "publisher": "GuruFocus.com",
+        "title": "Tesla faces possible US recall as door probe reaches five models",
+        "url": "https://www.proactiveinvestors.com/companies/news/1104122/tesla-faces-possible-us-recall-as-door-probe-reaches-five-models-1104122.html",
+        "publisher": "Proactive",
         "sentiment": "neutral",
-        "sentimentScore": 0.8846433162689209
+        "sentimentScore": 0.7549362182617188
       },
       {
-        "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
-        "url": "https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/",
+        "title": "Here's What $10,000 in Tesla Could Be Worth by 2035 if Optimus Becomes Its Biggest Business",
+        "url": "https://www.fool.com/investing/2026/12/29/heres-what-10000-in-tesla-could-be-worth-by-2035-if-optimus-becomes-its-biggest-business/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.938241720199585
+        "sentimentScore": 0.9201895594596863
       },
       {
-        "title": "Tilson Flips to Cybercab Bull. Uber Has a Problem: Austin Cybercab Fares Fell 28% in a Day",
-        "url": "https://www.tikr.com/blog/tilson-flips-to-cybercab-bull-uber-has-a-problem-austin-cybercab-fares-fell-28-in-a-day?ref=yahoofinance&tlnk=yf-261228-35f527qg",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9615350961685181
+        "title": "Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge",
+        "url": "https://finance.yahoo.com/markets/article/salesforce-ceo-marc-benioff-unfollows-everyone-on-x-except-elon-musk-in-dramatic-social-media-purge-125844096.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.7951933741569519
       },
       {
-        "title": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
-        "url": "https://www.fool.com/investing/2026/12/28/alphabet-stock-is-headed-for-a-losing-year-history-says-what-happens-to-magnificent-seven-stocks-after-one/",
-        "publisher": "Motley Fool",
-        "sentiment": "neutral",
-        "sentimentScore": 0.7675187587738037
+        "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+        "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.9004253149032593
+      },
+      {
+        "title": "Your $500,000 Of Tesla Stock Is Now $394,000. Sell It, Give It Or Leave It?",
+        "url": "https://www.trefis.com/stock/tsla/articles/639497/your-500-000-of-tesla-stock-is-now-394-000-sell-it-give-it-or-leave-it/2026-12-29",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9106748104095459
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 3,
-        "negative": 1
+        "positive": 8,
+        "neutral": 2,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.3,
-        "negative": 0.1
+        "positive": 0.8,
+        "neutral": 0.2,
+        "negative": 0.0
       },
       "total": 10
     }

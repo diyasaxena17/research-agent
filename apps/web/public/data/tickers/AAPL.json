@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-29T14:39:57Z",
+  "asOf": "2026-12-30T13:46:31Z",
   "metrics": {
-    "cumulativeReturn": 0.25854795370817096,
+    "cumulativeReturn": 0.2575069971508508,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.25409810109660824,
-    "downsideDeviation": 0.1737722576257153,
+    "annualizedVolatility": 0.2545887960103185,
+    "downsideDeviation": 0.17410476908735553,
     "betaVsBenchmark": 0.58,
-    "lastClose": 344.54010009765625
+    "lastClose": 343.3999938964844
   },
   "priceSeries": [
-    {
-      "date": "2025-12-29",
-      "close": 273.760009765625
-    },
     {
       "date": "2025-12-30",
       "close": 273.0799865722656
@@ -1016,91 +1012,91 @@
     },
     {
       "date": "2026-12-29",
-      "close": 344.54010009765625
+      "close": 343.3999938964844
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "\u2018A Qualified Fourth Supplier Gives Buyers Real Leverage,\u2019 Says Counterpoint\u2019s Neil Shah. Micron Has Tumbled 8% in a Week. Here\u2019s What It Means for a 65-Year-Old With $200,000 in MU",
-        "url": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.8487833142280579
-      },
-      {
-        "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
-        "url": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.7132006883621216
-      },
-      {
-        "title": "Plot Twist: Trump\u2019s Pentagon Drops China\u2019s CXMT From Its Blacklist. Micron Falls, but CXMT\u2019s HBM Trails by a Generation",
-        "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.806980311870575
-      },
-      {
-        "title": "Opinion: Nvidia Will Be \u201cthe Top Performing\u201d Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
-        "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.8302915096282959
-      },
-      {
-        "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html",
-        "publisher": "Investing.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.38369911909103394
-      },
-      {
-        "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.9394899606704712
-      },
-      {
-        "title": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron\u2019s Phone Pullback Looks Timely",
-        "url": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw",
-        "publisher": "TIKR",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5488119125366211
-      },
-      {
-        "title": "Apple Stock At $344: What If China Hits Back?",
-        "url": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29",
+        "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
+        "url": "https://www.trefis.com/stock/qcom/articles/640159/your-qualcomm-stock-is-cheaper-not-safer/2026-12-30",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.5492957830429077
+        "sentimentScore": 0.8738875985145569
       },
       {
-        "title": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "negative",
-        "sentimentScore": 0.9492528438568115
+        "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+        "publisher": "Reuters",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6371992826461792
       },
       {
-        "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-        "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html",
-        "publisher": "GuruFocus.com",
+        "title": "Will Netflix Stock Recover Before You Need The Money?",
+        "url": "https://www.trefis.com/stock/nflx/articles/640287/will-netflix-stock-recover-one-comeback-took-over-four-years/2026-12-30",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.48797672986984253
+        "sentimentScore": 0.7857304811477661
+      },
+      {
+        "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
+        "url": "https://247wallst.com/personal-finance/2026/12/30/1000-shares-of-apple-can-move-from-an-ira-to-a-roth-without-being-sold-at-about-341-a-share-that-adds-roughly-341500-to-your-taxable-income/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.9381152987480164
+      },
+      {
+        "title": "Space Capital CEO: 10 predictions for the space economy in 2027",
+        "url": "https://finance.yahoo.com/markets/article/space-capital-ceo-10-predictions-for-the-space-economy-in-2027-100000968.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.8950279355049133
+      },
+      {
+        "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+        "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
+        "publisher": "Investing.com",
+        "sentiment": "negative",
+        "sentimentScore": 0.570755660533905
+      },
+      {
+        "title": "Apple Is \u201cTough to Justify\u201d at 37x Earnings, per Scott Galloway. He Still Owns It",
+        "url": "https://www.tikr.com/blog/apple-is-tough-to-justify-at-37x-earnings-per-scott-galloway-he-still-owns-it?ref=yahoofinance&tlnk=yf-261230-wqwf5g3f",
+        "publisher": "TIKR",
+        "sentiment": "positive",
+        "sentimentScore": 0.922234058380127
+      },
+      {
+        "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
+        "url": "https://www.fool.com/investing/2026/12/30/president-donald-trump-s-3-largest-stock-holdings-the-2-stocks-i-d-buy-and-1-i-d-hold/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.942372739315033
+      },
+      {
+        "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes \u2014 PANW, RBLX, AAPL, FTNT In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8",
+        "publisher": "Stocktwits",
+        "sentiment": "positive",
+        "sentimentScore": 0.7066568732261658
+      },
+      {
+        "title": "HPQ Owners Should Watch Profit Per Share, Not P/E",
+        "url": "https://www.trefis.com/stock/hpq/articles/639282/hpq-owners-should-watch-profit-per-share-not-p-e/2026-12-29",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9349223971366882
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 3,
+        "positive": 8,
+        "neutral": 1,
         "negative": 1
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.3,
+        "positive": 0.8,
+        "neutral": 0.1,
         "negative": 0.1
       },
       "total": 10

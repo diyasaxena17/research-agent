@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-29T14:39:59Z",
+  "asOf": "2026-12-30T13:46:32Z",
   "metrics": {
-    "cumulativeReturn": -0.24561680707530475,
+    "cumulativeReturn": -0.2529060167098147,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.550163938028696,
-    "downsideDeviation": 0.34182750408987456,
-    "betaVsBenchmark": 2.496,
-    "lastClose": 141.99000549316406
+    "annualizedVolatility": 0.5513823441820206,
+    "downsideDeviation": 0.3427126214424245,
+    "betaVsBenchmark": 2.497,
+    "lastClose": 140.11000061035156
   },
   "priceSeries": [
-    {
-      "date": "2025-12-29",
-      "close": 188.22000122070312
-    },
     {
       "date": "2025-12-30",
       "close": 187.5399932861328
@@ -1016,92 +1012,92 @@
     },
     {
       "date": "2026-12-29",
-      "close": 141.99000549316406
+      "close": 140.11000061035156
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Some of the wildest stuff tech CEOs said in 2026",
-        "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+        "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+        "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.8798707723617554
+        "sentimentScore": 0.9459816813468933
       },
       {
-        "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
-        "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.9004253149032593
-      },
-      {
-        "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
-        "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
+        "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+        "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8761290311813354
+        "sentimentScore": 0.8972324132919312
       },
       {
-        "title": "NVDA: Jensen Huang Gifts a Massive 933,000 Nvidia Shares",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.8455130457878113
-      },
-      {
-        "title": "TSMC Stock Is Having Its Worst Quarter Since 2002, Worse Than 2008",
-        "url": "https://247wallst.com/investing/2026/12/29/tsmc-stock-is-having-its-worst-quarter-since-2002-worse-than-2008/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9749940633773804
-      },
-      {
-        "title": "Is AMD Stock a Buy for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/29/is-amd-stock-a-buy-for-2027/",
+        "title": "46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026",
+        "url": "https://www.fool.com/investing/2026/12/30/46-3-berkshire-hathaway-s-portfolio-parked-3-stocks-paid-conglomerate-usd1-6-billion-dividends-2026/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9252585768699646
+        "sentimentScore": 0.946099042892456
       },
       {
-        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-        "url": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/",
+        "title": "2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune",
+        "url": "https://www.fool.com/investing/2026/12/30/2-beaten-down-ai-chip-stocks-that-could-help-make-you-a-fortune/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.7529740333557129
+      },
+      {
+        "title": "Nvidia Could Double Even After Growth Slows, Demmert Says",
+        "url": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html",
+        "publisher": " TheStreet",
+        "sentiment": "negative",
+        "sentimentScore": 0.8438637256622314
+      },
+      {
+        "title": "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield",
+        "url": "https://www.fool.com/investing/2026/12/30/this-is-the-largest-stock-in-the-s-and-p-500-index-with-a-5-dividend-yield/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.9300896525382996
+      },
+      {
+        "title": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
+        "url": "https://www.fool.com/investing/2026/12/30/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-the-ai-chip-boom-in-2027/",
+        "publisher": "Motley Fool",
+        "sentiment": "neutral",
+        "sentimentScore": 0.47378435730934143
+      },
+      {
+        "title": "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
+        "url": "https://www.fool.com/investing/2026/12/30/we-may-be-witnessing-a-historic-rotation-into-healthcare-stocks-and-im-not-talking-about-eli-lilly/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.8490188717842102
+      },
+      {
+        "title": "Why Broadcom Bankrolling Oracle\u2019s Chip Purchases for OpenAI Would Matter",
+        "url": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/",
         "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.9288241863250732
+        "sentimentScore": 0.9344262480735779
       },
       {
-        "title": "\u2018At Least Four Neocloud Acquisitions Next Year,\u2019 Says SemiAnalysis\u2019 Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer?",
-        "url": "https://247wallst.com/investing/2026/12/29/at-least-four-neocloud-acquisitions-next-year-says-semianalysis-abhilash-jain-iren-has-plunged-63-this-year-is-it-a-target-or-a-buyer/",
-        "publisher": "24/7 Wall St.",
+        "title": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is \u2018Insatiable\u2019",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64500047/michael-burry-ai-bubble-demand?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+        "publisher": "Benzinga Prediction Markets",
         "sentiment": "positive",
-        "sentimentScore": 0.554970920085907
-      },
-      {
-        "title": "Jefferies: SpaceX Adding 37% of New US Data Center Capacity. \u201cWhere the AI Trade Goes Next Year Hinges on SpaceX\u201d",
-        "url": "https://www.tikr.com/blog/jefferies-spacex-adding-37-of-new-us-data-center-capacity-where-the-ai-trade-goes-next-year-hinges-on-spacex?ref=yahoofinance&tlnk=yf-261229-3gp282x9",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.538502037525177
-      },
-      {
-        "title": "Opinion: Nvidia Will Be \u201cthe Top Performing\u201d Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
-        "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r",
-        "publisher": "TIKR",
-        "sentiment": "positive",
-        "sentimentScore": 0.8302915096282959
+        "sentimentScore": 0.8397606611251831
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 9,
+        "positive": 8,
         "neutral": 1,
-        "negative": 0
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.9,
+        "positive": 0.8,
         "neutral": 0.1,
-        "negative": 0.0
+        "negative": 0.1
       },
       "total": 10
     }

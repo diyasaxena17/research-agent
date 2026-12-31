@@ -1,19 +1,15 @@
 {
   "ticker": "NVDA",
-  "asOf": "2026-12-30T13:46:32Z",
+  "asOf": "2026-12-31T13:58:52Z",
   "metrics": {
-    "cumulativeReturn": -0.2529060167098147,
+    "cumulativeReturn": -0.26718499641316185,
     "maxDrawdown": -0.501671967550136,
-    "annualizedVolatility": 0.5513823441820206,
-    "downsideDeviation": 0.3427126214424245,
-    "betaVsBenchmark": 2.497,
-    "lastClose": 140.11000061035156
+    "annualizedVolatility": 0.5518850437477083,
+    "downsideDeviation": 0.3435528688048687,
+    "betaVsBenchmark": 2.501,
+    "lastClose": 136.6699981689453
   },
   "priceSeries": [
-    {
-      "date": "2025-12-30",
-      "close": 187.5399932861328
-    },
     {
       "date": "2025-12-31",
       "close": 186.5
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-29",
       "close": 140.11000061035156
+    },
+    {
+      "date": "2026-12-30",
+      "close": 136.6699981689453
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-        "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+        "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+        "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.9459816813468933
+        "sentimentScore": 0.6752996444702148
       },
       {
-        "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-        "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+        "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5048465728759766
+      },
+      {
+        "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+        "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+        "publisher": "Yahoo Finance Video",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6036557555198669
+      },
+      {
+        "title": "OpenAI's chip bet could change its IPO story",
+        "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
         "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.8972324132919312
+        "sentimentScore": 0.7999738454818726
       },
       {
-        "title": "46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026",
-        "url": "https://www.fool.com/investing/2026/12/30/46-3-berkshire-hathaway-s-portfolio-parked-3-stocks-paid-conglomerate-usd1-6-billion-dividends-2026/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.946099042892456
-      },
-      {
-        "title": "2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune",
-        "url": "https://www.fool.com/investing/2026/12/30/2-beaten-down-ai-chip-stocks-that-could-help-make-you-a-fortune/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.7529740333557129
-      },
-      {
-        "title": "Nvidia Could Double Even After Growth Slows, Demmert Says",
-        "url": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html",
-        "publisher": " TheStreet",
-        "sentiment": "negative",
-        "sentimentScore": 0.8438637256622314
-      },
-      {
-        "title": "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield",
-        "url": "https://www.fool.com/investing/2026/12/30/this-is-the-largest-stock-in-the-s-and-p-500-index-with-a-5-dividend-yield/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9300896525382996
-      },
-      {
-        "title": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
-        "url": "https://www.fool.com/investing/2026/12/30/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-the-ai-chip-boom-in-2027/",
-        "publisher": "Motley Fool",
+        "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+        "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+        "publisher": "Yahoo Finance",
         "sentiment": "neutral",
-        "sentimentScore": 0.47378435730934143
+        "sentimentScore": 0.9592655301094055
       },
       {
-        "title": "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
-        "url": "https://www.fool.com/investing/2026/12/30/we-may-be-witnessing-a-historic-rotation-into-healthcare-stocks-and-im-not-talking-about-eli-lilly/",
+        "title": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
+        "url": "https://247wallst.com/investing/2026/12/31/super-micro-lawsuit-claims-an-nvidia-inspector-was-paid-off-to-pass-data-centers/",
+        "publisher": "24/7 Wall St.",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9545676708221436
+      },
+      {
+        "title": "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth\u00a0by the End of 2027 in a Best-Case and Worst-Case Scenario",
+        "url": "https://www.fool.com/investing/2026/12/31/prediction-this-is-what-a-usd5-000-investment-in-nvidia-right-now-could-be-worth-by-the-end-of-2027-in-a-best-case-and-worst-case-scenario/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.8490188717842102
+        "sentimentScore": 0.8896734118461609
       },
       {
-        "title": "Why Broadcom Bankrolling Oracle\u2019s Chip Purchases for OpenAI Would Matter",
-        "url": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/",
-        "publisher": "24/7 Wall St.",
+        "title": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+        "url": "https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9344262480735779
+        "sentimentScore": 0.5992665886878967
       },
       {
-        "title": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is \u2018Insatiable\u2019",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64500047/michael-burry-ai-bubble-demand?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-        "publisher": "Benzinga Prediction Markets",
+        "title": "Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/missed-fortinet-ftnt-176-run-130840205.html",
+        "publisher": "Simply Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.8397606611251831
+        "sentimentScore": 0.9348620772361755
+      },
+      {
+        "title": "Why Google Slips Your Question Into AI Mode",
+        "url": "https://www.trefis.com/stock/googl/articles/632000/5-cents-a-search-why-google-slips-your-question-into-ai-mode/2026-12-31",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9135321974754333
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
-        "neutral": 1,
-        "negative": 1
+        "positive": 6,
+        "neutral": 4,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.8,
-        "neutral": 0.1,
-        "negative": 0.1
+        "positive": 0.6,
+        "neutral": 0.4,
+        "negative": 0.0
       },
       "total": 10
     }

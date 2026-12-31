@@ -2,42 +2,42 @@
   "watchlist": [
     {
       "ticker": "AAPL",
-      "lastClose": 343.3999938964844,
-      "cumulativeReturn": 0.2575069971508508,
+      "lastClose": 339.9800109863281,
+      "cumulativeReturn": 0.2505702541941748,
       "maxDrawdown": -0.12706223591210086,
-      "annualizedVolatility": 0.2545887960103185,
-      "downsideDeviation": 0.17410476908735553,
-      "asOf": "2026-12-30T13:46:31Z"
+      "annualizedVolatility": 0.25476878626067495,
+      "downsideDeviation": 0.17433396294206968,
+      "asOf": "2026-12-31T13:58:51Z"
     },
     {
       "ticker": "MSFT",
-      "lastClose": 461.8399963378906,
-      "cumulativeReturn": -0.052597058485658765,
-      "maxDrawdown": -0.27621650401956466,
-      "annualizedVolatility": 0.35351165302720633,
-      "downsideDeviation": 0.22919313373668612,
-      "asOf": "2026-12-30T13:46:32Z"
+      "lastClose": 462.1700134277344,
+      "cumulativeReturn": -0.044352967011331956,
+      "maxDrawdown": -0.27043962173902614,
+      "annualizedVolatility": 0.3534215222502358,
+      "downsideDeviation": 0.22905521471132018,
+      "asOf": "2026-12-31T13:58:52Z"
     },
     {
       "ticker": "NVDA",
-      "lastClose": 140.11000061035156,
-      "cumulativeReturn": -0.2529060167098147,
+      "lastClose": 136.6699981689453,
+      "cumulativeReturn": -0.26718499641316185,
       "maxDrawdown": -0.501671967550136,
-      "annualizedVolatility": 0.5513823441820206,
-      "downsideDeviation": 0.3427126214424245,
-      "asOf": "2026-12-30T13:46:32Z"
+      "annualizedVolatility": 0.5518850437477083,
+      "downsideDeviation": 0.3435528688048687,
+      "asOf": "2026-12-31T13:58:52Z"
     },
     {
       "ticker": "TSLA",
-      "lastClose": 384.239990234375,
-      "cumulativeReturn": -0.1544572399988664,
-      "maxDrawdown": -0.3435292297331728,
-      "annualizedVolatility": 0.48367529459653713,
-      "downsideDeviation": 0.3511670822685301,
-      "asOf": "2026-12-30T13:46:33Z"
+      "lastClose": 387.5400085449219,
+      "cumulativeReturn": -0.1382637919305395,
+      "maxDrawdown": -0.3395177929562754,
+      "annualizedVolatility": 0.4836466427082295,
+      "downsideDeviation": 0.35101287019744987,
+      "asOf": "2026-12-31T13:58:53Z"
     }
   ],
-  "generatedAt": "2026-12-30T13:46:33Z",
+  "generatedAt": "2026-12-31T13:58:53Z",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -54,26 +54,26 @@
     "values": [
       [
         1.0,
-        0.2167,
-        0.1155,
-        0.1588
+        0.216,
+        0.117,
+        0.1574
       ],
       [
-        0.2167,
+        0.216,
         1.0,
-        0.2376,
-        0.2306
+        0.2371,
+        0.2302
       ],
       [
-        0.1155,
-        0.2376,
+        0.117,
+        0.2371,
         1.0,
-        0.5008
+        0.4994
       ],
       [
-        0.1588,
-        0.2306,
-        0.5008,
+        0.1574,
+        0.2302,
+        0.4994,
         1.0
       ]
     ]

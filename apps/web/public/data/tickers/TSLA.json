@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-30T13:46:33Z",
+  "asOf": "2026-12-31T13:58:53Z",
   "metrics": {
-    "cumulativeReturn": -0.1544572399988664,
-    "maxDrawdown": -0.3435292297331728,
-    "annualizedVolatility": 0.48367529459653713,
-    "downsideDeviation": 0.3511670822685301,
-    "betaVsBenchmark": 1.982,
-    "lastClose": 384.239990234375
+    "cumulativeReturn": -0.1382637919305395,
+    "maxDrawdown": -0.3395177929562754,
+    "annualizedVolatility": 0.4836466427082295,
+    "downsideDeviation": 0.35101287019744987,
+    "betaVsBenchmark": 1.974,
+    "lastClose": 387.5400085449219
   },
   "priceSeries": [
-    {
-      "date": "2025-12-30",
-      "close": 454.42999267578125
-    },
     {
       "date": "2025-12-31",
       "close": 449.7200012207031
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-29",
       "close": 384.239990234375
+    },
+    {
+      "date": "2026-12-30",
+      "close": 387.5400085449219
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
-        "url": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.931047260761261
-      },
-      {
-        "title": "Tesla is on the cusp of record annual sales after 2 years of declines",
-        "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html",
-        "publisher": "Yahoo Finance",
+        "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-2027-valuation-stress-test-133223944.html",
+        "publisher": "Investing.com",
         "sentiment": "negative",
-        "sentimentScore": 0.9344347715377808
+        "sentimentScore": 0.7344523072242737
       },
       {
-        "title": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
-        "url": "https://www.fool.com/investing/2026/12/30/10000-invested-in-tesla-the-day-spacex-went-public-is-worth-this-much-today/",
-        "publisher": "Motley Fool",
+        "title": "Which Magnificent Seven Stock Should You Own In 2027?",
+        "url": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31",
+        "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.8831008076667786
+        "sentimentScore": 0.9496090412139893
       },
       {
-        "title": "$1 Million In Consumer Fund XLY Fell To $410,000 By 2009. It Healed Before The S&P 500",
-        "url": "https://www.trefis.com/stock/xly/articles/640042/1-million-in-consumer-fund-xly-fell-to-410-000-by-2009-it-healed-before-the-s-p-500/2026-12-30",
+        "title": "Top EV and AV Bets to Turbocharge Your Portfolio in 2027",
+        "url": "https://finance.yahoo.com/technology/articles/top-ev-av-bets-turbocharge-121000456.html",
+        "publisher": "Zacks",
+        "sentiment": "positive",
+        "sentimentScore": 0.9261221885681152
+      },
+      {
+        "title": "Elon Musk\u2019s Optimus has a customer problem Tesla can\u2019t fix yet",
+        "url": "https://www.thestreet.com/technology/elon-musks-optimus-has-a-customer-problem-tesla-cant-fix-yet",
+        "publisher": "TheStreet",
+        "sentiment": "neutral",
+        "sentimentScore": 0.9352135062217712
+      },
+      {
+        "title": "Latest News In Energy Transition - Powering The Future: $566M Cormorant Energy Storage Project",
+        "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-powering-113701598.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.8475021719932556
+      },
+      {
+        "title": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
+        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "positive",
+        "sentimentScore": 0.6092711687088013
+      },
+      {
+        "title": "Can Tesla Stock Fall 40%?",
+        "url": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31",
         "publisher": "Trefis",
         "sentiment": "neutral",
-        "sentimentScore": 0.9667665362358093
+        "sentimentScore": 0.9449834823608398
       },
       {
-        "title": "Tesla\u2019s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird \u2013 Flags Two Potential Catalysts For 2027",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.9290629625320435
+        "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+        "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "positive",
+        "sentimentScore": 0.8485472798347473
       },
       {
-        "title": "Agentic and Physical AI Are \u201cthe Biggest Drivers of NAND Consumption,\u201d Says Lam Research. The 2028 NAND Glut Could Vanish",
-        "url": "https://www.tikr.com/blog/agentic-and-physical-ai-are-the-biggest-drivers-of-nand-consumption-says-lam-research-the-2028-nand-glut-could-vanish?ref=yahoofinance&tlnk=yf-261230-wxh4cchx",
+        "title": "SpaceX Reportedly Used Anthropic\u2019s Claude to Train Grok. Now a $3 Billion-a-Month Lease Is in Doubt",
+        "url": "https://www.tikr.com/blog/spacex-reportedly-used-anthropics-claude-to-train-grok-now-a-3-billion-a-month-lease-is-in-doubt?ref=yahoofinance&tlnk=yf-261231-v9mc6wg4",
         "publisher": "TIKR",
         "sentiment": "positive",
-        "sentimentScore": 0.8935151696205139
+        "sentimentScore": 0.9203353524208069
       },
       {
-        "title": "\u201cBYD and Geely Caught Up\u201d After Tesla Sold in China. Nvidia\u2019s China Push Risks the Same Ending",
-        "url": "https://www.tikr.com/blog/byd-and-geely-caught-up-after-tesla-sold-in-china-nvidias-china-push-risks-the-same-ending?ref=yahoofinance&tlnk=yf-261230-jgvppqrw",
-        "publisher": "TIKR",
-        "sentiment": "negative",
-        "sentimentScore": 0.5972415208816528
-      },
-      {
-        "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-        "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS",
-        "publisher": "Stocktwits",
+        "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
+        "url": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem",
+        "publisher": "TheStreet",
         "sentiment": "positive",
-        "sentimentScore": 0.589657723903656
-      },
-      {
-        "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford\u2019s Spot, Says Former Ford CEO",
-        "url": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.8988624811172485
-      },
-      {
-        "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW",
-        "publisher": "Stocktwits",
-        "sentiment": "negative",
-        "sentimentScore": 0.9489234685897827
+        "sentimentScore": 0.8456694483757019
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 4,
-        "neutral": 1,
-        "negative": 5
+        "positive": 7,
+        "neutral": 2,
+        "negative": 1
       },
       "ratios": {
-        "positive": 0.4,
-        "neutral": 0.1,
-        "negative": 0.5
+        "positive": 0.7,
+        "neutral": 0.2,
+        "negative": 0.1
       },
       "total": 10
     }

@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-30T13:46:31Z",
+  "asOf": "2026-12-31T13:58:51Z",
   "metrics": {
-    "cumulativeReturn": 0.2575069971508508,
+    "cumulativeReturn": 0.2505702541941748,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.2545887960103185,
-    "downsideDeviation": 0.17410476908735553,
-    "betaVsBenchmark": 0.58,
-    "lastClose": 343.3999938964844
+    "annualizedVolatility": 0.25476878626067495,
+    "downsideDeviation": 0.17433396294206968,
+    "betaVsBenchmark": 0.582,
+    "lastClose": 339.9800109863281
   },
   "priceSeries": [
-    {
-      "date": "2025-12-30",
-      "close": 273.0799865722656
-    },
     {
       "date": "2025-12-31",
       "close": 271.8599853515625
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-29",
       "close": 343.3999938964844
+    },
+    {
+      "date": "2026-12-30",
+      "close": 339.9800109863281
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
-        "url": "https://www.trefis.com/stock/qcom/articles/640159/your-qualcomm-stock-is-cheaper-not-safer/2026-12-30",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.8738875985145569
-      },
-      {
-        "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
-        "publisher": "Reuters",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6371992826461792
-      },
-      {
-        "title": "Will Netflix Stock Recover Before You Need The Money?",
-        "url": "https://www.trefis.com/stock/nflx/articles/640287/will-netflix-stock-recover-one-comeback-took-over-four-years/2026-12-30",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.7857304811477661
-      },
-      {
-        "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
-        "url": "https://247wallst.com/personal-finance/2026/12/30/1000-shares-of-apple-can-move-from-an-ira-to-a-roth-without-being-sold-at-about-341-a-share-that-adds-roughly-341500-to-your-taxable-income/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.9381152987480164
-      },
-      {
-        "title": "Space Capital CEO: 10 predictions for the space economy in 2027",
-        "url": "https://finance.yahoo.com/markets/article/space-capital-ceo-10-predictions-for-the-space-economy-in-2027-100000968.html",
+        "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+        "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.8950279355049133
+        "sentimentScore": 0.8485474586486816
       },
       {
-        "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
-        "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
-        "publisher": "Investing.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.570755660533905
-      },
-      {
-        "title": "Apple Is \u201cTough to Justify\u201d at 37x Earnings, per Scott Galloway. He Still Owns It",
-        "url": "https://www.tikr.com/blog/apple-is-tough-to-justify-at-37x-earnings-per-scott-galloway-he-still-owns-it?ref=yahoofinance&tlnk=yf-261230-wqwf5g3f",
-        "publisher": "TIKR",
+        "title": "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
+        "url": "https://247wallst.com/personal-finance/2026/12/31/jepi-paid-about-162700-on-500000-over-four-years-spyi-paid-about-264100-and-its-shares-grew-more-too/",
+        "publisher": "24/7 Wall St.",
         "sentiment": "positive",
-        "sentimentScore": 0.922234058380127
+        "sentimentScore": 0.7674899697303772
       },
       {
-        "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
-        "url": "https://www.fool.com/investing/2026/12/30/president-donald-trump-s-3-largest-stock-holdings-the-2-stocks-i-d-buy-and-1-i-d-hold/",
+        "title": "Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-agrees-pay-samsung-133045886.html",
+        "publisher": "GuruFocus.com",
+        "sentiment": "negative",
+        "sentimentScore": 0.8552259802818298
+      },
+      {
+        "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
+        "url": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/",
         "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.942372739315033
+        "sentimentScore": 0.9344578981399536
       },
       {
-        "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes \u2014 PANW, RBLX, AAPL, FTNT In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8",
-        "publisher": "Stocktwits",
-        "sentiment": "positive",
-        "sentimentScore": 0.7066568732261658
-      },
-      {
-        "title": "HPQ Owners Should Watch Profit Per Share, Not P/E",
-        "url": "https://www.trefis.com/stock/hpq/articles/639282/hpq-owners-should-watch-profit-per-share-not-p-e/2026-12-29",
+        "title": "Which Magnificent Seven Stock Should You Own In 2027?",
+        "url": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.9349223971366882
+        "sentimentScore": 0.9496090412139893
+      },
+      {
+        "title": "Warning for Micron: Apple\u2019s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
+        "url": "https://www.tikr.com/blog/warning-for-micron-apples-inventory-just-hit-a-record-14-5-billion-memory-buyers-may-have-bought-ahead?ref=yahoofinance&tlnk=yf-261231-rfpxq6mc",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.5921739935874939
+      },
+      {
+        "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
+        "url": "https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9349517822265625
+      },
+      {
+        "title": "Google Stock At $282: What If Search Keeps Slowing?",
+        "url": "https://www.trefis.com/stock/googl/articles/640359/google-stock-at-286-what-if-search-keeps-slowing/2026-12-31",
+        "publisher": "Trefis",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6299932599067688
+      },
+      {
+        "title": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
+        "url": "https://www.trefis.com/stock/voo/articles/640040/at-57-with-800-000-in-an-old-401-k-leave-150-000-there-before-moving-the-rest-to-voo/2026-12-30",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9105153679847717
+      },
+      {
+        "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+        "publisher": "Yahoo Finance",
+        "sentiment": "neutral",
+        "sentimentScore": 0.5048465728759766
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 8,
-        "neutral": 1,
-        "negative": 1
+        "positive": 6,
+        "neutral": 2,
+        "negative": 2
       },
       "ratios": {
-        "positive": 0.8,
-        "neutral": 0.1,
-        "negative": 0.1
+        "positive": 0.6,
+        "neutral": 0.2,
+        "negative": 0.2
       },
       "total": 10
     }

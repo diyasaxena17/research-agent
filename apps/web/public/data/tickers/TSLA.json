@@ -1,19 +1,15 @@
 {
   "ticker": "TSLA",
-  "asOf": "2026-12-31T13:58:53Z",
+  "asOf": "2027-01-01T14:37:44Z",
   "metrics": {
-    "cumulativeReturn": -0.1382637919305395,
+    "cumulativeReturn": -0.1097541860569774,
     "maxDrawdown": -0.3395177929562754,
-    "annualizedVolatility": 0.4836466427082295,
-    "downsideDeviation": 0.35101287019744987,
-    "betaVsBenchmark": 1.974,
-    "lastClose": 387.5400085449219
+    "annualizedVolatility": 0.48299016143815776,
+    "downsideDeviation": 0.35004799354470556,
+    "betaVsBenchmark": 1.967,
+    "lastClose": 389.989990234375
   },
   "priceSeries": [
-    {
-      "date": "2025-12-31",
-      "close": 449.7200012207031
-    },
     {
       "date": "2026-01-02",
       "close": 438.07000732421875
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-30",
       "close": 387.5400085449219
+    },
+    {
+      "date": "2026-12-31",
+      "close": 389.989990234375
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-2027-valuation-stress-test-133223944.html",
-        "publisher": "Investing.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.7344523072242737
-      },
-      {
-        "title": "Which Magnificent Seven Stock Should You Own In 2027?",
-        "url": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31",
-        "publisher": "Trefis",
-        "sentiment": "positive",
-        "sentimentScore": 0.9496090412139893
-      },
-      {
-        "title": "Top EV and AV Bets to Turbocharge Your Portfolio in 2027",
-        "url": "https://finance.yahoo.com/technology/articles/top-ev-av-bets-turbocharge-121000456.html",
-        "publisher": "Zacks",
-        "sentiment": "positive",
-        "sentimentScore": 0.9261221885681152
-      },
-      {
-        "title": "Elon Musk\u2019s Optimus has a customer problem Tesla can\u2019t fix yet",
-        "url": "https://www.thestreet.com/technology/elon-musks-optimus-has-a-customer-problem-tesla-cant-fix-yet",
-        "publisher": "TheStreet",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9352135062217712
-      },
-      {
-        "title": "Latest News In Energy Transition - Powering The Future: $566M Cormorant Energy Storage Project",
-        "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-powering-113701598.html",
-        "publisher": "Simply Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.8475021719932556
-      },
-      {
-        "title": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "positive",
-        "sentimentScore": 0.6092711687088013
-      },
-      {
-        "title": "Can Tesla Stock Fall 40%?",
-        "url": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31",
-        "publisher": "Trefis",
-        "sentiment": "neutral",
-        "sentimentScore": 0.9449834823608398
-      },
-      {
-        "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
-        "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html",
+        "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
         "publisher": "Yahoo Finance",
         "sentiment": "positive",
-        "sentimentScore": 0.8485472798347473
+        "sentimentScore": 0.8958371877670288
       },
       {
-        "title": "SpaceX Reportedly Used Anthropic\u2019s Claude to Train Grok. Now a $3 Billion-a-Month Lease Is in Doubt",
-        "url": "https://www.tikr.com/blog/spacex-reportedly-used-anthropics-claude-to-train-grok-now-a-3-billion-a-month-lease-is-in-doubt?ref=yahoofinance&tlnk=yf-261231-v9mc6wg4",
-        "publisher": "TIKR",
+        "title": "8 bold AI predictions for 2027",
+        "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html",
+        "publisher": "Yahoo Finance Video",
         "sentiment": "positive",
-        "sentimentScore": 0.9203353524208069
+        "sentimentScore": 0.9189687967300415
       },
       {
-        "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
-        "url": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem",
+        "title": "Retiring From Tesla? Your Stock Becomes Your Paycheck",
+        "url": "https://www.trefis.com/stock/tsla/articles/640895/leaving-tesla-s-payroll-1-million-became-853-000-in-a-year/2026-12-31",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9302994608879089
+      },
+      {
+        "title": "Is Your Advisor Worth 1% A Year?",
+        "url": "https://www.trefis.com/stock/vti/articles/640944/is-your-advisor-worth-1-a-year/2027-01-01",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.9405310750007629
+      },
+      {
+        "title": "Pay Cash For A $50,000 Car, Or Borrow?",
+        "url": "https://www.trefis.com/stock/spy/articles/638821/pay-cash-for-a-50-000-car-or-borrow/2027-01-01",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.8834641575813293
+      },
+      {
+        "title": "Is a $29,990 Cybercab a Better Investment Than $29,990 of Tesla Stock?",
+        "url": "https://www.fool.com/investing/2027/01/01/is-a-29990-cybercab-a-better-investment-than-29990-of-tesla-stock/",
+        "publisher": "Motley Fool",
+        "sentiment": "positive",
+        "sentimentScore": 0.7731026411056519
+      },
+      {
+        "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
+        "url": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "positive",
+        "sentimentScore": 0.6364716291427612
+      },
+      {
+        "title": "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?",
+        "url": "https://www.tikr.com/blog/uber-is-down-11-in-a-month-what-will-it-take-to-get-uber-stock-back-to-65?ref=yahoofinance&tlnk=yf-270101-vc7xm6p8",
+        "publisher": "TIKR",
+        "sentiment": "neutral",
+        "sentimentScore": 0.8863958120346069
+      },
+      {
+        "title": "China just handed Tesla a battery problem",
+        "url": "https://www.thestreet.com/automotive/china-just-handed-tesla-a-battery-problem",
         "publisher": "TheStreet",
         "sentiment": "positive",
-        "sentimentScore": 0.8456694483757019
+        "sentimentScore": 0.6571539044380188
+      },
+      {
+        "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
+        "url": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027",
+        "publisher": "Barchart",
+        "sentiment": "positive",
+        "sentimentScore": 0.9389511942863464
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 7,
-        "neutral": 2,
-        "negative": 1
+        "positive": 9,
+        "neutral": 1,
+        "negative": 0
       },
       "ratios": {
-        "positive": 0.7,
-        "neutral": 0.2,
-        "negative": 0.1
+        "positive": 0.9,
+        "neutral": 0.1,
+        "negative": 0.0
       },
       "total": 10
     }

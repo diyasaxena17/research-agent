@@ -1,19 +1,15 @@
 {
   "ticker": "AAPL",
-  "asOf": "2026-12-31T13:58:51Z",
+  "asOf": "2027-01-01T14:37:41Z",
   "metrics": {
-    "cumulativeReturn": 0.2505702541941748,
+    "cumulativeReturn": 0.2447141227882892,
     "maxDrawdown": -0.12706223591210086,
-    "annualizedVolatility": 0.25476878626067495,
-    "downsideDeviation": 0.17433396294206968,
-    "betaVsBenchmark": 0.582,
-    "lastClose": 339.9800109863281
+    "annualizedVolatility": 0.254888823772576,
+    "downsideDeviation": 0.17448128809175195,
+    "betaVsBenchmark": 0.583,
+    "lastClose": 337.3299865722656
   },
   "priceSeries": [
-    {
-      "date": "2025-12-31",
-      "close": 271.8599853515625
-    },
     {
       "date": "2026-01-02",
       "close": 271.010009765625
@@ -1013,91 +1009,95 @@
     {
       "date": "2026-12-30",
       "close": 339.9800109863281
+    },
+    {
+      "date": "2026-12-31",
+      "close": 337.3299865722656
     }
   ],
   "news": {
     "headlines": [
       {
-        "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
-        "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "positive",
-        "sentimentScore": 0.8485474586486816
-      },
-      {
-        "title": "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
-        "url": "https://247wallst.com/personal-finance/2026/12/31/jepi-paid-about-162700-on-500000-over-four-years-spyi-paid-about-264100-and-its-shares-grew-more-too/",
-        "publisher": "24/7 Wall St.",
-        "sentiment": "positive",
-        "sentimentScore": 0.7674899697303772
-      },
-      {
-        "title": "Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-agrees-pay-samsung-133045886.html",
-        "publisher": "GuruFocus.com",
-        "sentiment": "negative",
-        "sentimentScore": 0.8552259802818298
-      },
-      {
-        "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
-        "url": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/",
-        "publisher": "Motley Fool",
-        "sentiment": "positive",
-        "sentimentScore": 0.9344578981399536
-      },
-      {
-        "title": "Which Magnificent Seven Stock Should You Own In 2027?",
-        "url": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31",
+        "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
+        "url": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01",
         "publisher": "Trefis",
         "sentiment": "positive",
-        "sentimentScore": 0.9496090412139893
+        "sentimentScore": 0.907871663570404
       },
       {
-        "title": "Warning for Micron: Apple\u2019s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
-        "url": "https://www.tikr.com/blog/warning-for-micron-apples-inventory-just-hit-a-record-14-5-billion-memory-buyers-may-have-bought-ahead?ref=yahoofinance&tlnk=yf-261231-rfpxq6mc",
+        "title": "Stocks Rose Four Years Running. Should You Sell Some?",
+        "url": "https://www.trefis.com/stock/spy/articles/640966/stocks-rose-four-years-running-should-you-sell-some/2027-01-01",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.8567014336585999
+      },
+      {
+        "title": "Death Cross: Should You Sell Your Stocks?",
+        "url": "https://www.trefis.com/stock/spy/articles/640963/death-cross-should-you-sell-your-stocks/2027-01-01",
+        "publisher": "Trefis",
+        "sentiment": "positive",
+        "sentimentScore": 0.7887370586395264
+      },
+      {
+        "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
+        "url": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/",
+        "publisher": "Motley Fool",
+        "sentiment": "negative",
+        "sentimentScore": 0.7187395095825195
+      },
+      {
+        "title": "Living On AOM? One Fall Took $200,000 Off $1M",
+        "url": "https://www.trefis.com/stock/aom/articles/640860/living-on-aom-one-fall-took-200-000-off-1-million/2026-12-31",
+        "publisher": "Trefis",
+        "sentiment": "neutral",
+        "sentimentScore": 0.6623808145523071
+      },
+      {
+        "title": "Cloud AI Today - NexusTek Gains Recognition in Secure AI Productivity",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-nexustek-gains-123749552.html",
+        "publisher": "Simply Wall St.",
+        "sentiment": "negative",
+        "sentimentScore": 0.9443469047546387
+      },
+      {
+        "title": "Apple Reportedly Agreed to Samsung\u2019s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron\u2019s Phone Memory Pricing Holds",
+        "url": "https://www.tikr.com/blog/apple-reportedly-agreed-to-samsungs-30-phone-dram-hike-despite-a-record-14-5-billion-inventory-microns-phone-memory-pricing-holds?ref=yahoofinance&tlnk=yf-270101-rvrxxx7w",
         "publisher": "TIKR",
         "sentiment": "negative",
-        "sentimentScore": 0.5921739935874939
+        "sentimentScore": 0.8057563900947571
       },
       {
-        "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
-        "url": "https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31",
-        "publisher": "Trefis",
+        "title": "\u201c20% of the World\u201d Will Access AI Through an Apple Device, per Dan Ives. That\u2019s Great News for Apple\u2019s Services",
+        "url": "https://www.tikr.com/blog/20-of-the-world-will-access-ai-through-an-apple-device-per-dan-ives-thats-great-news-for-apples-services?ref=yahoofinance&tlnk=yf-270101-288pp85m",
+        "publisher": "TIKR",
+        "sentiment": "negative",
+        "sentimentScore": 0.6927117705345154
+      },
+      {
+        "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+        "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9349517822265625
+        "sentimentScore": 0.8866198062896729
       },
       {
-        "title": "Google Stock At $282: What If Search Keeps Slowing?",
-        "url": "https://www.trefis.com/stock/googl/articles/640359/google-stock-at-286-what-if-search-keeps-slowing/2026-12-31",
-        "publisher": "Trefis",
-        "sentiment": "neutral",
-        "sentimentScore": 0.6299932599067688
-      },
-      {
-        "title": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
-        "url": "https://www.trefis.com/stock/voo/articles/640040/at-57-with-800-000-in-an-old-401-k-leave-150-000-there-before-moving-the-rest-to-voo/2026-12-30",
-        "publisher": "Trefis",
+        "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
+        "url": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/",
+        "publisher": "Motley Fool",
         "sentiment": "positive",
-        "sentimentScore": 0.9105153679847717
-      },
-      {
-        "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-        "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
-        "publisher": "Yahoo Finance",
-        "sentiment": "neutral",
-        "sentimentScore": 0.5048465728759766
+        "sentimentScore": 0.9466189742088318
       }
     ],
     "sentimentSummary": {
       "counts": {
-        "positive": 6,
-        "neutral": 2,
-        "negative": 2
+        "positive": 5,
+        "neutral": 1,
+        "negative": 4
       },
       "ratios": {
-        "positive": 0.6,
-        "neutral": 0.2,
-        "negative": 0.2
+        "positive": 0.5,
+        "neutral": 0.1,
+        "negative": 0.4
       },
       "total": 10
     }
